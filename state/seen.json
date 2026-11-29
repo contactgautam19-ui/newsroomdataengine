@@ -1,52 +1,62 @@
 {
-  "maryland-social-security-worker-declared-woman-dead-stole-11": {
-    "firstSeen": "2026-11-28T20:52:04.129Z",
-    "signature": "dead|dead|fraud|mp|record",
+  "-tomorrow-belongs-to-country-aditya-thackeray-says-delimitat": {
+    "firstSeen": "2026-11-29T01:58:34.473Z",
+    "signature": "bill|parliament|row|tax|war|warning",
+    "norm": 84.1
+  },
+  "iran-used-musk-s-starlink-to-coordinate-attacks-on-us-forces": {
+    "firstSeen": "2026-11-29T01:58:34.473Z",
+    "signature": "attack|attack|iran|israel|star",
+    "norm": 79.5
+  },
+  "how-a-solar-storm-in-1859-let-telegraph-operators-send-messa": {
+    "firstSeen": "2026-11-29T01:58:34.473Z",
+    "signature": "fire|fire|shock|shock|storm|unexpected",
     "norm": 77.8
   },
-  "from-mantralaya-to-the-last-mile-ravindra-chavan-mobilises-m": {
-    "firstSeen": "2026-11-28T20:52:04.129Z",
-    "signature": "bjp|maharashtra|mp",
-    "norm": 61.4
+  "dhruv-jurel-enters-record-books-joins-ms-dhoni-with-rare-fea": {
+    "firstSeen": "2026-11-29T01:58:34.473Z",
+    "signature": "dhoni|ipl|mp|record",
+    "norm": 68
   },
-  "prisoner-allegedly-attacked-at-kannur-central-jail": {
-    "firstSeen": "2026-11-28T20:52:04.129Z",
-    "signature": "attack|attack",
-    "norm": 59.3
+  "airport-homes-damaged-as-magnitude-5-earthquake-hits-los-ang": {
+    "firstSeen": "2026-11-29T01:58:34.473Z",
+    "signature": "earthquake|earthquake|shock|shock",
+    "norm": 67.6
   },
-  "over-900-old-voter-id-cards-found-abandoned-in-sack-in-keral": {
-    "firstSeen": "2026-11-28T20:52:04.129Z",
-    "signature": "exam|vote",
+  "watch-terrifying-moment-flight-aborts-landing-as-5-0-earthqu": {
+    "firstSeen": "2026-11-29T01:58:34.473Z",
+    "signature": "earthquake|earthquake|watch",
+    "norm": 60
+  },
+  "a-dry-spell-for-the-folk": {
+    "firstSeen": "2026-11-29T01:58:34.473Z",
+    "signature": "inflation|maharashtra",
     "norm": 57.1
   },
-  "brooklyn-man-s-10-transfer-of-1-275m-home-to-dad-voided-afte": {
-    "firstSeen": "2026-11-28T20:52:04.129Z",
-    "signature": "fraud|ruling",
-    "norm": 57.1
+  "california-rocked-by-5-0-magnitude-earthquake-as-tremors-rat": {
+    "firstSeen": "2026-11-29T01:58:34.473Z",
+    "signature": "earthquake|earthquake",
+    "norm": 52.4
   },
-  "unite-flags-alleged-job-scam-by-salem-based-stackly": {
-    "firstSeen": "2026-11-28T20:52:04.129Z",
-    "signature": "scam",
-    "norm": 48.2
+  "southern-shift-puts-nda-closer-to-magic-number-required-for-": {
+    "firstSeen": "2026-11-29T01:58:34.473Z",
+    "signature": "bill|lok sabha|parliament",
+    "norm": 50.9
   },
-  "pungrain-case-ed-probes-role-of-senior-punjab-bureaucrat": {
-    "firstSeen": "2026-11-28T20:52:04.129Z",
-    "signature": "",
-    "norm": 36
+  "delimitation-bill-live-rahul-calls-850-seats-murder-of-democ": {
+    "firstSeen": "2026-11-29T01:58:34.473Z",
+    "signature": "bill|mp",
+    "norm": 48.7
   },
-  "former-village-official-sentenced-to-jail-for-accepting-brib": {
-    "firstSeen": "2026-11-28T20:52:04.129Z",
-    "signature": "",
-    "norm": 36
+  "thinking-about-your-ex-can-make-your-current-love-stronger-s": {
+    "firstSeen": "2026-11-29T01:58:34.473Z",
+    "signature": "mp",
+    "norm": 45.9
   },
-  "ohio-s-lima-memorial-hall-to-become-veterans-museum-hotel-af": {
-    "firstSeen": "2026-11-28T20:52:04.129Z",
-    "signature": "",
-    "norm": 33.9
-  },
-  "no-muslim-community-member-resisted-lighting-of-karthigai-de": {
-    "firstSeen": "2026-11-28T20:52:04.129Z",
-    "signature": "",
-    "norm": 33.9
+  "how-are-people-branded-mafias-allahabad-hc-asks-uttar-prades": {
+    "firstSeen": "2026-11-29T01:58:34.473Z",
+    "signature": "high court",
+    "norm": 44
   }
 }
