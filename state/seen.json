@@ -1,62 +1,302 @@
 {
-  "-tomorrow-belongs-to-country-aditya-thackeray-says-delimitat": {
-    "firstSeen": "2026-11-29T01:58:34.473Z",
-    "signature": "bill|parliament|row|tax|war|warning",
-    "norm": 84.1
+  "-party-has-become-bigger-than-national-interest-pm-modi-slam": {
+    "firstSeen": "2026-11-29T10:13:10.470Z",
+    "signature": "bill|minister|modi|modi|mp|prime minister|slam|slams",
+    "norm": 78.4
   },
-  "iran-used-musk-s-starlink-to-coordinate-attacks-on-us-forces": {
-    "firstSeen": "2026-11-29T01:58:34.473Z",
-    "signature": "attack|attack|iran|israel|star",
-    "norm": 79.5
+  "awami-league-activist-killed-in-bangladesh-clashes-amid-two-": {
+    "firstSeen": "2026-11-29T10:13:10.470Z",
+    "signature": "clash|clash|killed|killed",
+    "norm": 72.6
   },
-  "how-a-solar-storm-in-1859-let-telegraph-operators-send-messa": {
-    "firstSeen": "2026-11-29T01:58:34.473Z",
-    "signature": "fire|fire|shock|shock|storm|unexpected",
-    "norm": 77.8
+  "-double-tap-attacks-how-iran-is-making-strait-of-hormuz-risk": {
+    "firstSeen": "2026-11-29T10:13:10.470Z",
+    "signature": "attack|attack|iran",
+    "norm": 72.3
   },
-  "dhruv-jurel-enters-record-books-joins-ms-dhoni-with-rare-fea": {
-    "firstSeen": "2026-11-29T01:58:34.473Z",
-    "signature": "dhoni|ipl|mp|record",
-    "norm": 68
+  "ktr-welcomes-delimitation-asks-reasons-for-congress-party-op": {
+    "firstSeen": "2026-11-29T10:13:10.470Z",
+    "signature": "congress|mp|opposition|result|results|results",
+    "norm": 71.1
   },
-  "airport-homes-damaged-as-magnitude-5-earthquake-hits-los-ang": {
-    "firstSeen": "2026-11-29T01:58:34.473Z",
-    "signature": "earthquake|earthquake|shock|shock",
-    "norm": 67.6
+  "2-bjp-workers-acquitted-in-attack-on-slain-cpi-m-leader-hous": {
+    "firstSeen": "2026-11-29T10:13:10.470Z",
+    "signature": "attack|attack|bjp",
+    "norm": 70.3
   },
-  "watch-terrifying-moment-flight-aborts-landing-as-5-0-earthqu": {
-    "firstSeen": "2026-11-29T01:58:34.473Z",
-    "signature": "earthquake|earthquake|watch",
+  "congress-s-last-ditch-delimitation-push-can-mk-talin-sharad-": {
+    "firstSeen": "2026-11-29T10:13:10.470Z",
+    "signature": "congress|opposition|parliament|rahul gandhi|war",
+    "norm": 64.6
+  },
+  "-nari-shakti-suffers-when-party-interest-comes-1st-pm-modi-m": {
+    "firstSeen": "2026-11-29T10:13:10.470Z",
+    "signature": "modi|modi|opposition",
+    "norm": 64.2
+  },
+  "delimitation-row-how-the-2011-census-could-change-parliament": {
+    "firstSeen": "2026-11-29T10:13:10.470Z",
+    "signature": "lok sabha|mp|parliament|row",
+    "norm": 63.5
+  },
+  "medak-tgsrtc-driver-asks-youths-to-move-vehicle-gets-attacke": {
+    "firstSeen": "2026-11-29T10:13:10.470Z",
+    "signature": "attack|attack",
+    "norm": 62.1
+  },
+  "mohammed-shami-set-for-political-debut-meeting-with-bjp-chie": {
+    "firstSeen": "2026-11-29T10:13:10.470Z",
+    "signature": "bjp|president|war",
+    "norm": 61.4
+  },
+  "the-hindu-huddle-live-uttam-kumar-reddy-alleges-delimitation": {
+    "firstSeen": "2026-11-29T10:13:10.470Z",
+    "signature": "bill|congress|threat",
+    "norm": 61.4
+  },
+  "jmm-to-support-delimitation-bill-after-ncp-sp-dmk-decoding-i": {
+    "firstSeen": "2026-11-29T10:13:10.470Z",
+    "signature": "bill|congress|khan|mp",
     "norm": 60
   },
-  "a-dry-spell-for-the-folk": {
-    "firstSeen": "2026-11-29T01:58:34.473Z",
-    "signature": "inflation|maharashtra",
+  "no-arrests-in-105-kedarnath-heli-booking-fraud-complaints-rt": {
+    "firstSeen": "2026-11-29T10:13:10.470Z",
+    "signature": "fraud|mp",
+    "norm": 60
+  },
+  "benjamin-netanyahu-israeli-president-herzog-offers-to-mediat": {
+    "firstSeen": "2026-11-29T10:13:10.470Z",
+    "signature": "israel|president",
+    "norm": 60
+  },
+  "bigg-boss-20-niharika-tiwari-slams-uditi-singh-over-her-rema": {
+    "firstSeen": "2026-11-29T10:13:10.470Z",
+    "signature": "slam|slams|war",
+    "norm": 59.5
+  },
+  "one-lok-sabha-mp-represents-over-26-lakh-citizens-in-india-n": {
+    "firstSeen": "2026-11-29T10:13:10.470Z",
+    "signature": "lakh|lok sabha|mp",
+    "norm": 59.3
+  },
+  "iffi-2026-winners-list-rishab-shetty-wins-best-actor-aqu-tak": {
+    "firstSeen": "2026-11-29T10:13:10.470Z",
+    "signature": "actor|gold",
+    "norm": 58.6
+  },
+  "fire-breaks-out-in-bhature-wali-gali-at-delhi-s-gandhi-nagar": {
+    "firstSeen": "2026-11-29T10:13:10.470Z",
+    "signature": "blaze|fire|fire",
     "norm": 57.1
   },
-  "california-rocked-by-5-0-magnitude-earthquake-as-tremors-rat": {
-    "firstSeen": "2026-11-29T01:58:34.473Z",
-    "signature": "earthquake|earthquake",
-    "norm": 52.4
+  "j-k-national-law-university-gets-green-light-after-years-of-": {
+    "firstSeen": "2026-11-29T10:13:10.470Z",
+    "signature": "governor|row",
+    "norm": 57.1
   },
-  "southern-shift-puts-nda-closer-to-magic-number-required-for-": {
-    "firstSeen": "2026-11-29T01:58:34.473Z",
-    "signature": "bill|lok sabha|parliament",
-    "norm": 50.9
+  "the-thiruparankundram-row-the-lamp-on-the-hill": {
+    "firstSeen": "2026-11-29T10:13:10.470Z",
+    "signature": "mp|row",
+    "norm": 57.1
   },
-  "delimitation-bill-live-rahul-calls-850-seats-murder-of-democ": {
-    "firstSeen": "2026-11-29T01:58:34.473Z",
+  "telangana-pursuing-twin-track-strategy-poised-for-transforma": {
+    "firstSeen": "2026-11-29T10:13:10.470Z",
+    "signature": "minister|row",
+    "norm": 57.1
+  },
+  "-ready-to-apologise-cong-leader-after-backstabber-dig-at-paw": {
+    "firstSeen": "2026-11-29T10:13:10.470Z",
+    "signature": "bill|war",
+    "norm": 55.4
+  },
+  "-873-crore-spent-strengthening-healthcare-in-three-and-a-hal": {
+    "firstSeen": "2026-11-29T10:13:10.470Z",
+    "signature": "crore|minister",
+    "norm": 55
+  },
+  "cag-signs-249-audit-reports-in-2025-26-recoveries-at-4-251-c": {
+    "firstSeen": "2026-11-29T10:13:10.470Z",
+    "signature": "crore|mp",
+    "norm": 55
+  },
+  "congress-urges-jmm-to-oppose-delimitation-bill-flags-adivasi": {
+    "firstSeen": "2026-11-29T10:13:10.470Z",
+    "signature": "bill|congress",
+    "norm": 53.5
+  },
+  "king-movie-shah-rukh-khan-says-logic-can-go-haywire-in-king-": {
+    "firstSeen": "2026-11-29T10:13:10.470Z",
+    "signature": "khan|movie|star",
+    "norm": 53.1
+  },
+  "will-dmk-change-its-stand-850-lok-sabha-seats-dmk-s-stand-on": {
+    "firstSeen": "2026-11-29T10:13:10.470Z",
+    "signature": "bill|congress|lok sabha|parliament",
+    "norm": 52.1
+  },
+  "israel-mosquito-protocol-palestinians-used-as-human-shields-": {
+    "firstSeen": "2026-11-29T10:13:10.470Z",
+    "signature": "israel",
+    "norm": 51.2
+  },
+  "sai-pallavi-breaks-silence-on-backlash-over-her-sita-in-ranb": {
+    "firstSeen": "2026-11-29T10:13:10.470Z",
+    "signature": "backlash",
+    "norm": 51.2
+  },
+  "bengaluru-four-held-for-snatching-gold-chain-after-car-colli": {
+    "firstSeen": "2026-11-29T10:13:10.470Z",
+    "signature": "gold",
+    "norm": 51.2
+  },
+  "man-beaten-to-death-by-neighbour-in-ganjam": {
+    "firstSeen": "2026-11-29T10:13:10.470Z",
+    "signature": "death",
+    "norm": 51.2
+  },
+  "delimitation-bill-live-stalin-rejects-rahul-s-overture-as-in": {
+    "firstSeen": "2026-11-29T10:13:10.470Z",
     "signature": "bill|mp",
-    "norm": 48.7
+    "norm": 50.5
   },
-  "thinking-about-your-ex-can-make-your-current-love-stronger-s": {
-    "firstSeen": "2026-11-29T01:58:34.473Z",
+  "karti-admits-congress-alliance-switch-strained-ties-with-dmk": {
+    "firstSeen": "2026-11-29T10:13:10.470Z",
+    "signature": "alliance|congress",
+    "norm": 50.5
+  },
+  "valplast-technologies-settles-arbitration-dispute-with-gammo": {
+    "firstSeen": "2026-11-29T10:13:10.470Z",
+    "signature": "crore|rbi",
+    "norm": 50.5
+  },
+  "taurian-mps-strengthens-southern-india-presence-with-expansi": {
+    "firstSeen": "2026-11-29T10:13:10.470Z",
     "signature": "mp",
+    "norm": 49
+  },
+  "south-china-sea-fresh-china-philippines-tensions-as-beijing-": {
+    "firstSeen": "2026-11-29T10:13:10.470Z",
+    "signature": "china",
+    "norm": 49
+  },
+  "rahul-reaches-out-to-stalin-to-oppose-delimitation-bill-dmk-": {
+    "firstSeen": "2026-11-29T10:13:10.470Z",
+    "signature": "bill",
+    "norm": 49
+  },
+  "rahul-urges-stalin-to-oppose-bill-were-not-traitors-dmk-hits": {
+    "firstSeen": "2026-11-29T10:13:10.470Z",
+    "signature": "bill",
+    "norm": 49
+  },
+  "singapore-financial-regulator-sets-out-shared-scam-detection": {
+    "firstSeen": "2026-11-29T10:13:10.470Z",
+    "signature": "scam",
+    "norm": 48.2
+  },
+  "mahesh-bhatt-alia-bhatt-daughter-raha-has-vanity-of-her-own-": {
+    "firstSeen": "2026-11-29T10:13:10.470Z",
+    "signature": "movie",
+    "norm": 47.4
+  },
+  "bigg-boss-20-salman-khan-loses-his-cool-lashes-out-at-scout": {
+    "firstSeen": "2026-11-29T10:13:10.470Z",
+    "signature": "khan",
+    "norm": 47.4
+  },
+  "bengal-monk-assaulted-abused-for-objecting-to-loud-dj-during": {
+    "firstSeen": "2026-11-29T10:13:10.470Z",
+    "signature": "war",
+    "norm": 46.3
+  },
+  "canada-judge-orders-c-936-000-from-family-home-sale-paid-to-": {
+    "firstSeen": "2026-11-29T10:13:10.470Z",
+    "signature": "fraud",
+    "norm": 46.3
+  },
+  "class-9-boy-lokasurya-wins-national-award-for-robot-made-fro": {
+    "firstSeen": "2026-11-29T10:13:10.470Z",
+    "signature": "war",
+    "norm": 46.3
+  },
+  "delimitation-bill-live-dmk-firm-on-delimitation-stand-as-ind": {
+    "firstSeen": "2026-11-29T10:13:10.470Z",
+    "signature": "bill",
     "norm": 45.9
   },
-  "how-are-people-branded-mafias-allahabad-hc-asks-uttar-prades": {
-    "firstSeen": "2026-11-29T01:58:34.473Z",
-    "signature": "high court",
+  "capri-global-capital-to-invest-rs-200-crore-in-capri-global-": {
+    "firstSeen": "2026-11-29T10:13:10.470Z",
+    "signature": "crore",
+    "norm": 45.9
+  },
+  "air-india-express-to-resume-jeddah-flights-from-dec-2-riyadh": {
+    "firstSeen": "2026-11-29T10:13:10.470Z",
+    "signature": "mp",
     "norm": 44
+  },
+  "uniform-50-per-cent-seat-increase-may-take-lok-sabha-strengt": {
+    "firstSeen": "2026-11-29T10:13:10.470Z",
+    "signature": "lok sabha",
+    "norm": 44
+  },
+  "meet-the-esteemed-jury-panel-of-miss-diva-2026-presented-by-": {
+    "firstSeen": "2026-11-29T10:13:10.470Z",
+    "signature": "",
+    "norm": 39.4
+  },
+  "under-the-festival-lights-india-saw-67-hate-crimes-in-octobe": {
+    "firstSeen": "2026-11-29T10:13:10.470Z",
+    "signature": "",
+    "norm": 39.4
+  },
+  "the-perilous-crossing-a-tiger-has-no-map-india-has-drawn-32-": {
+    "firstSeen": "2026-11-29T10:13:10.470Z",
+    "signature": "",
+    "norm": 39.4
+  },
+  "the-music-beneath-the-music": {
+    "firstSeen": "2026-11-29T10:13:10.470Z",
+    "signature": "",
+    "norm": 39.4
+  },
+  "miss-supranational-2026-katrina-llegado-avni-gupta-and-abel-": {
+    "firstSeen": "2026-11-29T10:13:10.470Z",
+    "signature": "",
+    "norm": 39.4
+  },
+  "who-are-gargi-paliwal-and-divya-godara-the-first-women-cadet": {
+    "firstSeen": "2026-11-29T10:13:10.470Z",
+    "signature": "",
+    "norm": 39.4
+  },
+  "metal-bolt-found-in-vada-served-on-bengaluru-belagavi-vande-": {
+    "firstSeen": "2026-11-29T10:13:10.470Z",
+    "signature": "",
+    "norm": 39.4
+  },
+  "no-rules-no-remorse-no-real-world-consequences-the-psycholog": {
+    "firstSeen": "2026-11-29T10:13:10.470Z",
+    "signature": "",
+    "norm": 39.4
+  },
+  "nia-probes-karnataka-man-involvement-in-radicalising-muslims": {
+    "firstSeen": "2026-11-29T10:13:10.470Z",
+    "signature": "",
+    "norm": 39.4
+  },
+  "3-days-after-new-joining-up-cop-dies-after-roadways-bus-hits": {
+    "firstSeen": "2026-11-29T10:13:10.470Z",
+    "signature": "",
+    "norm": 39.4
+  },
+  "uttam-describes-the-hindu-huddle-as-premier-platform-for-int": {
+    "firstSeen": "2026-11-29T10:13:10.470Z",
+    "signature": "",
+    "norm": 33.9
+  },
+  "kattabomman-ettappan-and-delimitation-in-stalin-s-rahul-repl": {
+    "firstSeen": "2026-11-29T10:13:10.470Z",
+    "signature": "",
+    "norm": 33.9
   }
 }
