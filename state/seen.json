@@ -1,72 +1,132 @@
 {
-  "did-china-spy-on-pahalgam-before-april-22-attack-beijing-cal": {
-    "firstSeen": "2026-12-01T01:49:03.226Z",
-    "signature": "attack|attack|china|rbi|terror|terror",
-    "norm": 85
+  "israeli-settlers-set-fire-to-3-churches-in-west-bank-ahead-o": {
+    "firstSeen": "2026-12-01T19:05:10.612Z",
+    "signature": "attack|attack|fire|fire|israel|star",
+    "norm": 84.5
   },
-  "-housing-ccl-with-juveniles-accused-of-serious-offences-will": {
-    "firstSeen": "2026-12-01T01:49:03.226Z",
-    "signature": "crash|crash|crowd|row|trauma",
-    "norm": 76.3
+  "mahua-moitra-hits-back-at-kirti-azad-warns-of-disqualificati": {
+    "firstSeen": "2026-12-01T19:05:10.612Z",
+    "signature": "bill|congress|defence|mp|vote|war|warning",
+    "norm": 73.5
   },
-  "6-killed-in-us-strike-on-narco-trafficking-vessel-in-caribbe": {
-    "firstSeen": "2026-12-01T01:49:03.226Z",
-    "signature": "attack|attack|killed|killed|video",
-    "norm": 74.9
+  "-not-looking-for-agreement-donald-trump-rules-out-deal-with-": {
+    "firstSeen": "2026-12-01T19:05:10.612Z",
+    "signature": "deal|iran|mp|trump|trump",
+    "norm": 73
   },
-  "-you-re-one-of-our-guys-rahul-gandhi-kiren-rijiju-s-late-nig": {
-    "firstSeen": "2026-12-01T01:49:03.226Z",
-    "signature": "bill|bjp|instagram|rahul gandhi|row",
-    "norm": 68.7
+  "resignations-and-disbelief-in-ncp-sp-as-party-votes-in-favou": {
+    "firstSeen": "2026-12-01T19:05:10.612Z",
+    "signature": "anger|bill|congress|slam|slams|threat|vote|war",
+    "norm": 71.4
   },
-  "video-6-killed-after-us-strikes-drug-boat-in-caribbean": {
-    "firstSeen": "2026-12-01T01:49:03.226Z",
-    "signature": "killed|killed|video",
-    "norm": 64.9
+  "amit-shah-goes-on-offensive-slams-oppn-for-sir-gyanesh-kumar": {
+    "firstSeen": "2026-12-01T19:05:10.612Z",
+    "signature": "amit shah|protest|protest|slam|slams",
+    "norm": 70.5
   },
-  "perplexity-ai-sued-over-alleged-tracking-of-users-web-browsi": {
-    "firstSeen": "2026-12-01T01:49:03.226Z",
-    "signature": "mp|row",
-    "norm": 55.4
+  "india-s-tata-steel-scraps-asset-sale-plan-to-apl-apollo-afte": {
+    "firstSeen": "2026-12-01T19:05:10.612Z",
+    "signature": "backlash|investor|mp|poll",
+    "norm": 68
   },
-  "delimitation-bill-live-updates-lok-sabha-adjourned-after-lat": {
-    "firstSeen": "2026-12-01T01:49:03.226Z",
-    "signature": "bill|lok sabha|vote",
-    "norm": 52.7
+  "special-parliament-session-on-delimitation-highlights-gratef": {
+    "firstSeen": "2026-12-01T19:05:10.612Z",
+    "signature": "amit shah|bill|mamata|minister|modi|modi|mp|parliament",
+    "norm": 63.8
   },
-  "watch-cargo-ship-carrying-gas-cylinders-explodes-in-colombia": {
-    "firstSeen": "2026-12-01T01:49:03.226Z",
-    "signature": "injured|watch",
-    "norm": 52.4
+  "-big-day-for-india-a-big-day-for-women-power-pm-modi": {
+    "firstSeen": "2026-12-01T19:05:10.612Z",
+    "signature": "amit shah|minister|modi|modi",
+    "norm": 63.5
   },
-  "delimitation-bill-parliament-debate-key-developments-on-day-": {
-    "firstSeen": "2026-12-01T01:49:03.226Z",
-    "signature": "bill|parliament",
-    "norm": 50.5
+  "-very-truthful-trump-on-jensen-huang-s-statement-to-us-lawma": {
+    "firstSeen": "2026-12-01T19:05:10.612Z",
+    "signature": "china|mp|trump|trump",
+    "norm": 61.8
   },
-  "michigan-couple-win-lake-access-dispute-as-court-orders-neig": {
-    "firstSeen": "2026-12-01T01:49:03.226Z",
-    "signature": "ruling",
+  "rahul-s-claim-of-amit-shah-threat-to-supriya-sule-triggers-l": {
+    "firstSeen": "2026-12-01T19:05:10.612Z",
+    "signature": "amit shah|lok sabha|threat",
+    "norm": 61.4
+  },
+  "2-500-km-35-hours-and-a-fight-for-dignity-workers-from-acros": {
+    "firstSeen": "2026-12-01T19:05:10.612Z",
+    "signature": "lakh|protest|protest",
+    "norm": 61.1
+  },
+  "-what-alliance-smriti-irani-as-ex-india-allies-help-push-thr": {
+    "firstSeen": "2026-12-01T19:05:10.612Z",
+    "signature": "alliance|bill|iran",
+    "norm": 59.7
+  },
+  "delimitation-bill-passes-the-lok-sabha-test-with-a-363-166-v": {
+    "firstSeen": "2026-12-01T19:05:10.612Z",
+    "signature": "bill|lok sabha|mp|opposition|vote",
+    "norm": 54.4
+  },
+  "tmc-mp-kirti-azaad-hits-back-at-mahua-moitra-s-traitor-remar": {
+    "firstSeen": "2026-12-01T19:05:10.612Z",
+    "signature": "bill|chief minister|congress|mamata|minister|mp|vote",
+    "norm": 53
+  },
+  "rahul-gandhi-claims-opposition-mps-were-intimidated-accuses-": {
+    "firstSeen": "2026-12-01T19:05:10.612Z",
+    "signature": "congress|lok sabha|mp|opposition|rahul gandhi",
+    "norm": 52.6
+  },
+  "there-are-some-grey-areas-but-southern-states-stand-to-gain-": {
+    "firstSeen": "2026-12-01T19:05:10.612Z",
+    "signature": "bill|lok sabha|mp",
+    "norm": 50.9
+  },
+  "awareness-programmes-mark-world-aids-day-in-visakhapatnam": {
+    "firstSeen": "2026-12-01T19:05:10.612Z",
+    "signature": "war",
+    "norm": 46.3
+  },
+  "a-hindu-may-pray-in-a-church-read-the-bible-keep-an-image-of": {
+    "firstSeen": "2026-12-01T19:05:10.612Z",
+    "signature": "high court",
     "norm": 45.9
   },
-  "what-is-the-1-4-7-revision-rule-study-trick-to-remember-less": {
-    "firstSeen": "2026-12-01T01:49:03.226Z",
-    "signature": "mp",
-    "norm": 45.9
+  "-gem-granites-veeramani-his-two-associates-get-statutory-bai": {
+    "firstSeen": "2026-12-01T19:05:10.612Z",
+    "signature": "",
+    "norm": 36
   },
-  "bihar-s-claims-widen-farakka-s-fault-lines": {
-    "firstSeen": "2026-12-01T01:49:03.226Z",
-    "signature": "mp",
-    "norm": 44
+  "uk-universities-urge-probe-into-rising-student-visa-refusals": {
+    "firstSeen": "2026-12-01T19:05:10.612Z",
+    "signature": "",
+    "norm": 36
   },
-  "kim-jong-un-leaves-for-china-on-private-train-set-for-talks-": {
-    "firstSeen": "2026-12-01T01:49:03.226Z",
-    "signature": "china",
-    "norm": 44
+  "big-win-for-india-at-interpol-cbi-s-padmini-singh-elected-to": {
+    "firstSeen": "2026-12-01T19:05:10.612Z",
+    "signature": "",
+    "norm": 36
   },
-  "crucial-call-to-turkey-secured-dawood-ibrahim-aide-salim-dol": {
-    "firstSeen": "2026-12-01T01:49:03.226Z",
-    "signature": "mp",
-    "norm": 44
+  "vasantham-2026-showcasing-handlooms-and-craft-begins-in-visa": {
+    "firstSeen": "2026-12-01T19:05:10.612Z",
+    "signature": "",
+    "norm": 36
+  },
+  "irish-cave-bones-stored-for-a-century-hint-humans-arrived-1-": {
+    "firstSeen": "2026-12-01T19:05:10.612Z",
+    "signature": "",
+    "norm": 33.9
+  },
+  "massachusetts-siblings-handwritten-estate-pact-upheld-10k-le": {
+    "firstSeen": "2026-12-01T19:05:10.612Z",
+    "signature": "",
+    "norm": 33.9
+  },
+  "six-animal-charities-to-inherit-1-9m-despite-name-changes-uk": {
+    "firstSeen": "2026-12-01T19:05:10.612Z",
+    "signature": "",
+    "norm": 33.9
+  },
+  "bengal-biennale-to-celebrate-art-across-kolkata-and-shantini": {
+    "firstSeen": "2026-12-01T19:05:10.612Z",
+    "signature": "",
+    "norm": 33.9
   }
 }
