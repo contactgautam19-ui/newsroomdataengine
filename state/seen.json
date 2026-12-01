@@ -1,237 +1,72 @@
 {
-  "26-killed-12-injured-after-passenger-bus-collides-with-dumpe": {
-    "firstSeen": "2026-11-30T11:27:45.249Z",
-    "signature": "accident|grief|injured|killed|killed|modi|modi|mp",
-    "norm": 91.3
+  "did-china-spy-on-pahalgam-before-april-22-attack-beijing-cal": {
+    "firstSeen": "2026-12-01T01:49:03.226Z",
+    "signature": "attack|attack|china|rbi|terror|terror",
+    "norm": 85
   },
-  "-repent-or-face-destruction-iran-s-ai-video-warns-amazon-mic": {
-    "firstSeen": "2026-11-30T11:27:45.249Z",
-    "signature": "attack|attack|iran|mp|video|war",
-    "norm": 85.7
+  "-housing-ccl-with-juveniles-accused-of-serious-offences-will": {
+    "firstSeen": "2026-12-01T01:49:03.226Z",
+    "signature": "crash|crash|crowd|row|trauma",
+    "norm": 76.3
   },
-  "albanian-opposition-mp-shot-with-rubber-bullet-during-anti-g": {
-    "firstSeen": "2026-11-30T11:27:45.249Z",
-    "signature": "hospital|injured|mp|opposition|protest|protest|trauma",
-    "norm": 84.8
+  "6-killed-in-us-strike-on-narco-trafficking-vessel-in-caribbe": {
+    "firstSeen": "2026-12-01T01:49:03.226Z",
+    "signature": "attack|attack|killed|killed|video",
+    "norm": 74.9
   },
-  "saudi-draws-red-line-around-aden-as-houthis-close-in-says-ye": {
-    "firstSeen": "2026-11-30T11:27:45.249Z",
-    "signature": "coalition|ipl|row|war|warning",
-    "norm": 82.2
+  "-you-re-one-of-our-guys-rahul-gandhi-kiren-rijiju-s-late-nig": {
+    "firstSeen": "2026-12-01T01:49:03.226Z",
+    "signature": "bill|bjp|instagram|rahul gandhi|row",
+    "norm": 68.7
   },
-  "guatemalan-worker-dies-in-roof-fall-pennsylvania-jury-awards": {
-    "firstSeen": "2026-11-30T11:27:45.249Z",
-    "signature": "death|result|ruling|tragic|war",
-    "norm": 73.5
+  "video-6-killed-after-us-strikes-drug-boat-in-caribbean": {
+    "firstSeen": "2026-12-01T01:49:03.226Z",
+    "signature": "killed|killed|video",
+    "norm": 64.9
   },
-  "lakhimpur-kheri-violence-supreme-court-asks-u-p-government-t": {
-    "firstSeen": "2026-11-30T11:27:45.249Z",
-    "signature": "lakh|mp|protest|protest|supreme court",
-    "norm": 73.3
-  },
-  "-if-parliament-can-t-function-with-543-mps-how-will-it-with-": {
-    "firstSeen": "2026-11-30T11:27:45.249Z",
-    "signature": "bill|congress|match|mp|parliament|war",
-    "norm": 73
-  },
-  "rupee-gains-nearly-3-in-november-logs-best-monthly-rise-sinc": {
-    "firstSeen": "2026-11-30T11:27:45.249Z",
-    "signature": "fund|gdp|investor|mp|rally|rally|rupee",
-    "norm": 72
-  },
-  "bus-carrying-voters-back-to-hyderabad-rams-lorry-near-tuni-1": {
-    "firstSeen": "2026-11-30T11:27:45.249Z",
-    "signature": "election|election|injured|vote",
-    "norm": 70
-  },
-  "delimitation-row-dmk-s-dayanidhi-maran-accuses-congress-of-b": {
-    "firstSeen": "2026-11-30T11:27:45.249Z",
-    "signature": "alliance|betray|bill|congress|rahul gandhi|row",
-    "norm": 69.6
-  },
-  "karnataka-high-court-directs-sbi-to-pay-over-50-lakh-for-los": {
-    "firstSeen": "2026-11-30T11:27:45.249Z",
-    "signature": "high court|lakh|mp|row",
-    "norm": 68
-  },
-  "hussain-sagar-in-hyderabad-set-to-host-khelo-india-rowing-sa": {
-    "firstSeen": "2026-11-30T11:27:45.249Z",
-    "signature": "ipl|mp|row",
-    "norm": 67.6
-  },
-  "india-records-7-9-gdp-growth-in-july-september-quarter-beats": {
-    "firstSeen": "2026-11-30T11:27:45.249Z",
-    "signature": "economy|gdp|record|row",
-    "norm": 65.3
-  },
-  "kerala-woman-grows-red-amaranth-from-mother-s-seeds-earns-rs": {
-    "firstSeen": "2026-11-30T11:27:45.249Z",
-    "signature": "lakh|mp|row",
-    "norm": 63.9
-  },
-  "noida-s-retail-boom-gets-a-new-address-here-s-what-s-coming": {
-    "firstSeen": "2026-11-30T11:27:45.249Z",
-    "signature": "mp|price|prices|record",
-    "norm": 63.2
-  },
-  "india-s-growth-story-how-the-economy-clocked-7-9-despite-glo": {
-    "firstSeen": "2026-11-30T11:27:45.249Z",
-    "signature": "economy|gdp|row",
-    "norm": 61.4
-  },
-  "thirupparankundram-deepathoon-and-the-controversy-over-light": {
-    "firstSeen": "2026-11-30T11:27:45.249Z",
-    "signature": "controversy|mp|row",
-    "norm": 60.8
-  },
-  "-who-are-you-fighting-for-tdp-brs-slam-congress-over-delimit": {
-    "firstSeen": "2026-11-30T11:27:45.249Z",
-    "signature": "congress|row|slam",
-    "norm": 60.8
-  },
-  "india-s-gdp-grows-7-9-in-july-september-quarter-surpasses-rb": {
-    "firstSeen": "2026-11-30T11:27:45.249Z",
-    "signature": "gdp|rbi|row",
-    "norm": 59.7
-  },
-  "prashant-kishor-marks-day-1-in-bihar-assembly-says-delimitat": {
-    "firstSeen": "2026-11-30T11:27:45.249Z",
-    "signature": "ipl|lok sabha|vote",
-    "norm": 59.7
-  },
-  "gst-registration-cancellation-to-go-automatic-from-dec-1-ref": {
-    "firstSeen": "2026-11-30T11:27:45.249Z",
-    "signature": "fund|gst|mp",
-    "norm": 57.6
-  },
-  "ryan-reynolds-wrexham-documentary-linked-to-jobs-gdp-and-men": {
-    "firstSeen": "2026-11-30T11:27:45.249Z",
-    "signature": "gdp|jobs|mp",
-    "norm": 57.6
-  },
-  "government-to-roll-out-vehicle-safety-assessment-programme-b": {
-    "firstSeen": "2026-11-30T11:27:45.249Z",
-    "signature": "accident|lakh",
+  "perplexity-ai-sued-over-alleged-tracking-of-users-web-browsi": {
+    "firstSeen": "2026-12-01T01:49:03.226Z",
+    "signature": "mp|row",
     "norm": 55.4
   },
-  "special-parliamentary-session-on-delimitation-live-oppositio": {
-    "firstSeen": "2026-11-30T11:27:45.249Z",
-    "signature": "amit shah|bill|lok sabha|minister|mp|opposition|parliament",
-    "norm": 54.8
-  },
-  "stock-market-today-highlights-nov-30-sensex-rallies-1-200-pt": {
-    "firstSeen": "2026-11-30T11:27:45.249Z",
-    "signature": "nifty|sensex|stock market|stocks",
-    "norm": 53.9
-  },
-  "mahadeepam-festival-at-uttarakhand-s-kartik-swami-temple-soo": {
-    "firstSeen": "2026-11-30T11:27:45.249Z",
-    "signature": "khan|mp",
-    "norm": 53.5
-  },
-  "tmc-numbers-wobble-ahead-of-delimitation-voting-mamata-baner": {
-    "firstSeen": "2026-11-30T11:27:45.249Z",
-    "signature": "bill|congress|lok sabha|mamata|mp|vote",
-    "norm": 52.9
-  },
-  "why-newly-carved-anantnag-lok-sabha-padder-nagseni-assembly-": {
-    "firstSeen": "2026-11-30T11:27:45.249Z",
-    "signature": "lok sabha|mp|vote",
+  "delimitation-bill-live-updates-lok-sabha-adjourned-after-lat": {
+    "firstSeen": "2026-12-01T01:49:03.226Z",
+    "signature": "bill|lok sabha|vote",
     "norm": 52.7
   },
-  "-main-toh-banunga-hi-akhilesh-yadav-s-reply-to-bjp-mp-on-bec": {
-    "firstSeen": "2026-11-30T11:27:45.249Z",
-    "signature": "bill|bjp|chief minister|minister|mp",
-    "norm": 52.6
+  "watch-cargo-ship-carrying-gas-cylinders-explodes-in-colombia": {
+    "firstSeen": "2026-12-01T01:49:03.226Z",
+    "signature": "injured|watch",
+    "norm": 52.4
   },
-  "pakistan-pm-shehbaz-sharif-to-visit-russia-hold-talks-with-p": {
-    "firstSeen": "2026-11-30T11:27:45.249Z",
-    "signature": "minister|pakistan|president|prime minister",
-    "norm": 52.1
-  },
-  "-razia-stuck-between-goons-owaisi-s-reply-after-amit-shah-s-": {
-    "firstSeen": "2026-11-30T11:27:45.249Z",
-    "signature": "amit shah|congress|parliament",
-    "norm": 50.9
-  },
-  "riveting-political-theatre-on-the-cards-as-assembly-convenes": {
-    "firstSeen": "2026-11-30T11:27:45.249Z",
-    "signature": "congress|opposition",
+  "delimitation-bill-parliament-debate-key-developments-on-day-": {
+    "firstSeen": "2026-12-01T01:49:03.226Z",
+    "signature": "bill|parliament",
     "norm": 50.5
   },
-  "bjp-using-women-s-quota-bill-to-push-delimitation-agenda-akh": {
-    "firstSeen": "2026-11-30T11:27:45.249Z",
-    "signature": "bill|bjp",
-    "norm": 50.5
-  },
-  "if-not-air-then-land-sheikh-hasina-improvises-bangladesh-hom": {
-    "firstSeen": "2026-11-30T11:27:45.249Z",
-    "signature": "border|mp",
-    "norm": 48.7
-  },
-  "anekal-police-bust-inter-state-wildlife-poaching-racket-thre": {
-    "firstSeen": "2026-11-30T11:27:45.249Z",
-    "signature": "war",
-    "norm": 48.2
-  },
-  "supreme-court-refuses-interim-relief-in-challenge-to-singing": {
-    "firstSeen": "2026-11-30T11:27:45.249Z",
-    "signature": "supreme court",
+  "michigan-couple-win-lake-access-dispute-as-court-orders-neig": {
+    "firstSeen": "2026-12-01T01:49:03.226Z",
+    "signature": "ruling",
     "norm": 45.9
   },
-  "lakshmi-venu-accuses-father-venu-srinivasan-of-tvs-motor-of-": {
-    "firstSeen": "2026-11-30T11:27:45.249Z",
-    "signature": "high court",
+  "what-is-the-1-4-7-revision-rule-study-trick-to-remember-less": {
+    "firstSeen": "2026-12-01T01:49:03.226Z",
+    "signature": "mp",
     "norm": 45.9
   },
-  "birsukhman-singh-elected-faima-national-president": {
-    "firstSeen": "2026-11-30T11:27:45.249Z",
-    "signature": "president",
-    "norm": 45.9
-  },
-  "india-s-economy-expands-7-9-in-the-second-quarter-beating-es": {
-    "firstSeen": "2026-11-30T11:27:45.249Z",
-    "signature": "economy",
+  "bihar-s-claims-widen-farakka-s-fault-lines": {
+    "firstSeen": "2026-12-01T01:49:03.226Z",
+    "signature": "mp",
     "norm": 44
   },
-  "akashvani-honours-actor-mohanlal-with-top-grade-certificatio": {
-    "firstSeen": "2026-11-30T11:27:45.249Z",
-    "signature": "actor",
-    "norm": 42.4
+  "kim-jong-un-leaves-for-china-on-private-train-set-for-talks-": {
+    "firstSeen": "2026-12-01T01:49:03.226Z",
+    "signature": "china",
+    "norm": 44
   },
-  "there-should-not-be-reduction-in-seats-for-odisha-in-delimit": {
-    "firstSeen": "2026-11-30T11:27:45.249Z",
-    "signature": "",
-    "norm": 36
-  },
-  "centre-allocates-services-to-2025-batch-civil-servants-found": {
-    "firstSeen": "2026-11-30T11:27:45.249Z",
-    "signature": "",
-    "norm": 33.9
-  },
-  "haryana-police-officer-shot-by-neighbour-while-feeding-dogs-": {
-    "firstSeen": "2026-11-30T11:27:45.249Z",
-    "signature": "",
-    "norm": 33.9
-  },
-  "u-s-medtech-major-intuitive-to-set-up-first-india-manufactur": {
-    "firstSeen": "2026-11-30T11:27:45.249Z",
-    "signature": "",
-    "norm": 33.9
-  },
-  "connecticut-couple-plant-3-000-vines-win-approval-to-make-10": {
-    "firstSeen": "2026-11-30T11:27:45.249Z",
-    "signature": "",
-    "norm": 33.9
-  },
-  "life-convict-escapes-from-ballari-central-prison-walks-out-t": {
-    "firstSeen": "2026-11-30T11:27:45.249Z",
-    "signature": "",
-    "norm": 33.9
-  },
-  "-not-really-the-case-taiwan-s-gigabyte-denies-introducing-al": {
-    "firstSeen": "2026-11-30T11:27:45.249Z",
-    "signature": "",
-    "norm": 33.9
+  "crucial-call-to-turkey-secured-dawood-ibrahim-aide-salim-dol": {
+    "firstSeen": "2026-12-01T01:49:03.226Z",
+    "signature": "mp",
+    "norm": 44
   }
 }
