@@ -1,32 +1,217 @@
 {
-  "rajasthan-royals-batter-breaks-world-record-becomes-youngest": {
-    "firstSeen": "2026-12-05T01:44:11.800Z",
-    "signature": "cricket|cricketer|record|star",
-    "norm": 64.9
+  "-south-india-not-devoid-of-attacks-from-islamic-rulers-sitha": {
+    "firstSeen": "2026-12-05T10:33:45.047Z",
+    "signature": "attack|attack|iran|mp|slam",
+    "norm": 82.2
   },
-  "gujarat-charity-official-caught-red-handed-accepting-rs-50-l": {
-    "firstSeen": "2026-12-05T01:44:11.800Z",
-    "signature": "lakh|neet",
+  "-wages-remain-stagnant-sitharaman-on-why-pm-modi-had-to-remi": {
+    "firstSeen": "2026-12-05T10:33:45.047Z",
+    "signature": "modi|modi|mp|row|tax",
+    "norm": 79.4
+  },
+  "world-news-today-live-updates-26-killed-in-china-tunnel-fire": {
+    "firstSeen": "2026-12-05T10:33:45.047Z",
+    "signature": "china|fire|fire|killed|killed",
+    "norm": 77.8
+  },
+  "-is-he-a-cjp-supporter-fm-sitharaman-scoffs-at-rahul-gandhi-": {
+    "firstSeen": "2026-12-05T10:33:45.047Z",
+    "signature": "bill|fear|rahul gandhi|war|warning",
+    "norm": 75
+  },
+  "video-groom-s-car-runs-over-wedding-guests-dancing-on-road-1": {
+    "firstSeen": "2026-12-05T10:33:45.047Z",
+    "signature": "injured|result|video|wedding",
+    "norm": 71.6
+  },
+  "man-eating-tiger-escapes-from-rescue-centre-at-vandalur-zoo": {
+    "firstSeen": "2026-12-05T10:33:45.047Z",
+    "signature": "killed|killed|rescue|rescue",
+    "norm": 70
+  },
+  "-for-all-that-talk-of-love-and-dukaan-fm-sitharaman-rips-int": {
+    "firstSeen": "2026-12-05T10:33:45.047Z",
+    "signature": "congress|deal|rahul gandhi|row",
+    "norm": 69.6
+  },
+  "-outrageous-atrocious-nirmala-sitharaman-slams-rahul-gandhi-": {
+    "firstSeen": "2026-12-05T10:33:45.047Z",
+    "signature": "congress|outrage|rahul gandhi|row|slam|slams",
+    "norm": 68.8
+  },
+  "china-fires-weapon-from-space-to-shoot-down-earth-launched-m": {
+    "firstSeen": "2026-12-05T10:33:45.047Z",
+    "signature": "china|fire|fire|mp",
+    "norm": 66.9
+  },
+  "-do-not-want-tata-brand-to-be-affected-at-all-fm-sitharaman-": {
+    "firstSeen": "2026-12-05T10:33:45.047Z",
+    "signature": "minister|war|warning",
+    "norm": 66
+  },
+  "-supreme-court-was-right-collectors-disobeyed-sitharaman-sla": {
+    "firstSeen": "2026-12-05T10:33:45.047Z",
+    "signature": "row|slam|slams|supreme court",
+    "norm": 65.1
+  },
+  "-hinduism-is-much-older-than-islam-nirmala-sitharaman-on-thi": {
+    "firstSeen": "2026-12-05T10:33:45.047Z",
+    "signature": "mp|row|slam|vote",
+    "norm": 65
+  },
+  "ksfe-contractor-s-dress-code-circular-withdrawn-amid-row-min": {
+    "firstSeen": "2026-12-05T10:33:45.047Z",
+    "signature": "actor|minister|row",
+    "norm": 64.2
+  },
+  "-rahul-gandhi-becomes-more-obstinate-after-every-loss-nirmal": {
+    "firstSeen": "2026-12-05T10:33:45.047Z",
+    "signature": "bill|congress|parliament|rahul gandhi|row",
+    "norm": 62.9
+  },
+  "-negotiations-have-started-again-fm-sitharaman-hopeful-of-in": {
+    "firstSeen": "2026-12-05T10:33:45.047Z",
+    "signature": "deal|minister|star",
+    "norm": 60.4
+  },
+  "delimitation-bill-rashid-owaisi-traded-their-principles-says": {
+    "firstSeen": "2026-12-05T10:33:45.047Z",
+    "signature": "bill|bjp|ipl",
+    "norm": 59.7
+  },
+  "dayanidhi-maran-calls-congress-the-very-embodiment-of-betray": {
+    "firstSeen": "2026-12-05T10:33:45.047Z",
+    "signature": "betray|bill|congress",
+    "norm": 59.7
+  },
+  "restraining-order-on-maatrubhumi-song-challenged-in-supreme-": {
+    "firstSeen": "2026-12-05T10:33:45.047Z",
+    "signature": "film|high court|supreme court",
+    "norm": 57.9
+  },
+  "high-court-asks-meta-not-to-suspend-world-hindu-foundation-s": {
+    "firstSeen": "2026-12-05T10:33:45.047Z",
+    "signature": "high court|instagram|video",
+    "norm": 57.6
+  },
+  "tanker-carrying-33-indian-seafarers-targeted-in-attack-at-fu": {
+    "firstSeen": "2026-12-05T10:33:45.047Z",
+    "signature": "attack|attack",
+    "norm": 57.6
+  },
+  "nuclear-threat-from-underwater-kim-jong-un-s-submarine-proje": {
+    "firstSeen": "2026-12-05T10:33:45.047Z",
+    "signature": "mp|threat",
+    "norm": 57.1
+  },
+  "vintage-car-rally-in-hyderabad-on-december-5-vehicles-displa": {
+    "firstSeen": "2026-12-05T10:33:45.047Z",
+    "signature": "rally|rally|summit",
+    "norm": 56.4
+  },
+  "-growth-momentum-will-continue-fm-nirmala-sitharaman-says-in": {
+    "firstSeen": "2026-12-05T10:33:45.047Z",
+    "signature": "minister|row",
     "norm": 55.4
   },
-  "up-andhra-bihar-rajasthan-among-13-states-set-to-call-sessio": {
-    "firstSeen": "2026-12-05T01:44:11.800Z",
-    "signature": "bill|parliament",
+  "aap-seeks-lok-sabha-mp-s-disqualification-for-cross-voting-i": {
+    "firstSeen": "2026-12-05T10:33:45.047Z",
+    "signature": "aap|bill|lok sabha|mp",
+    "norm": 53.9
+  },
+  "fda-suspends-licences-of-eateries-linked-to-karan-johar-and-": {
+    "firstSeen": "2026-12-05T10:33:45.047Z",
+    "signature": "actor|mp",
+    "norm": 53.5
+  },
+  "vigilance-searches-kerala-financial-corporation-headquarters": {
+    "firstSeen": "2026-12-05T10:33:45.047Z",
+    "signature": "ambani|crore",
+    "norm": 53.5
+  },
+  "meghalaya-tribal-body-sniffs-discriminatory-land-compensatio": {
+    "firstSeen": "2026-12-05T10:33:45.047Z",
+    "signature": "crore|mp",
+    "norm": 53.2
+  },
+  "-ai-investment-rush-has-peaked-nirmala-sitharaman-says-globa": {
+    "firstSeen": "2026-12-05T10:33:45.047Z",
+    "signature": "investor|mp",
+    "norm": 53.2
+  },
+  "kerala-s-former-bus-driver-becomes-india-s-most-subscribed-y": {
+    "firstSeen": "2026-12-05T10:33:45.047Z",
+    "signature": "bill|billion",
+    "norm": 53.2
+  },
+  "passage-of-women-s-reservation-bill-historic-decision-rajnat": {
+    "firstSeen": "2026-12-05T10:33:45.047Z",
+    "signature": "bill|lok sabha",
     "norm": 50.5
   },
-  "will-consider-even-death-penalty-for-cow-slaughter-madhya-pr": {
-    "firstSeen": "2026-12-05T01:44:11.800Z",
-    "signature": "death",
-    "norm": 48.2
+  "pharma-giants-to-converge-at-india-s-biggest-multisectoral-s": {
+    "firstSeen": "2026-12-05T10:33:45.047Z",
+    "signature": "mp|summit",
+    "norm": 50.5
   },
-  "-i-m-trying-for-broad-coalition-eisenkot-vows-emergency-govt": {
-    "firstSeen": "2026-12-05T01:44:11.800Z",
-    "signature": "coalition",
+  "-delimitation-is-not-gerrymandering-sitharaman-counters-oppo": {
+    "firstSeen": "2026-12-05T10:33:45.047Z",
+    "signature": "minister|opposition",
+    "norm": 48.7
+  },
+  "-tamil-nadu-ministers-need-more-exposure-nirmala-sitharaman-": {
+    "firstSeen": "2026-12-05T10:33:45.047Z",
+    "signature": "minister|mla",
+    "norm": 48.7
+  },
+  "man-and-his-dog-all-it-took-to-expose-the-sorry-state-of-cub": {
+    "firstSeen": "2026-12-05T10:33:45.047Z",
+    "signature": "defence|mp",
+    "norm": 48.7
+  },
+  "-women-s-quota-bill-would-not-have-been-implemented-had-we-w": {
+    "firstSeen": "2026-12-05T10:33:45.047Z",
+    "signature": "bill|mp",
+    "norm": 48.7
+  },
+  "telangana-farmers-poor-and-youth-suffered-most-in-3-year-con": {
+    "firstSeen": "2026-12-05T10:33:45.047Z",
+    "signature": "congress",
+    "norm": 45.9
+  },
+  "sowmiya-anbumani-urges-t-n-govt-to-adopt-prohibition-policy-": {
+    "firstSeen": "2026-12-05T10:33:45.047Z",
+    "signature": "policy",
+    "norm": 45.9
+  },
+  "china-misusing-interpol-red-notices-to-target-overseas-dissi": {
+    "firstSeen": "2026-12-05T10:33:45.047Z",
+    "signature": "china",
     "norm": 44
   },
-  "us-immigration-crackdown-ice-officer-shoots-man-near-san-ant": {
-    "firstSeen": "2026-12-05T01:44:11.800Z",
+  "bengal-biennale-2026-brings-new-attention-to-shantiniketan-s": {
+    "firstSeen": "2026-12-05T10:33:45.047Z",
+    "signature": "mp",
+    "norm": 44
+  },
+  "lion-kills-woman-in-gujarat-s-gir-somnath-500-villagers-join": {
+    "firstSeen": "2026-12-05T10:33:45.047Z",
+    "signature": "sudden|suddenly",
+    "norm": 44
+  },
+  "b-tech-student-ends-life-in-iit-madras": {
+    "firstSeen": "2026-12-05T10:33:45.047Z",
     "signature": "",
-    "norm": 36
+    "norm": 33.9
+  },
+  "florida-used-detector-dogs-to-hunt-pythons-years-before-robo": {
+    "firstSeen": "2026-12-05T10:33:45.047Z",
+    "signature": "",
+    "norm": 33.9
+  },
+  "samajwadi-party-youth-leader-shot-in-broad-daylight-in-sahar": {
+    "firstSeen": "2026-12-05T10:33:45.047Z",
+    "signature": "",
+    "norm": 33.9
   }
 }
