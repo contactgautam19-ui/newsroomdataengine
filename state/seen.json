@@ -1,102 +1,47 @@
 {
-  "pak-says-all-7-militants-dead-in-mining-camp-attack-which-ki": {
-    "firstSeen": "2026-12-05T19:12:34.920Z",
-    "signature": "attack|attack|dead|dead|film|footage|killed|killed|mp|pakistan",
-    "norm": 95.4
+  "indian-economy-on-a-sustained-growth-path-says-finance-minis": {
+    "firstSeen": "2026-12-06T01:37:56.330Z",
+    "signature": "economy|minister|row",
+    "norm": 65.6
   },
-  "yemen-s-houthis-attack-saudi-arabia-s-red-sea-port-as-coalit": {
-    "firstSeen": "2026-12-05T19:12:34.920Z",
-    "signature": "attack|attack|bomb|coalition",
-    "norm": 72.6
-  },
-  "nc-woman-spends-12k-on-flood-defence-fined-3k-court-revives-": {
-    "firstSeen": "2026-12-05T19:12:34.920Z",
-    "signature": "defence|flood|flood|row",
-    "norm": 71.4
-  },
-  "jayalalithaa-s-10th-death-anniversary-displays-widening-gulf": {
-    "firstSeen": "2026-12-05T19:12:34.920Z",
-    "signature": "actor|death|minister",
-    "norm": 62.5
-  },
-  "ladakh-lg-thanks-people-for-72-turnout-says-talks-with-mha-t": {
-    "firstSeen": "2026-12-05T19:12:34.920Z",
-    "signature": "election|election|governor|vote",
-    "norm": 61.8
-  },
-  "dmk-mla-vasantham-karthikeyan-arrested-over-threat-to-woman-": {
-    "firstSeen": "2026-12-05T19:12:34.920Z",
-    "signature": "mla|mp|threat",
+  "bihar-manipur-among-4-nda-led-states-to-hold-special-session": {
+    "firstSeen": "2026-12-06T01:37:56.330Z",
+    "signature": "bill|row|vote",
     "norm": 61.4
   },
-  "spicejet-s-vacant-slots-may-not-cool-airfares": {
-    "firstSeen": "2026-12-05T19:12:34.920Z",
-    "signature": "fuel|mp|price|prices",
-    "norm": 61.4
+  "just-like-that-will-an-expanded-parliament-revive-the-endang": {
+    "firstSeen": "2026-12-06T01:37:56.330Z",
+    "signature": "anger|lok sabha|parliament",
+    "norm": 59.7
   },
-  "pakistan-militants-storm-mining-project-and-take-foreign-hos": {
-    "firstSeen": "2026-12-05T19:12:34.920Z",
-    "signature": "pakistan|storm",
-    "norm": 55.4
+  "for-want-of-a-groyne-livelihood-struggle-of-kanniyakumari-fi": {
+    "firstSeen": "2026-12-06T01:37:56.330Z",
+    "signature": "iran|war",
+    "norm": 57.6
   },
-  "two-ias-officers-move-madras-high-court-seeking-documents-in": {
-    "firstSeen": "2026-12-05T19:12:34.920Z",
-    "signature": "crore|high court",
-    "norm": 55
+  "rjd-yet-to-decide-action-against-3-mps-who-cross-voted-on-de": {
+    "firstSeen": "2026-12-06T01:37:56.330Z",
+    "signature": "bill|mp|vote",
+    "norm": 52.7
   },
-  "3-gujarat-engineers-suspended-over-irrigation-water-delay-in": {
-    "firstSeen": "2026-12-05T19:12:34.920Z",
-    "signature": "chief minister|minister|mp",
-    "norm": 50.9
-  },
-  "omar-abdullah-says-rashid-s-vote-ruhullah-s-exit-helped-bjp-": {
-    "firstSeen": "2026-12-05T19:12:34.920Z",
-    "signature": "bjp|vote",
-    "norm": 48.7
-  },
-  "tamil-nadu-may-have-70-scheduled-caste-four-st-assembly-seat": {
-    "firstSeen": "2026-12-05T19:12:34.920Z",
-    "signature": "bill",
+  "centre-eyes-20-25-hike-in-gender-budget-for-2027-28": {
+    "firstSeen": "2026-12-06T01:37:56.330Z",
+    "signature": "budget",
     "norm": 45.9
-  },
-  "michael-caine-s-10-511-rolls-royce-bought-before-he-could-dr": {
-    "firstSeen": "2026-12-05T19:12:34.920Z",
-    "signature": "mp",
-    "norm": 44
   },
   "jamiat-seeks-apology-from-amit-shah-for-remark-against-musli": {
     "firstSeen": "2026-12-05T19:12:34.920Z",
     "signature": "amit shah",
-    "norm": 44
+    "norm": 40.8
   },
-  "chennai-mayor-launches-projects-for-children": {
-    "firstSeen": "2026-12-05T19:12:34.920Z",
+  "mahakumbh-activities-in-2025-caused-dip-in-water-quality-in-": {
+    "firstSeen": "2026-12-06T01:37:56.330Z",
     "signature": "",
     "norm": 36
   },
-  "chennai-corporation-holds-door-to-door-drive-to-promote-wast": {
-    "firstSeen": "2026-12-05T19:12:34.920Z",
+  "-i-am-not-a-hero-luigi-mangione-apologises-for-killing-unite": {
+    "firstSeen": "2026-12-06T01:37:56.330Z",
     "signature": "",
     "norm": 36
-  },
-  "30-year-study-shows-how-childhood-friendships-may-shape-adul": {
-    "firstSeen": "2026-12-05T19:12:34.920Z",
-    "signature": "",
-    "norm": 33.9
-  },
-  "texas-hikers-find-bison-bones-dig-reveals-hunting-site-used-": {
-    "firstSeen": "2026-12-05T19:12:34.920Z",
-    "signature": "",
-    "norm": 33.9
-  },
-  "man-arrested-for-murdering-co-worker-over-mobile-phone-in-be": {
-    "firstSeen": "2026-12-05T19:12:34.920Z",
-    "signature": "",
-    "norm": 33.9
-  },
-  "dept-of-medical-genetics-to-come-up-at-thiruvananthapuram-me": {
-    "firstSeen": "2026-12-05T19:12:34.920Z",
-    "signature": "",
-    "norm": 33.9
   }
 }
