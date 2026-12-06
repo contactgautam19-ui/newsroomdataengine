@@ -1,47 +1,177 @@
 {
-  "indian-economy-on-a-sustained-growth-path-says-finance-minis": {
-    "firstSeen": "2026-12-06T01:37:56.330Z",
-    "signature": "economy|minister|row",
-    "norm": 65.6
+  "maharashtra-cm-devendra-fadnavis-bjp-leader-nishikant-dubey-": {
+    "firstSeen": "2026-12-06T10:14:32.790Z",
+    "signature": "bjp|chief minister|hospital|maharashtra|minister|war",
+    "norm": 83.2
   },
-  "bihar-manipur-among-4-nda-led-states-to-hold-special-session": {
-    "firstSeen": "2026-12-06T01:37:56.330Z",
-    "signature": "bill|row|vote",
-    "norm": 61.4
+  "purnekar-murder-case-sit-to-examine-bank-crypto-transactions": {
+    "firstSeen": "2026-12-06T10:14:32.790Z",
+    "signature": "attack|attack|brutal|cry|dead|dead|exam",
+    "norm": 82.9
   },
-  "just-like-that-will-an-expanded-parliament-revive-the-endang": {
-    "firstSeen": "2026-12-06T01:37:56.330Z",
-    "signature": "anger|lok sabha|parliament",
-    "norm": 59.7
+  "no-mla-from-sharad-pawar-s-party-at-opposition-meet-ahead-of": {
+    "firstSeen": "2026-12-06T10:14:32.790Z",
+    "signature": "maharashtra|mla|mp|opposition|rohit|war",
+    "norm": 78.5
   },
-  "for-want-of-a-groyne-livelihood-struggle-of-kanniyakumari-fi": {
-    "firstSeen": "2026-12-06T01:37:56.330Z",
-    "signature": "iran|war",
+  "pakistan-s-reko-diq-attack-what-happened-during-the-deadly-h": {
+    "firstSeen": "2026-12-06T10:14:32.790Z",
+    "signature": "attack|attack|dead|dead|pakistan",
+    "norm": 75.9
+  },
+  "keralam-assembly-opposition-stages-walkout-over-price-rise": {
+    "firstSeen": "2026-12-06T10:14:32.790Z",
+    "signature": "congress|minister|mp|opposition|price|prices|unprecedented",
+    "norm": 72
+  },
+  "-muzaffarnagar-was-burning-akhilesh-was-watching-dance-in-sa": {
+    "firstSeen": "2026-12-06T10:14:32.790Z",
+    "signature": "minister|president|rally|rally|riot|watch",
+    "norm": 71.6
+  },
+  "pm-modi-s-thiruparankundram-visit-live-pm-to-visit-murugan-t": {
+    "firstSeen": "2026-12-06T10:14:32.790Z",
+    "signature": "modi|modi|mp|row",
+    "norm": 71.6
+  },
+  "us-loses-6-000-jobs-in-november-despite-92-000-forecast-unem": {
+    "firstSeen": "2026-12-06T10:14:32.790Z",
+    "signature": "jobs|mp|star|surprising",
+    "norm": 66
+  },
+  "-release-full-video-of-remarks-on-smriti-irani-kangana-ranau": {
+    "firstSeen": "2026-12-06T10:14:32.790Z",
+    "signature": "bjp|congress|iran|video",
+    "norm": 65.3
+  },
+  "pm-in-madurai-live-modi-to-visit-thirupparankundram-temple-t": {
+    "firstSeen": "2026-12-06T10:14:32.790Z",
+    "signature": "minister|modi|modi|mp|prime minister",
+    "norm": 64.6
+  },
+  "a-warship-with-no-sailors-china-s-new-trimaran-packs-missile": {
+    "firstSeen": "2026-12-06T10:14:32.790Z",
+    "signature": "china|drone|war",
+    "norm": 62.8
+  },
+  "pakistan-s-195-billion-money-laundering-alarm-digital-banks-": {
+    "firstSeen": "2026-12-06T10:14:32.790Z",
+    "signature": "bill|billion|pakistan",
     "norm": 57.6
   },
-  "rjd-yet-to-decide-action-against-3-mps-who-cross-voted-on-de": {
-    "firstSeen": "2026-12-06T01:37:56.330Z",
-    "signature": "bill|mp|vote",
-    "norm": 52.7
+  "pm-modi-s-tirupparankundram-visit-on-babri-masjid-demolition": {
+    "firstSeen": "2026-12-06T10:14:32.790Z",
+    "signature": "modi|modi",
+    "norm": 57.1
   },
-  "centre-eyes-20-25-hike-in-gender-budget-for-2027-28": {
-    "firstSeen": "2026-12-06T01:37:56.330Z",
-    "signature": "budget",
+  "-olympic-games-will-come-to-india-the-question-remains-when-": {
+    "firstSeen": "2026-12-06T10:14:32.790Z",
+    "signature": "gold|mp",
+    "norm": 55.4
+  },
+  "no-ncp-sp-as-maharashtra-opposition-leaders-meet-what-it-mea": {
+    "firstSeen": "2026-12-06T10:14:32.790Z",
+    "signature": "maharashtra|opposition",
+    "norm": 55.4
+  },
+  "udf-meeting-on-december-10-after-months-of-hand-wringing-ove": {
+    "firstSeen": "2026-12-06T10:14:32.790Z",
+    "signature": "alliance|coalition|policy|ruling",
+    "norm": 53.9
+  },
+  "australia-launches-ai-bluebottle-sting-forecast-for-250-beac": {
+    "firstSeen": "2026-12-06T10:14:32.790Z",
+    "signature": "actor|exam",
+    "norm": 53.9
+  },
+  "cmc-clears-292-encroachments-reclaims-14-78-km-of-roads-and-": {
+    "firstSeen": "2026-12-06T10:14:32.790Z",
+    "signature": "mp|record",
+    "norm": 52
+  },
+  "swiss-woman-leaves-dubai-career-to-run-free-school-for-180-w": {
+    "firstSeen": "2026-12-06T10:14:32.790Z",
+    "signature": "mp|star",
+    "norm": 51.7
+  },
+  "nc-a-divided-house-after-brief-lull-disgruntled-mlas-meet-ag": {
+    "firstSeen": "2026-12-06T10:14:32.790Z",
+    "signature": "khan|mla",
+    "norm": 51.7
+  },
+  "in-setback-to-bjp-congress-wins-big-in-ladakh-s-1st-council-": {
+    "firstSeen": "2026-12-06T10:14:32.790Z",
+    "signature": "bjp|congress|poll",
+    "norm": 50.9
+  },
+  "-i-m-still-alive-mayawati-hits-back-at-rivals-hints-at-passi": {
+    "firstSeen": "2026-12-06T10:14:32.790Z",
+    "signature": "mp|poll",
+    "norm": 50.5
+  },
+  "dmk-expels-former-minister-mano-thangaraj-over-delimitation-": {
+    "firstSeen": "2026-12-06T10:14:32.790Z",
+    "signature": "bill|minister",
+    "norm": 48.7
+  },
+  "toisa-2026-gulveer-singh-lovlina-borgohain-and-nishad-kumar-": {
+    "firstSeen": "2026-12-06T10:14:32.790Z",
+    "signature": "war",
+    "norm": 46.3
+  },
+  "karthika-brahmotsavalu-commenced-at-tiruchanoor": {
+    "firstSeen": "2026-12-06T10:14:32.790Z",
+    "signature": "mp",
     "norm": 45.9
   },
-  "jamiat-seeks-apology-from-amit-shah-for-remark-against-musli": {
-    "firstSeen": "2026-12-05T19:12:34.920Z",
-    "signature": "amit shah",
-    "norm": 40.8
+  "dalal-street-outlook-fed-s-decision-fii-flows-and-crude-to-g": {
+    "firstSeen": "2026-12-06T10:14:32.790Z",
+    "signature": "stock market",
+    "norm": 44
   },
-  "mahakumbh-activities-in-2025-caused-dip-in-water-quality-in-": {
-    "firstSeen": "2026-12-06T01:37:56.330Z",
+  "texas-man-says-he-built-motorcycle-shop-before-marriage-wife": {
+    "firstSeen": "2026-12-06T10:14:32.790Z",
+    "signature": "ruling",
+    "norm": 44
+  },
+  "assembly-panel-recommends-45-seat-reservation-for-keralam-do": {
+    "firstSeen": "2026-12-06T10:14:32.790Z",
+    "signature": "bill",
+    "norm": 44
+  },
+  "12-years-since-mh370-vanished-malaysia-launches-fresh-search": {
+    "firstSeen": "2026-12-06T10:14:32.790Z",
     "signature": "",
     "norm": 36
   },
-  "-i-am-not-a-hero-luigi-mangione-apologises-for-killing-unite": {
-    "firstSeen": "2026-12-06T01:37:56.330Z",
+  "anna-university-scientists-help-zero-in-on-tiger-that-escape": {
+    "firstSeen": "2026-12-06T10:14:32.790Z",
     "signature": "",
     "norm": 36
+  },
+  "-reputation-belongs-to-those-who-stand-straight-mahua-on-kir": {
+    "firstSeen": "2026-12-06T10:14:32.790Z",
+    "signature": "",
+    "norm": 36
+  },
+  "bank-of-america-s-former-india-ceo-kaku-nakhate-dies": {
+    "firstSeen": "2026-12-06T10:14:32.790Z",
+    "signature": "",
+    "norm": 36
+  },
+  "french-teen-allegedly-raped-by-hotel-worker-in-goa-zero-fir-": {
+    "firstSeen": "2026-12-06T10:14:32.790Z",
+    "signature": "",
+    "norm": 33.9
+  },
+  "ncw-chief-asks-media-to-spotlight-grassroots-work-of-women-a": {
+    "firstSeen": "2026-12-06T10:14:32.790Z",
+    "signature": "",
+    "norm": 33.9
+  },
+  "-will-capture-escaped-tiger-today-forest-officials-intensify": {
+    "firstSeen": "2026-12-06T10:14:32.790Z",
+    "signature": "",
+    "norm": 33.9
   }
 }
