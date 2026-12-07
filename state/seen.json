@@ -1,91 +1,211 @@
 {
-  "telangana-issues-nipah-virus-prevention-advisory-multiple-di": {
-    "firstSeen": "2026-12-07T01:49:50.779Z",
-    "signature": "alert|ipl|mp|war",
-    "norm": 75.9
+  "telangana-to-host-next-global-investment-summit-in-june-2027": {
+    "firstSeen": "2026-12-07T11:24:52.901Z",
+    "signature": "chief minister|investor|killed|killed|minister|policy|row|summit",
+    "norm": 85.4
   },
-  "israel-s-gadi-eisenkot-ready-to-form-government-oust-benjami": {
-    "firstSeen": "2026-12-07T01:49:50.779Z",
-    "signature": "election|election|israel|mp|parliament|president",
-    "norm": 68
+  "assailants-open-fire-at-sad-district-president-s-office-in-l": {
+    "firstSeen": "2026-12-07T11:24:52.901Z",
+    "signature": "attack|attack|fire|fire|president",
+    "norm": 76.3
   },
-  "us-downs-own-f-16-fighter-jet-near-hormuz-in-mistargeting-in": {
-    "firstSeen": "2026-12-07T01:49:50.779Z",
-    "signature": "defence|iran|star",
-    "norm": 64.2
+  "actor-imran-khan-apologises-to-bombay-hc-over-sir-protest-ge": {
+    "firstSeen": "2026-12-07T11:24:52.901Z",
+    "signature": "actor|bomb|khan|protest|protest",
+    "norm": 73.3
   },
-  "cemex-to-pay-100-000-to-florida-woman-fired-over-request-to-": {
-    "firstSeen": "2026-12-07T01:49:50.779Z",
-    "signature": "fire|fire|mp",
-    "norm": 62.8
+  "candidates-absence-at-uppsc-exam-a-vote-of-no-confidence-in-": {
+    "firstSeen": "2026-12-07T11:24:52.901Z",
+    "signature": "exam|lakh|opposition|rahul gandhi|vote|yogi",
+    "norm": 71
   },
-  "conspiracy-to-stop-lamp-lighting-in-madurai-pm-modi-in-tamil": {
-    "firstSeen": "2026-12-07T01:49:50.779Z",
-    "signature": "modi|modi|mp",
-    "norm": 59.7
+  "political-storm-erupts-as-sp-leader-equates-azam-khan-with-l": {
+    "firstSeen": "2026-12-07T11:24:52.901Z",
+    "signature": "congress|khan|mp|storm",
+    "norm": 66.7
   },
-  "priyanka-gandhi-s-son-raihan-vadra-to-marry-fiancee-aviva-ba": {
-    "firstSeen": "2026-12-07T01:49:50.779Z",
-    "signature": "mp|rahul gandhi|wedding",
-    "norm": 57.9
+  "sp-leader-azam-khan-compared-to-lord-ram-prophet-bjp-demands": {
+    "firstSeen": "2026-12-07T11:24:52.901Z",
+    "signature": "bjp|controversy|khan|mp",
+    "norm": 66.7
   },
-  "rjd-hits-back-at-tmc-amid-row-over-india-bloc-strategy-snub": {
-    "firstSeen": "2026-12-07T01:49:50.779Z",
-    "signature": "mp|row",
+  "imran-khan-gets-2-weeks-in-leave-india-notice-case-bombay-hc": {
+    "firstSeen": "2026-12-07T11:24:52.901Z",
+    "signature": "actor|bomb|high court|khan",
+    "norm": 66
+  },
+  "invest-telangana-global-summit-begins-with-investment-propos": {
+    "firstSeen": "2026-12-07T11:24:52.901Z",
+    "signature": "adani|crore|lakh|summit",
+    "norm": 64.6
+  },
+  "-afghanistan-is-safe-taliban-foreign-minister-defends-5-year": {
+    "firstSeen": "2026-12-07T11:24:52.901Z",
+    "signature": "investor|khan|minister|mp",
+    "norm": 64.6
+  },
+  "ny-girl-10-returns-10-000-bottles-and-cans-to-raise-500-for-": {
+    "firstSeen": "2026-12-07T11:24:52.901Z",
+    "signature": "fund|mp|war",
+    "norm": 63.9
+  },
+  "after-ayes-in-parliament-rjd-says-no-as-bihar-assembly-ratif": {
+    "firstSeen": "2026-12-07T11:24:52.901Z",
+    "signature": "bill|chief minister|minister|modi|modi|parliament|prime minister",
+    "norm": 63.7
+  },
+  "stock-market-highlights-sensex-today-sensex-closes-600-point": {
+    "firstSeen": "2026-12-07T11:24:52.901Z",
+    "signature": "fear|nifty|price|prices|sensex|stock market",
+    "norm": 63.4
+  },
+  "-will-provide-ecosystem-for-your-growth-revanth-reddy-tells-": {
+    "firstSeen": "2026-12-07T11:24:52.901Z",
+    "signature": "economy|investor|row|trillion",
+    "norm": 61.8
+  },
+  "-introspect-on-your-own-record-india-hits-back-at-pakistan-o": {
+    "firstSeen": "2026-12-07T11:24:52.901Z",
+    "signature": "ayodhya|pakistan|record",
+    "norm": 61.1
+  },
+  "homegrown-1-000-km-kal-strike-drone-tested-in-rajasthan-amid": {
+    "firstSeen": "2026-12-07T11:24:52.901Z",
+    "signature": "drone|mp|row",
+    "norm": 61.1
+  },
+  "bombay-hc-extends-protection-to-actor-imran-khan-against-lea": {
+    "firstSeen": "2026-12-07T11:24:52.901Z",
+    "signature": "actor|bomb|khan",
+    "norm": 59.3
+  },
+  "british-businessman-jailed-in-dubai-over-bank-loan-returns-t": {
+    "firstSeen": "2026-12-07T11:24:52.901Z",
+    "signature": "fraud|mp",
     "norm": 55.4
   },
-  "alice-huang-may-face-doj-criminal-probe-over-fara-violations": {
-    "firstSeen": "2026-12-07T01:49:50.779Z",
-    "signature": "china|exam",
-    "norm": 55.4
+  "mayawati-s-abhi-main-zinda-hoon-call-can-bsp-revive-its-2007": {
+    "firstSeen": "2026-12-07T11:24:52.901Z",
+    "signature": "coalition|mp|opposition|poll",
+    "norm": 53.9
   },
-  "hijab-70cc-engine-amp-more-iran-s-women-riders-get-motorcycl": {
-    "firstSeen": "2026-12-07T01:49:50.779Z",
-    "signature": "iran|mp",
-    "norm": 55.4
+  "invest-telangana-global-summit-in-hyderabad-live-govt-unveil": {
+    "firstSeen": "2026-12-07T11:24:52.901Z",
+    "signature": "chief minister|defence|minister|summit",
+    "norm": 53.9
   },
-  "at-2-west-bengal-toddler-recites-8-bilingual-tongue-twisters": {
-    "firstSeen": "2026-12-07T01:49:50.779Z",
-    "signature": "row|twist",
-    "norm": 54.2
+  "-double-standards-congress-severs-ties-with-rjd-over-mps-bac": {
+    "firstSeen": "2026-12-07T11:24:52.901Z",
+    "signature": "alliance|bill|congress|mp|parliament|president",
+    "norm": 52.9
   },
-  "rjd-to-oppose-delimitation-linked-women-s-quota-bill-in-biha": {
-    "firstSeen": "2026-12-07T01:49:50.779Z",
-    "signature": "bill|rahul gandhi",
+  "supreme-court-refuses-to-stay-madhya-pradesh-hc-order-on-obc": {
+    "firstSeen": "2026-12-07T11:24:52.901Z",
+    "signature": "congress|high court|supreme court",
+    "norm": 52.7
+  },
+  "akhilesh-suspects-two-sp-mps-holed-up-in-bjp-leader-s-office": {
+    "firstSeen": "2026-12-07T11:24:52.901Z",
+    "signature": "bill|bjp|mp|parliament|vote",
+    "norm": 52.6
+  },
+  "west-bengal-assembly-passes-bills-to-simplify-investment-cle": {
+    "firstSeen": "2026-12-07T11:24:52.901Z",
+    "signature": "bill|mp",
     "norm": 50.5
   },
-  "nipah-scare-why-telangana-has-warned-against-consuming-palm-": {
-    "firstSeen": "2026-12-07T01:49:50.779Z",
-    "signature": "war",
+  "manipur-assembly-passes-resolution-to-ratify-132nd-constitut": {
+    "firstSeen": "2026-12-07T11:24:52.901Z",
+    "signature": "chief minister|minister",
+    "norm": 48.7
+  },
+  "kasaragod-mp-rajmohan-unnithan-hits-back-at-bribery-allegati": {
+    "firstSeen": "2026-12-07T11:24:52.901Z",
+    "signature": "congress|mp",
+    "norm": 48.7
+  },
+  "canada-rupture-and-reset-in-ties-with-india": {
+    "firstSeen": "2026-12-07T11:24:52.901Z",
+    "signature": "exam",
     "norm": 48.2
   },
-  "guatemala-archaeologists-uncover-1-500-year-old-maya-royal-t": {
-    "firstSeen": "2026-12-07T01:49:50.779Z",
-    "signature": "cry",
+  "will-visit-ayodhya-when-lord-ram-calls-me-akhilesh-yadav": {
+    "firstSeen": "2026-12-07T11:24:52.901Z",
+    "signature": "ayodhya",
     "norm": 48.2
   },
-  "guru-setu-launched-for-17-lakh-higher-education-teachers": {
-    "firstSeen": "2026-12-07T01:49:50.779Z",
-    "signature": "lakh",
+  "ex-general-eisenkot-forms-israeli-government-what-s-next-": {
+    "firstSeen": "2026-12-07T11:24:52.901Z",
+    "signature": "israel",
+    "norm": 46.3
+  },
+  "sc-issues-notice-to-centre-on-pil-seeking-uniform-journalist": {
+    "firstSeen": "2026-12-07T11:24:52.901Z",
+    "signature": "exam",
+    "norm": 46.3
+  },
+  "live-nasdaq-futures-fall-as-ai-anxiety-grips-tech-stocks-ahe": {
+    "firstSeen": "2026-12-07T11:24:52.901Z",
+    "signature": "stocks",
     "norm": 45.9
   },
-  "careless-handling-of-lpg-cylinders-raises-safety-concerns-am": {
-    "firstSeen": "2026-12-07T01:49:50.779Z",
-    "signature": "mp",
-    "norm": 45.9
-  },
-  "will-your-vande-bharat-ticket-include-compulsory-meal-charge": {
-    "firstSeen": "2026-12-07T01:49:50.779Z",
+  "poor-food-complaints-prompt-railways-to-rope-in-top-brands-f": {
+    "firstSeen": "2026-12-07T11:24:52.901Z",
     "signature": "mp",
     "norm": 44
   },
-  "the-city-that-shines-only-when-vips-come-visiting": {
-    "firstSeen": "2026-12-07T01:49:50.779Z",
-    "signature": "",
-    "norm": 36
+  "allow-gadgets-in-session-move-to-paperless-legislature-membe": {
+    "firstSeen": "2026-12-07T11:24:52.901Z",
+    "signature": "cabinet",
+    "norm": 44
   },
-  "power-subsidy-opt-in-rollout-postponed-in-delhi": {
-    "firstSeen": "2026-12-07T01:49:50.779Z",
+  "punjab-government-announces-state-of-the-art-museum-for-guru": {
+    "firstSeen": "2026-12-07T11:24:52.901Z",
+    "signature": "minister",
+    "norm": 44
+  },
+  "supreme-court-notes-govt-s-new-panel-to-review-ugc-diversity": {
+    "firstSeen": "2026-12-07T11:24:52.901Z",
+    "signature": "supreme court",
+    "norm": 44
+  },
+  "declining-public-funding-a-challenge-for-universities-privat": {
+    "firstSeen": "2026-12-07T11:24:52.901Z",
+    "signature": "fund",
+    "norm": 44
+  },
+  "from-gushtaba-to-rogan-josh-rahul-gandhi-returns-to-iconic-s": {
+    "firstSeen": "2026-12-07T11:24:52.901Z",
+    "signature": "rahul gandhi",
+    "norm": 44
+  },
+  "delhi-hc-says-wife-s-maintenance-must-reflect-estranged-husb": {
+    "firstSeen": "2026-12-07T11:24:52.901Z",
+    "signature": "high court",
+    "norm": 44
+  },
+  "ex-nasa-contractor-stole-40-000-rover-wheel-listed-it-for-2-": {
+    "firstSeen": "2026-12-07T11:24:52.901Z",
+    "signature": "actor",
+    "norm": 42.4
+  },
+  "iit-b-student-suicide-hc-pulls-up-police-over-delay-in-phone": {
+    "firstSeen": "2026-12-07T11:24:52.901Z",
+    "signature": "sharma",
+    "norm": 42.4
+  },
+  "are-pigeons-spying-on-you-russia-s-bizarre-experiment-to-cre": {
+    "firstSeen": "2026-12-07T11:24:52.901Z",
+    "signature": "drone",
+    "norm": 40.7
+  },
+  "-log-gaddar-hain-raut-says-ncp-sp-rjd-won-t-be-invited-for-i": {
+    "firstSeen": "2026-12-07T11:24:52.901Z",
+    "signature": "",
+    "norm": 33.9
+  },
+  "florida-family-discovers-1960s-letters-hidden-for-20-years-t": {
+    "firstSeen": "2026-12-07T11:24:52.901Z",
     "signature": "",
     "norm": 33.9
   }
