@@ -1,82 +1,247 @@
 {
-  "trump-s-iran-war-in-strategic-limbo-us-military-still-figuri": {
-    "firstSeen": "2026-12-08T01:51:25.780Z",
-    "signature": "iran|mp|president|trump|trump|war",
-    "norm": 76.9
+  "pm-modi-s-shraap-twist-to-aap-at-punjab-rally-attack-over-dr": {
+    "firstSeen": "2026-12-08T13:05:22.157Z",
+    "signature": "aap|attack|attack|modi|modi|rally|rally|twist|vote",
+    "norm": 93.8
   },
-  "mark-carney-says-i-look-forward-to-the-visit-ahead-of-pm-mod": {
-    "firstSeen": "2026-12-08T01:51:25.780Z",
-    "signature": "modi|modi|rally|rally|war",
-    "norm": 76.8
+  "german-state-elects-far-right-premier-for-1st-time-since-wor": {
+    "firstSeen": "2026-12-08T13:05:22.157Z",
+    "signature": "earthquake|earthquake|mp|trump|trump|war",
+    "norm": 84.8
   },
-  "350-under-surveillance-after-two-suspected-nipah-deaths-in-t": {
-    "firstSeen": "2026-12-08T01:51:25.780Z",
-    "signature": "death|hospital|mp",
-    "norm": 66
+  "akhilesh-yadav-s-curse-of-ram-warning-as-ayodhya-seers-prote": {
+    "firstSeen": "2026-12-08T13:05:22.157Z",
+    "signature": "ayodhya|protest|protest|ram mandir|war|warning",
+    "norm": 82.9
   },
-  "three-injured-in-compressor-blast-at-private-hospital-in-kad": {
-    "firstSeen": "2026-12-08T01:51:25.780Z",
-    "signature": "blast|hospital|injured|mp",
-    "norm": 65.1
+  "parachute-stunt-from-noida-building-goes-viral-police-probe-": {
+    "firstSeen": "2026-12-08T13:05:22.157Z",
+    "signature": "mp|video|viral|viral|viral",
+    "norm": 75.5
   },
-  "xmas-amp-new-year-airfares-hit-record-highs-mumbai-port-blai": {
-    "firstSeen": "2026-12-08T01:51:25.780Z",
-    "signature": "mp|record|record high",
+  "750-guests-helicopter-carrying-cash-box-and-a-fake-india-us-": {
+    "firstSeen": "2026-12-08T13:05:22.157Z",
+    "signature": "crore|deal|defence|fraud|investor",
+    "norm": 71.6
+  },
+  "aap-congress-conspired-to-deny-women-s-quota-trapped-punjab-": {
+    "firstSeen": "2026-12-08T13:05:22.157Z",
+    "signature": "aap|bjp|chief minister|congress|minister|modi|modi|rally|rally",
+    "norm": 70.8
+  },
+  "-danav-rakshas-asura-akhilesh-yadav-s-donation-theft-attack-": {
+    "firstSeen": "2026-12-08T13:05:22.157Z",
+    "signature": "attack|attack|ayodhya",
+    "norm": 69.6
+  },
+  "akhilesh-yadav-s-ayodhya-visit-can-it-change-up-polls-2027-p": {
+    "firstSeen": "2026-12-08T13:05:22.157Z",
+    "signature": "ayodhya|bjp|election|election|mp|poll|vote",
+    "norm": 68.5
+  },
+  "india-canada-trade-deal-uncertain-days-ahead-of-modi-s-visit": {
+    "firstSeen": "2026-12-08T13:05:22.157Z",
+    "signature": "deal|modi|modi",
+    "norm": 65.6
+  },
+  "trump-waives-off-netanyahu-s-call-in-big-snub-what-white-hou": {
+    "firstSeen": "2026-12-08T13:05:22.157Z",
+    "signature": "israel|mp|trump|trump",
+    "norm": 65
+  },
+  "-khisiyani-billi-foreign-secretary-misri-s-dig-at-ex-pak-dip": {
+    "firstSeen": "2026-12-08T13:05:22.157Z",
+    "signature": "bill|g20|ipl|pakistan|summit",
+    "norm": 64.6
+  },
+  "six-killed-after-boat-capsizes-in-sone-river-in-bihar-s-roht": {
+    "firstSeen": "2026-12-08T13:05:22.157Z",
+    "signature": "killed|killed|tragedy",
+    "norm": 64.5
+  },
+  "-lord-ram-won-t-allow-chadhawa-chori-again-akhilesh-yadav-ta": {
+    "firstSeen": "2026-12-08T13:05:22.157Z",
+    "signature": "ayodhya|bjp|mp|vote",
+    "norm": 63.5
+  },
+  "ranthambore-tiger-tranquilised-rescued-after-reaching-rajast": {
+    "firstSeen": "2026-12-08T13:05:22.157Z",
+    "signature": "rescue|rescue|star",
+    "norm": 61.4
+  },
+  "no-existing-look-out-circular-against-tina-ambani-ed-tells-d": {
+    "firstSeen": "2026-12-08T13:05:22.157Z",
+    "signature": "actor|ambani|high court|mp",
+    "norm": 61.4
+  },
+  "-lord-ram-has-set-evms-for-us-akhilesh-yadav-raises-fund-the": {
+    "firstSeen": "2026-12-08T13:05:22.157Z",
+    "signature": "fund|mp|poll|vote",
+    "norm": 61.4
+  },
+  "karnataka-s-free-bus-travel-for-women-leaves-rs-6-365-crore-": {
+    "firstSeen": "2026-12-08T13:05:22.157Z",
+    "signature": "congress|crore|record",
     "norm": 60.7
   },
-  "delimitation-bill-ratified-by-5-states-more-to-follow": {
-    "firstSeen": "2026-12-08T01:51:25.780Z",
-    "signature": "bill|maharashtra|vote",
+  "liquor-prices-set-to-rise-by-20-25-in-delhi-as-government-ap": {
+    "firstSeen": "2026-12-08T13:05:22.157Z",
+    "signature": "crore|policy|price|prices",
     "norm": 59.7
   },
-  "maatrubhumi-collection-day-3-live-updates-apoorva-lakhia-adm": {
-    "firstSeen": "2026-12-08T01:51:25.780Z",
-    "signature": "film|khan|lakh|star",
-    "norm": 58.9
+  "four-children-among-six-dead-after-boat-capsizes-in-rohtas-b": {
+    "firstSeen": "2026-12-08T13:05:22.157Z",
+    "signature": "dead|dead",
+    "norm": 59.3
   },
-  "3-nyc-teens-charged-with-murder-after-chinese-immigrant-s-de": {
-    "firstSeen": "2026-12-08T01:51:25.780Z",
-    "signature": "china|death",
+  "what-is-nipah-virus-decoding-the-disease-after-two-deaths-in": {
+    "firstSeen": "2026-12-08T13:05:22.157Z",
+    "signature": "death|outbreak",
+    "norm": 59.3
+  },
+  "india-us-trade-deal-likely-to-be-concluded-in-coming-days-go": {
+    "firstSeen": "2026-12-08T13:05:22.157Z",
+    "signature": "deal|minister|mp",
+    "norm": 57.6
+  },
+  "beneath-the-waves-a-race-for-dominance-india-s-ageing-submar": {
+    "firstSeen": "2026-12-08T13:05:22.157Z",
+    "signature": "acquisition|mp|navy",
+    "norm": 57.6
+  },
+  "nipah-virus-telangana-health-dept-issues-precautions-to-be-t": {
+    "firstSeen": "2026-12-08T13:05:22.157Z",
+    "signature": "hospital|mp",
     "norm": 57.1
   },
-  "daughter-denied-share-in-father-s-land-over-gharjamai-tradit": {
-    "firstSeen": "2026-12-08T01:51:25.780Z",
-    "signature": "high court|khan",
-    "norm": 53.5
+  "-utterly-reprehensible-akhilesh-accuses-bjp-workers-of-vanda": {
+    "firstSeen": "2026-12-08T13:05:22.157Z",
+    "signature": "ayodhya|bjp",
+    "norm": 57.1
   },
-  "bihar-upgrades-lalu-prasad-and-rabri-devi-s-security-cover-t": {
-    "firstSeen": "2026-12-08T01:51:25.780Z",
-    "signature": "congress|mp|vote",
-    "norm": 52.7
+  "indian-origin-nasa-astronaut-anil-menon-runs-memphis-maratho": {
+    "firstSeen": "2026-12-08T13:05:22.157Z",
+    "signature": "mp|row",
+    "norm": 57.1
   },
-  "a-canadian-judge-ruled-a-lifetime-right-to-occupy-a-home-did": {
-    "firstSeen": "2026-12-08T01:51:25.780Z",
-    "signature": "mp|ruling",
+  "maharashtra-assembly-ratifies-delimitation-bill": {
+    "firstSeen": "2026-12-08T13:05:22.157Z",
+    "signature": "bill|maharashtra",
+    "norm": 55.4
+  },
+  "dodging-traps-roaming-around-chennai-s-man-eating-tiger-cont": {
+    "firstSeen": "2026-12-08T13:05:22.157Z",
+    "signature": "rescue|rescue",
+    "norm": 54.2
+  },
+  "liquor-price-hike-to-licensing-rules-key-questions-answered-": {
+    "firstSeen": "2026-12-08T13:05:22.157Z",
+    "signature": "policy|price",
+    "norm": 53.2
+  },
+  "spicejet-crisis-govt-gives-airline-more-time-to-reorganise-s": {
+    "firstSeen": "2026-12-08T13:05:22.157Z",
+    "signature": "fund|mp",
+    "norm": 53.2
+  },
+  "keralam-assembly-passes-psc-amendment-bill-to-enable-permane": {
+    "firstSeen": "2026-12-08T13:05:22.157Z",
+    "signature": "bill|minister",
     "norm": 50.5
   },
-  "supreme-court-will-have-final-say-on-ugc-equity-rules-review": {
-    "firstSeen": "2026-12-08T01:51:25.780Z",
-    "signature": "mp|supreme court",
+  "wave-takes-4-carat-ring-at-california-proposal-jeweller-repl": {
+    "firstSeen": "2026-12-08T13:05:22.157Z",
+    "signature": "celebrity|pictures",
+    "norm": 50.5
+  },
+  "liquor-to-get-costlier-from-april-1-as-delhi-approves-new-ex": {
+    "firstSeen": "2026-12-08T13:05:22.157Z",
+    "signature": "mp|policy",
     "norm": 48.7
   },
-  "bill-to-regulate-use-of-government-premises-proposal-on-reve": {
-    "firstSeen": "2026-12-08T01:51:25.780Z",
-    "signature": "bill|congress",
+  "anish-gawande-joins-abhijeet-dipke-s-cjp-day-after-resigning": {
+    "firstSeen": "2026-12-08T13:05:22.157Z",
+    "signature": "bill|parliament",
     "norm": 48.7
   },
-  "a-mother-s-homemade-podis-became-a-successful-us-business": {
-    "firstSeen": "2026-12-08T01:51:25.780Z",
-    "signature": "war",
-    "norm": 48.2
+  "dsc-a21-joins-navy-strengthens-underwater-support-capability": {
+    "firstSeen": "2026-12-08T13:05:22.157Z",
+    "signature": "mp|navy",
+    "norm": 48.7
   },
-  "government-forms-committee-to-review-financial-and-pension-a": {
-    "firstSeen": "2026-12-08T01:51:25.780Z",
+  "vanjangi-meghala-kondalu-in-andhra-pradesh-to-reopen-to-tour": {
+    "firstSeen": "2026-12-08T13:05:22.157Z",
+    "signature": "cyclone",
+    "norm": 46.3
+  },
+  "it-happens-only-in-delhi-when-blue-skies-become-talk-of-the-": {
+    "firstSeen": "2026-12-08T13:05:22.157Z",
+    "signature": "poll",
+    "norm": 45.9
+  },
+  "no-pilgrim-will-be-forced-to-return-without-darshan-at-sabar": {
+    "firstSeen": "2026-12-08T13:05:22.157Z",
     "signature": "minister",
     "norm": 45.9
   },
-  "the-helicopter-pillars-that-honour-bastar-s-departed": {
-    "firstSeen": "2026-12-08T01:51:25.780Z",
-    "signature": "star",
-    "norm": 44.3
+  "delhi-court-rejects-gangster-anmol-bishnoi-s-custody-parole-": {
+    "firstSeen": "2026-12-08T13:05:22.157Z",
+    "signature": "gst",
+    "norm": 45.9
+  },
+  "50-discount-on-pending-traffic-fines-in-mysuru-from-november": {
+    "firstSeen": "2026-12-08T13:05:22.157Z",
+    "signature": "mp",
+    "norm": 45.9
+  },
+  "do-not-hunt-down-elusive-tiger-in-vandalur-madras-high-court": {
+    "firstSeen": "2026-12-08T13:05:22.157Z",
+    "signature": "high court",
+    "norm": 44
+  },
+  "cybercrimes-against-women-on-the-rise-in-keralam": {
+    "firstSeen": "2026-12-08T13:05:22.157Z",
+    "signature": "minister",
+    "norm": 44
+  },
+  "supreme-court-5-judge-bench-to-hear-cec-act-challenge-in-jan": {
+    "firstSeen": "2026-12-08T13:05:22.157Z",
+    "signature": "supreme court",
+    "norm": 44
+  },
+  "delhi-police-bust-international-drug-cartel-seize-contraband": {
+    "firstSeen": "2026-12-08T13:05:22.157Z",
+    "signature": "crore",
+    "norm": 44
+  },
+  "-migratory-birds-mea-dismisses-b-desh-claim-that-indian-dron": {
+    "firstSeen": "2026-12-08T13:05:22.157Z",
+    "signature": "drone",
+    "norm": 42.7
+  },
+  "former-ncp-sp-spokesperson-anish-gawande-joins-cjp": {
+    "firstSeen": "2026-12-08T13:05:22.157Z",
+    "signature": "",
+    "norm": 36
+  },
+  "continuous-learning-essential-for-success-in-legal-professio": {
+    "firstSeen": "2026-12-08T13:05:22.157Z",
+    "signature": "",
+    "norm": 36
+  },
+  "anish-gawande-launches-project-850-with-cjp-to-mobilise-yout": {
+    "firstSeen": "2026-12-08T13:05:22.157Z",
+    "signature": "",
+    "norm": 36
+  },
+  "house-committee-asks-government-to-free-appointment-of-kpsc-": {
+    "firstSeen": "2026-12-08T13:05:22.157Z",
+    "signature": "",
+    "norm": 33.9
+  },
+  "india-bangladesh-ganga-water-sharing-treaty-expires-on-dec-1": {
+    "firstSeen": "2026-12-08T13:05:22.157Z",
+    "signature": "",
+    "norm": 33.9
   }
 }
