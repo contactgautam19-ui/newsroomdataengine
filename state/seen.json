@@ -1,111 +1,76 @@
 {
-  "india-canada-deal-buzz-grows-as-union-minister-piyush-goyal-": {
-    "firstSeen": "2026-12-12T03:15:03.721Z",
-    "signature": "deal|minister|modi|modi|mp|row",
-    "norm": 79.8
+  "trump-says-he-ll-hold-bilateral-meeting-with-pm-modi-trade-d": {
+    "firstSeen": "2026-12-12T19:29:42.756Z",
+    "signature": "deal|g20|modi|modi|mp|summit|trump|trump",
+    "norm": 76.4
   },
-  "a-baby-koala-named-sprinkles-was-found-clinging-to-her-dead-": {
-    "firstSeen": "2026-12-12T03:15:03.721Z",
-    "signature": "accident|dead|dead|hospital|rescue|rescue|tragic",
-    "norm": 77
+  "madras-hc-orders-cb-cid-probe-into-registration-of-180-bogus": {
+    "firstSeen": "2026-12-12T19:29:42.756Z",
+    "signature": "fraud|mp|shock|shock",
+    "norm": 67.9
   },
-  "-vive-l-amiti-pm-modi-s-french-touch-at-indian-diaspora-s-ad": {
-    "firstSeen": "2026-12-12T03:15:03.721Z",
-    "signature": "bill|billion|minister|modi|modi|prime minister|watch",
-    "norm": 76.3
-  },
-  "nigerian-authorities-confirm-large-scale-data-breach-of-worl": {
-    "firstSeen": "2026-12-12T03:15:03.721Z",
-    "signature": "attack|attack|modi|modi",
-    "norm": 75.9
-  },
-  "putin-zelenskyy-signal-support-for-trump-s-christmas-and-new": {
-    "firstSeen": "2026-12-12T03:15:03.721Z",
-    "signature": "fire|fire|mp|trump|trump",
-    "norm": 75.3
-  },
-  "congress-committed-to-ladakh-s-special-status-safeguards-say": {
-    "firstSeen": "2026-12-12T03:15:03.721Z",
-    "signature": "betray|congress|election|election|mp|rajya sabha|verdict",
-    "norm": 75.1
-  },
-  "pm-modi-s-toronto-address-how-india-is-betting-on-upi-and-do": {
-    "firstSeen": "2026-12-12T03:15:03.721Z",
-    "signature": "minister|modi|modi|prime minister|war",
-    "norm": 73.6
-  },
-  "pm-modi-lauds-carney-at-toronto-rally-says-new-energy-moment": {
-    "firstSeen": "2026-12-12T03:15:03.721Z",
-    "signature": "jaishankar|minister|modi|modi|prime minister|rally|rally",
-    "norm": 70.5
-  },
-  "goa-assembly-ratifies-132nd-constitutional-amendment-bill-am": {
-    "firstSeen": "2026-12-12T03:15:03.721Z",
-    "signature": "bill|opposition|protest|protest|vote",
-    "norm": 67.3
-  },
-  "pm-modi-in-canada-we-dream-we-deliver-as-india-canada-relati": {
-    "firstSeen": "2026-12-12T03:15:03.721Z",
-    "signature": "ipl|minister|modi|modi|prime minister",
-    "norm": 67
-  },
-  "pm-modi-four-nation-tour-live-future-of-india-canada-partner": {
-    "firstSeen": "2026-12-12T03:15:03.721Z",
-    "signature": "modi|modi|rally|rally",
-    "norm": 66.9
-  },
-  "ht-morning-news-brief-december-12-pm-modi-in-canada-lalu-rea": {
-    "firstSeen": "2026-12-12T03:15:03.721Z",
-    "signature": "modi|modi|row",
+  "history-sheeter-held-for-hurling-petrol-bomb-in-vellore": {
+    "firstSeen": "2026-12-12T19:29:42.756Z",
+    "signature": "bomb|petrol|petrol",
     "norm": 66
   },
-  "7-hour-ac-failure-in-2-tier-coach-hyderabad-passenger-gets-r": {
-    "firstSeen": "2026-12-12T03:15:03.721Z",
-    "signature": "fan|mp|war",
-    "norm": 62.5
+  "delhi-records-its-warmest-december-morning-in-15-years-for-s": {
+    "firstSeen": "2026-12-12T19:29:42.756Z",
+    "signature": "mp|record|war",
+    "norm": 61.1
   },
-  "in-bihar-everyone-feels-the-pinch-of-inflation": {
-    "firstSeen": "2026-12-12T03:15:03.721Z",
-    "signature": "budget|hospital|inflation|price",
-    "norm": 61.8
+  "iran-s-mojtaba-khamenei-refuses-to-assume-top-shia-authority": {
+    "firstSeen": "2026-12-12T19:29:42.756Z",
+    "signature": "iran|toll",
+    "norm": 57.6
   },
-  "decentralising-the-eci-a-case-for-electoral-federalism": {
-    "firstSeen": "2026-12-12T03:15:03.721Z",
-    "signature": "election|election|mp",
-    "norm": 61.4
+  "-formula-adopted-by-bjp-for-delimitation-reveals-its-flawed-": {
+    "firstSeen": "2026-12-12T19:29:42.756Z",
+    "signature": "bjp|war",
+    "norm": 55.4
   },
-  "uk-court-rules-1962-property-design-and-window-restrictions-": {
-    "firstSeen": "2026-12-12T03:15:03.721Z",
-    "signature": "death|mp|ruling",
-    "norm": 59.7
+  "-sikhs-will-take-revenge-written-on-wall-amid-gujarat-gurdwa": {
+    "firstSeen": "2026-12-12T19:29:42.756Z",
+    "signature": "row|threat|war",
+    "norm": 54.9
   },
-  "us-flies-550-million-cash-to-venezuela-returns-oil-revenue-h": {
-    "firstSeen": "2026-12-12T03:15:03.721Z",
-    "signature": "mp|trump|trump",
-    "norm": 59.7
+  "auto-unions-flag-bulk-ev-permits-fare-violations-by-aggregat": {
+    "firstSeen": "2026-12-12T19:29:42.756Z",
+    "signature": "protest|protest",
+    "norm": 52.4
   },
-  "connecting-young-indians-abroad-to-their-roots-the-bharatvar": {
-    "firstSeen": "2026-12-12T03:15:03.721Z",
-    "signature": "ipl",
-    "norm": 48.2
+  "india-s-ambassador-on-deepening-us-ties-10-year-defence-fram": {
+    "firstSeen": "2026-12-12T19:29:42.756Z",
+    "signature": "defence|g20|us ties",
+    "norm": 50.9
   },
-  "ed-arrests-punjab-doctor-for-turning-rehab-centres-into-417-": {
-    "firstSeen": "2026-12-12T03:15:03.721Z",
-    "signature": "crore",
+  "journalism-should-leverage-ai-amid-massive-changes-in-news-c": {
+    "firstSeen": "2026-12-12T19:29:42.756Z",
+    "signature": "mp",
     "norm": 45.9
   },
-  "-v-for-vakhidov-the-father-son-duo-behind-sindarov-s-world-c": {
-    "firstSeen": "2026-12-12T03:15:03.721Z",
+  "villagers-block-key-stretch-near-walajah-seeking-resumption-": {
+    "firstSeen": "2026-12-12T19:29:42.756Z",
     "signature": "mp",
     "norm": 44
   },
-  "andaman-s-first-woman-fide-master-gains-150-points-after-che": {
-    "firstSeen": "2026-12-12T03:15:03.721Z",
+  "five-decades-of-litigation-over-land-compensation-ends-at-gu": {
+    "firstSeen": "2026-12-12T19:29:42.756Z",
     "signature": "mp",
     "norm": 44
   },
-  "what-next-after-lapse-of-ganga-water-treaty-explained": {
-    "firstSeen": "2026-12-12T03:15:03.721Z",
+  "bengaluru-south-police-launch-free-cctv-monitoring-service-f": {
+    "firstSeen": "2026-12-12T19:29:42.756Z",
+    "signature": "cctv",
+    "norm": 42.7
+  },
+  "withdraw-construction-ban-around-pallikaranai-marshland-say-": {
+    "firstSeen": "2026-12-12T19:29:42.756Z",
+    "signature": "",
+    "norm": 36
+  },
+  "vellore-corporation-demolishes-encroachments-to-ensure-publi": {
+    "firstSeen": "2026-12-12T19:29:42.756Z",
     "signature": "",
     "norm": 33.9
   }
