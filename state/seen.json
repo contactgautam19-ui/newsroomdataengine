@@ -1,76 +1,81 @@
 {
-  "trump-says-he-ll-hold-bilateral-meeting-with-pm-modi-trade-d": {
-    "firstSeen": "2026-12-12T19:29:42.756Z",
-    "signature": "deal|g20|modi|modi|mp|summit|trump|trump",
-    "norm": 76.4
+  "pm-modi-four-nation-tour-live-pm-to-meet-trump-attend-g20-le": {
+    "firstSeen": "2026-12-13T08:30:15.931Z",
+    "signature": "g20|modi|modi|mp|terror|terror|trump|trump",
+    "norm": 87.3
   },
-  "madras-hc-orders-cb-cid-probe-into-registration-of-180-bogus": {
-    "firstSeen": "2026-12-12T19:29:42.756Z",
-    "signature": "fraud|mp|shock|shock",
-    "norm": 67.9
+  "vice-president-lok-sabha-speaker-union-ministers-offer-flora": {
+    "firstSeen": "2026-12-13T08:30:15.931Z",
+    "signature": "attack|attack|lok sabha|minister|mp|parliament|president",
+    "norm": 73.5
   },
-  "history-sheeter-held-for-hurling-petrol-bomb-in-vellore": {
-    "firstSeen": "2026-12-12T19:29:42.756Z",
-    "signature": "bomb|petrol|petrol",
+  "delhi-high-court-allows-vinesh-phogat-to-participate-in-hary": {
+    "firstSeen": "2026-12-13T08:30:15.931Z",
+    "signature": "deal|heartbreak|high court|mp",
+    "norm": 68
+  },
+  "cross-border-tunnel-detected-along-international-border-amid": {
+    "firstSeen": "2026-12-13T08:30:15.931Z",
+    "signature": "border|terror|terror",
     "norm": 66
   },
-  "delhi-records-its-warmest-december-morning-in-15-years-for-s": {
-    "firstSeen": "2026-12-12T19:29:42.756Z",
-    "signature": "mp|record|war",
-    "norm": 61.1
+  "delhi-hc-allows-vinesh-phogat-to-participate-in-haryana-stat": {
+    "firstSeen": "2026-12-13T08:30:15.931Z",
+    "signature": "dead|dead|high court",
+    "norm": 66
   },
-  "iran-s-mojtaba-khamenei-refuses-to-assume-top-shia-authority": {
-    "firstSeen": "2026-12-12T19:29:42.756Z",
-    "signature": "iran|toll",
-    "norm": 57.6
+  "using-gaddar-a-fashion-for-some-those-who-oppose-women-quota": {
+    "firstSeen": "2026-12-13T08:30:15.931Z",
+    "signature": "minister|modi|modi|prime minister",
+    "norm": 63.5
   },
-  "-formula-adopted-by-bjp-for-delimitation-reveals-its-flawed-": {
-    "firstSeen": "2026-12-12T19:29:42.756Z",
-    "signature": "bjp|war",
-    "norm": 55.4
+  "bharat-ratna-for-lalu-yadav-bjp-s-manoj-tiwari-backs-demand-": {
+    "firstSeen": "2026-12-13T08:30:15.931Z",
+    "signature": "bjp|chief minister|minister|mp|war",
+    "norm": 62.9
   },
-  "-sikhs-will-take-revenge-written-on-wall-amid-gujarat-gurdwa": {
-    "firstSeen": "2026-12-12T19:29:42.756Z",
-    "signature": "row|threat|war",
-    "norm": 54.9
+  "gujarat-gurdwara-row-mann-meets-punjab-guv-seeks-punishment-": {
+    "firstSeen": "2026-12-13T08:30:15.931Z",
+    "signature": "poll|row|war",
+    "norm": 60.8
   },
-  "auto-unions-flag-bulk-ev-permits-fare-violations-by-aggregat": {
-    "firstSeen": "2026-12-12T19:29:42.756Z",
-    "signature": "protest|protest",
-    "norm": 52.4
+  "sri-lankan-president-dissanayake-to-be-chief-guest-at-republ": {
+    "firstSeen": "2026-12-13T08:30:15.931Z",
+    "signature": "modi|modi|president",
+    "norm": 59.7
   },
-  "india-s-ambassador-on-deepening-us-ties-10-year-defence-fram": {
-    "firstSeen": "2026-12-12T19:29:42.756Z",
-    "signature": "defence|g20|us ties",
+  "mk-stalin-compares-rahul-gandhi-to-a-broken-record-says-repe": {
+    "firstSeen": "2026-12-13T08:30:15.931Z",
+    "signature": "bill|congress|mp|rahul gandhi|record",
+    "norm": 57.9
+  },
+  "-no-one-should-doubt-pakistan-defence-min-confirms-china-s-j": {
+    "firstSeen": "2026-12-13T08:30:15.931Z",
+    "signature": "china|defence|pakistan",
     "norm": 50.9
   },
-  "journalism-should-leverage-ai-amid-massive-changes-in-news-c": {
-    "firstSeen": "2026-12-12T19:29:42.756Z",
-    "signature": "mp",
-    "norm": 45.9
+  "congress-will-make-aid-to-women-a-right-aap-allowed-narcotic": {
+    "firstSeen": "2026-12-13T08:30:15.931Z",
+    "signature": "aap|congress",
+    "norm": 48.7
   },
-  "villagers-block-key-stretch-near-walajah-seeking-resumption-": {
-    "firstSeen": "2026-12-12T19:29:42.756Z",
-    "signature": "mp",
-    "norm": 44
+  "just-concluded-keralam-assembly-session-weakened-democracy-l": {
+    "firstSeen": "2026-12-13T08:30:15.931Z",
+    "signature": "chief minister|minister",
+    "norm": 48.7
   },
-  "five-decades-of-litigation-over-land-compensation-ends-at-gu": {
-    "firstSeen": "2026-12-12T19:29:42.756Z",
-    "signature": "mp",
-    "norm": 44
+  "-u-p-cm-evading-accountability-on-ram-temple-donation-theft-": {
+    "firstSeen": "2026-12-13T08:30:15.931Z",
+    "signature": "congress|mp",
+    "norm": 48.7
   },
-  "bengaluru-south-police-launch-free-cctv-monitoring-service-f": {
-    "firstSeen": "2026-12-12T19:29:42.756Z",
-    "signature": "cctv",
-    "norm": 42.7
+  "renowned-sand-artist-sudarsan-pattnaik-honoured-with-lifetim": {
+    "firstSeen": "2026-12-13T08:30:15.931Z",
+    "signature": "war",
+    "norm": 46.3
   },
-  "withdraw-construction-ban-around-pallikaranai-marshland-say-": {
-    "firstSeen": "2026-12-12T19:29:42.756Z",
-    "signature": "",
-    "norm": 36
-  },
-  "vellore-corporation-demolishes-encroachments-to-ensure-publi": {
-    "firstSeen": "2026-12-12T19:29:42.756Z",
+  "107th-amendment-adds-another-chapter-to-indian-constitution-": {
+    "firstSeen": "2026-12-13T08:30:15.931Z",
     "signature": "",
     "norm": 33.9
   }
