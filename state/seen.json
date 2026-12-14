@@ -1,46 +1,116 @@
 {
-  "pm-modi-s-miami-g20-mission-trump-talks-tim-cook-meeting-ind": {
-    "firstSeen": "2026-12-14T00:45:33.813Z",
-    "signature": "g20|minister|modi|modi|mp|president|prime minister|summit|trump|trump",
-    "norm": 70.6
+  "bengal-mine-explosion-live-another-10-14-hours-needed-for-re": {
+    "firstSeen": "2026-12-14T15:31:27.397Z",
+    "signature": "china|died|explosion|explosion|fear|rescue|rescue",
+    "norm": 85
   },
-  "pm-modi-meets-germany-s-merz-apple-s-tim-cook-at-g20-big-dip": {
-    "firstSeen": "2026-12-14T00:45:33.813Z",
-    "signature": "g20|ipl|minister|modi|modi|prime minister|summit",
-    "norm": 68.5
+  "apple-s-tim-cook-thanks-pm-modi-after-meeting-says-looking-f": {
+    "firstSeen": "2026-12-14T15:31:27.397Z",
+    "signature": "fan|modi|modi|mp|war",
+    "norm": 76.6
   },
-  "breaking-pm-modi-meets-uk-prime-minister-andy-burnham-in-mia": {
-    "firstSeen": "2026-12-14T00:45:33.813Z",
-    "signature": "g20|minister|modi|modi|mp|prime minister|summit",
-    "norm": 65.3
+  "supreme-court-tells-karnataka-sec-to-complete-greater-bengal": {
+    "firstSeen": "2026-12-14T15:31:27.397Z",
+    "signature": "election|election|election commission|mp|poll|supreme court|vote|war",
+    "norm": 75.3
   },
-  "breaking-trump-lands-in-miami-for-g20-many-of-the-biggest-co": {
-    "firstSeen": "2026-12-14T00:45:33.813Z",
-    "signature": "g20|mp|president|summit|trump|trump",
-    "norm": 65.1
+  "road-rage-auto-driver-assaulted-with-cricket-stump-by-four-i": {
+    "firstSeen": "2026-12-14T15:31:27.397Z",
+    "signature": "cricket|mp|rescue|rescue",
+    "norm": 72.9
   },
-  "pm-modi-us-visit-live-updates-pm-holds-key-meetings-with-ger": {
-    "firstSeen": "2026-12-14T00:45:33.813Z",
-    "signature": "g20|modi|modi|summit",
-    "norm": 63.5
+  "bengaluru-angry-mob-sets-private-bus-on-fire-after-pedestria": {
+    "firstSeen": "2026-12-14T15:31:27.397Z",
+    "signature": "accident|fire|fire|killed|killed",
+    "norm": 72.5
   },
-  "pm-modi-four-nation-tour-live-pm-modi-holds-bilateral-meetin": {
-    "firstSeen": "2026-12-14T00:45:33.813Z",
-    "signature": "g20|minister|modi|modi|prime minister|summit",
-    "norm": 63.4
+  "kerala-university-cancels-exams-of-law-academy-students-for-": {
+    "firstSeen": "2026-12-14T15:31:27.397Z",
+    "signature": "exam|lakh|mp",
+    "norm": 65.6
   },
-  "indigo-flight-ops-disrupted-after-global-microsoft-outage-re": {
-    "firstSeen": "2026-12-14T00:45:33.813Z",
-    "signature": "fund",
+  "private-hospitals-in-jagtial-district-asked-to-submit-death-": {
+    "firstSeen": "2026-12-14T15:31:27.397Z",
+    "signature": "death|hospital|record",
+    "norm": 64.9
+  },
+  "farmers-protest-against-land-acquisition-in-cuddalore": {
+    "firstSeen": "2026-12-14T15:31:27.397Z",
+    "signature": "acquisition|protest|protest",
+    "norm": 62.8
+  },
+  "2-indian-sailors-missing-9-rescued-after-incident-on-commerc": {
+    "firstSeen": "2026-12-14T15:31:27.397Z",
+    "signature": "hospital|rescue|rescue",
+    "norm": 59.6
+  },
+  "minors-used-to-run-fake-mparivahan-cyber-fraud-network-three": {
+    "firstSeen": "2026-12-14T15:31:27.397Z",
+    "signature": "fraud|mp",
+    "norm": 57.1
+  },
+  "ksou-bags-40-crore-skill-development-project-under-pmkvy-18-": {
+    "firstSeen": "2026-12-14T15:31:27.397Z",
+    "signature": "crore|mp",
+    "norm": 55
+  },
+  "asian-woman-threatened-at-boston-subway-station-over-poster-": {
+    "firstSeen": "2026-12-14T15:31:27.397Z",
+    "signature": "threat",
+    "norm": 48.2
+  },
+  "farmers-should-give-nda-a-chance-in-2028-h-d-kumaraswamy": {
+    "firstSeen": "2026-12-14T15:31:27.397Z",
+    "signature": "minister",
+    "norm": 45.9
+  },
+  "ima-urges-keralam-govt-to-hold-talks-with-kmpga": {
+    "firstSeen": "2026-12-14T15:31:27.397Z",
+    "signature": "mp",
+    "norm": 45.9
+  },
+  "kotak-bank-says-no-customer-data-breach-or-financial-loss-af": {
+    "firstSeen": "2026-12-14T15:31:27.397Z",
+    "signature": "mp",
     "norm": 44
   },
-  "bsf-unearths-150-metre-cross-border-tunnel-in-j-k-s-samba": {
-    "firstSeen": "2026-12-14T00:45:33.813Z",
-    "signature": "border",
-    "norm": 44
+  "hyderabad-comic-con-draws-over-55-000-visitors-during-first-": {
+    "firstSeen": "2026-12-14T15:31:27.397Z",
+    "signature": "",
+    "norm": 36
   },
-  "indigo-flights-hit-by-microsoft-global-outage-airline-report": {
-    "firstSeen": "2026-12-14T00:45:33.813Z",
+  "conference-on-antimicrobial-resistance-begins-at-vit-chennai": {
+    "firstSeen": "2026-12-14T15:31:27.397Z",
+    "signature": "",
+    "norm": 36
+  },
+  "nlcil-signs-mou-with-central-ground-water-board-for-sustaina": {
+    "firstSeen": "2026-12-14T15:31:27.397Z",
+    "signature": "",
+    "norm": 36
+  },
+  "the-hindu-property-expo-draws-over-2-000-prospective-buyers-": {
+    "firstSeen": "2026-12-14T15:31:27.397Z",
+    "signature": "",
+    "norm": 36
+  },
+  "shopkeeper-neighbours-foil-burglary-bid-two-juveniles-caught": {
+    "firstSeen": "2026-12-14T15:31:27.397Z",
+    "signature": "",
+    "norm": 36
+  },
+  "telangana-plans-500-metre-buffer-around-schools-to-curb-drug": {
+    "firstSeen": "2026-12-14T15:31:27.397Z",
+    "signature": "",
+    "norm": 36
+  },
+  "au-invites-applications-for-self-support-bfa-seats": {
+    "firstSeen": "2026-12-14T15:31:27.397Z",
+    "signature": "",
+    "norm": 36
+  },
+  "two-flights-connecting-hubballi-and-mumbai-cancelled": {
+    "firstSeen": "2026-12-14T15:31:27.397Z",
     "signature": "",
     "norm": 36
   }
