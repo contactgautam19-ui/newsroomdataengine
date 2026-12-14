@@ -1,82 +1,47 @@
 {
-  "pm-modi-four-nation-tour-live-pm-to-meet-trump-attend-g20-le": {
-    "firstSeen": "2026-12-13T08:30:15.931Z",
-    "signature": "g20|modi|modi|mp|terror|terror|trump|trump",
-    "norm": 87.3
+  "pm-modi-s-miami-g20-mission-trump-talks-tim-cook-meeting-ind": {
+    "firstSeen": "2026-12-14T00:45:33.813Z",
+    "signature": "g20|minister|modi|modi|mp|president|prime minister|summit|trump|trump",
+    "norm": 70.6
   },
-  "vice-president-lok-sabha-speaker-union-ministers-offer-flora": {
-    "firstSeen": "2026-12-13T08:30:15.931Z",
-    "signature": "attack|attack|lok sabha|minister|mp|parliament|president",
-    "norm": 73.5
+  "pm-modi-meets-germany-s-merz-apple-s-tim-cook-at-g20-big-dip": {
+    "firstSeen": "2026-12-14T00:45:33.813Z",
+    "signature": "g20|ipl|minister|modi|modi|prime minister|summit",
+    "norm": 68.5
   },
-  "delhi-high-court-allows-vinesh-phogat-to-participate-in-hary": {
-    "firstSeen": "2026-12-13T08:30:15.931Z",
-    "signature": "deal|heartbreak|high court|mp",
-    "norm": 68
+  "breaking-pm-modi-meets-uk-prime-minister-andy-burnham-in-mia": {
+    "firstSeen": "2026-12-14T00:45:33.813Z",
+    "signature": "g20|minister|modi|modi|mp|prime minister|summit",
+    "norm": 65.3
   },
-  "cross-border-tunnel-detected-along-international-border-amid": {
-    "firstSeen": "2026-12-13T08:30:15.931Z",
-    "signature": "border|terror|terror",
-    "norm": 66
+  "breaking-trump-lands-in-miami-for-g20-many-of-the-biggest-co": {
+    "firstSeen": "2026-12-14T00:45:33.813Z",
+    "signature": "g20|mp|president|summit|trump|trump",
+    "norm": 65.1
   },
-  "delhi-hc-allows-vinesh-phogat-to-participate-in-haryana-stat": {
-    "firstSeen": "2026-12-13T08:30:15.931Z",
-    "signature": "dead|dead|high court",
-    "norm": 66
-  },
-  "using-gaddar-a-fashion-for-some-those-who-oppose-women-quota": {
-    "firstSeen": "2026-12-13T08:30:15.931Z",
-    "signature": "minister|modi|modi|prime minister",
+  "pm-modi-us-visit-live-updates-pm-holds-key-meetings-with-ger": {
+    "firstSeen": "2026-12-14T00:45:33.813Z",
+    "signature": "g20|modi|modi|summit",
     "norm": 63.5
   },
-  "bharat-ratna-for-lalu-yadav-bjp-s-manoj-tiwari-backs-demand-": {
-    "firstSeen": "2026-12-13T08:30:15.931Z",
-    "signature": "bjp|chief minister|minister|mp|war",
-    "norm": 62.9
+  "pm-modi-four-nation-tour-live-pm-modi-holds-bilateral-meetin": {
+    "firstSeen": "2026-12-14T00:45:33.813Z",
+    "signature": "g20|minister|modi|modi|prime minister|summit",
+    "norm": 63.4
   },
-  "gujarat-gurdwara-row-mann-meets-punjab-guv-seeks-punishment-": {
-    "firstSeen": "2026-12-13T08:30:15.931Z",
-    "signature": "poll|row|war",
-    "norm": 60.8
+  "indigo-flight-ops-disrupted-after-global-microsoft-outage-re": {
+    "firstSeen": "2026-12-14T00:45:33.813Z",
+    "signature": "fund",
+    "norm": 44
   },
-  "sri-lankan-president-dissanayake-to-be-chief-guest-at-republ": {
-    "firstSeen": "2026-12-13T08:30:15.931Z",
-    "signature": "modi|modi|president",
-    "norm": 59.7
+  "bsf-unearths-150-metre-cross-border-tunnel-in-j-k-s-samba": {
+    "firstSeen": "2026-12-14T00:45:33.813Z",
+    "signature": "border",
+    "norm": 44
   },
-  "mk-stalin-compares-rahul-gandhi-to-a-broken-record-says-repe": {
-    "firstSeen": "2026-12-13T08:30:15.931Z",
-    "signature": "bill|congress|mp|rahul gandhi|record",
-    "norm": 57.9
-  },
-  "-no-one-should-doubt-pakistan-defence-min-confirms-china-s-j": {
-    "firstSeen": "2026-12-13T08:30:15.931Z",
-    "signature": "china|defence|pakistan",
-    "norm": 50.9
-  },
-  "congress-will-make-aid-to-women-a-right-aap-allowed-narcotic": {
-    "firstSeen": "2026-12-13T08:30:15.931Z",
-    "signature": "aap|congress",
-    "norm": 48.7
-  },
-  "just-concluded-keralam-assembly-session-weakened-democracy-l": {
-    "firstSeen": "2026-12-13T08:30:15.931Z",
-    "signature": "chief minister|minister",
-    "norm": 48.7
-  },
-  "-u-p-cm-evading-accountability-on-ram-temple-donation-theft-": {
-    "firstSeen": "2026-12-13T08:30:15.931Z",
-    "signature": "congress|mp",
-    "norm": 48.7
-  },
-  "renowned-sand-artist-sudarsan-pattnaik-honoured-with-lifetim": {
-    "firstSeen": "2026-12-13T08:30:15.931Z",
-    "signature": "war",
-    "norm": 46.3
-  },
-  "107th-amendment-adds-another-chapter-to-indian-constitution-": {
-    "firstSeen": "2026-12-13T08:30:15.931Z",
+  "indigo-flights-hit-by-microsoft-global-outage-airline-report": {
+    "firstSeen": "2026-12-14T00:45:33.813Z",
     "signature": "",
-    "norm": 33.9
+    "norm": 36
   }
 }
