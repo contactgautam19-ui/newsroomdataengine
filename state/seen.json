@@ -1,117 +1,167 @@
 {
-  "bengal-mine-explosion-live-another-10-14-hours-needed-for-re": {
-    "firstSeen": "2026-12-14T15:31:27.397Z",
-    "signature": "china|died|explosion|explosion|fear|rescue|rescue",
-    "norm": 85
+  "bengal-mine-explosion-live-workers-union-claims-it-warned-of": {
+    "firstSeen": "2026-12-15T12:35:23.086Z",
+    "signature": "anger|blast|dead|dead|explosion|explosion|fear|war",
+    "norm": 79.4
   },
-  "apple-s-tim-cook-thanks-pm-modi-after-meeting-says-looking-f": {
-    "firstSeen": "2026-12-14T15:31:27.397Z",
-    "signature": "fan|modi|modi|mp|war",
-    "norm": 76.6
+  "nato-countries-place-2-67-billion-order-for-patriot-air-defe": {
+    "firstSeen": "2026-12-15T12:35:23.086Z",
+    "signature": "aerial|bill|billion|defence|riot",
+    "norm": 74.9
   },
-  "supreme-court-tells-karnataka-sec-to-complete-greater-bengal": {
-    "firstSeen": "2026-12-14T15:31:27.397Z",
-    "signature": "election|election|election commission|mp|poll|supreme court|vote|war",
-    "norm": 75.3
+  "heart-attacks-spike-in-kashmir-s-harsh-winter-health-ministe": {
+    "firstSeen": "2026-12-15T12:35:23.086Z",
+    "signature": "alert|attack|attack|minister",
+    "norm": 72.6
   },
-  "road-rage-auto-driver-assaulted-with-cricket-stump-by-four-i": {
-    "firstSeen": "2026-12-14T15:31:27.397Z",
-    "signature": "cricket|mp|rescue|rescue",
-    "norm": 72.9
+  "protesters-from-tribal-group-storm-chhattisgarh-assembly-pre": {
+    "firstSeen": "2026-12-15T12:35:23.086Z",
+    "signature": "mp|protest|protest|storm",
+    "norm": 71.4
   },
-  "bengaluru-angry-mob-sets-private-bus-on-fire-after-pedestria": {
-    "firstSeen": "2026-12-14T15:31:27.397Z",
-    "signature": "accident|fire|fire|killed|killed",
-    "norm": 72.5
+  "row-over-goa-chief-minister-linking-live-in-relationships-to": {
+    "firstSeen": "2026-12-15T12:35:23.086Z",
+    "signature": "chief minister|lakh|minister|row",
+    "norm": 68
   },
-  "kerala-university-cancels-exams-of-law-academy-students-for-": {
-    "firstSeen": "2026-12-14T15:31:27.397Z",
-    "signature": "exam|lakh|mp",
+  "human-rights-commission-directs-keralam-government-to-approv": {
+    "firstSeen": "2026-12-15T12:35:23.086Z",
+    "signature": "fund|mp|war",
     "norm": 65.6
   },
-  "private-hospitals-in-jagtial-district-asked-to-submit-death-": {
-    "firstSeen": "2026-12-14T15:31:27.397Z",
-    "signature": "death|hospital|record",
-    "norm": 64.9
+  "punjab-government-remote-controlled-from-delhi-rahul-gandhi-": {
+    "firstSeen": "2026-12-15T12:35:23.086Z",
+    "signature": "aap|rahul gandhi|slam|slams",
+    "norm": 65
   },
-  "farmers-protest-against-land-acquisition-in-cuddalore": {
-    "firstSeen": "2026-12-14T15:31:27.397Z",
-    "signature": "acquisition|protest|protest",
+  "protesters-storm-chhattisgarh-assembly-vandalise-premises-am": {
+    "firstSeen": "2026-12-15T12:35:23.086Z",
+    "signature": "protest|protest|storm",
+    "norm": 63.2
+  },
+  "single-women-to-hold-state-level-protest-at-freedom-park-in-": {
+    "firstSeen": "2026-12-15T12:35:23.086Z",
+    "signature": "mp|protest|protest",
     "norm": 62.8
   },
-  "2-indian-sailors-missing-9-rescued-after-incident-on-commerc": {
-    "firstSeen": "2026-12-14T15:31:27.397Z",
-    "signature": "hospital|rescue|rescue",
-    "norm": 59.6
+  "-women-cannot-be-considered-abala-rss-chief-bhagwat-says-old": {
+    "firstSeen": "2026-12-15T12:35:23.086Z",
+    "signature": "mp|threat|war",
+    "norm": 62.5
   },
-  "minors-used-to-run-fake-mparivahan-cyber-fraud-network-three": {
-    "firstSeen": "2026-12-14T15:31:27.397Z",
-    "signature": "fraud|mp",
+  "vijay-hazare-sai-sudharsan-scripts-history-with-231-breaks-t": {
+    "firstSeen": "2026-12-15T12:35:23.086Z",
+    "signature": "captain|cricket|record",
+    "norm": 61.4
+  },
+  "-passing-the-buck-supreme-court-raps-tamil-nadu-officers-in-": {
+    "firstSeen": "2026-12-15T12:35:23.086Z",
+    "signature": "mp|row|supreme court",
+    "norm": 59.7
+  },
+  "muslim-migrant-workers-leaving-eastern-assam-district": {
+    "firstSeen": "2026-12-15T12:35:23.086Z",
+    "signature": "attack|attack",
+    "norm": 59.3
+  },
+  "meta-fined-275-million-euros-for-abusing-dominant-position-i": {
+    "firstSeen": "2026-12-15T12:35:23.086Z",
+    "signature": "instagram|mp|watch",
+    "norm": 59.3
+  },
+  "president-droupadi-murmu-to-visit-tamil-nadu-puducherry-from": {
+    "firstSeen": "2026-12-15T12:35:23.086Z",
+    "signature": "president|war",
     "norm": 57.1
   },
-  "ksou-bags-40-crore-skill-development-project-under-pmkvy-18-": {
-    "firstSeen": "2026-12-14T15:31:27.397Z",
-    "signature": "crore|mp",
-    "norm": 55
+  "sc-says-crocodile-tears-were-shed-over-wilful-disobedience-i": {
+    "firstSeen": "2026-12-15T12:35:23.086Z",
+    "signature": "mp|row",
+    "norm": 55.4
   },
-  "asian-woman-threatened-at-boston-subway-station-over-poster-": {
-    "firstSeen": "2026-12-14T15:31:27.397Z",
-    "signature": "threat",
+  "activists-urge-karnataka-government-to-take-measures-to-end-": {
+    "firstSeen": "2026-12-15T12:35:23.086Z",
+    "signature": "rescue|rescue",
+    "norm": 54.2
+  },
+  "idaho-nurse-26-year-veteran-caregiver-gets-surprise-new-roof": {
+    "firstSeen": "2026-12-15T12:35:23.086Z",
+    "signature": "surprise|threat",
+    "norm": 52.4
+  },
+  "three-including-bangladeshi-national-held-for-allegedly-smug": {
+    "firstSeen": "2026-12-15T12:35:23.086Z",
+    "signature": "air force|navy|pakistan",
+    "norm": 50.9
+  },
+  "assam-speaker-cautions-against-branding-people-bangladeshi-m": {
+    "firstSeen": "2026-12-15T12:35:23.086Z",
+    "signature": "minister|opposition",
+    "norm": 50.5
+  },
+  "india-moves-to-develop-smart-maritime-targets-for-testing-st": {
+    "firstSeen": "2026-12-15T12:35:23.086Z",
+    "signature": "mp|record",
+    "norm": 50.2
+  },
+  "woman-91-evicted-from-home-sold-to-israeli-man-she-lived-the": {
+    "firstSeen": "2026-12-15T12:35:23.086Z",
+    "signature": "israel",
     "norm": 48.2
   },
-  "farmers-should-give-nda-a-chance-in-2028-h-d-kumaraswamy": {
-    "firstSeen": "2026-12-14T15:31:27.397Z",
-    "signature": "minister",
+  "hairdressing-chain-toni-guy-obtains-injunction-from-madras-h": {
+    "firstSeen": "2026-12-15T12:35:23.086Z",
+    "signature": "high court",
     "norm": 45.9
   },
-  "ima-urges-keralam-govt-to-hold-talks-with-kmpga": {
-    "firstSeen": "2026-12-14T15:31:27.397Z",
-    "signature": "mp",
-    "norm": 45.9
-  },
-  "kotak-bank-says-no-customer-data-breach-or-financial-loss-af": {
-    "firstSeen": "2026-12-14T15:31:27.397Z",
+  "-cannot-shall-not-will-not-be-tolerated-sc-pulls-up-tamil-na": {
+    "firstSeen": "2026-12-15T12:35:23.086Z",
     "signature": "mp",
     "norm": 44
   },
-  "hyderabad-comic-con-draws-over-55-000-visitors-during-first-": {
-    "firstSeen": "2026-12-14T15:31:27.397Z",
+  "india-s-labour-force-participation-rate-rises-to-56-3-in-nov": {
+    "firstSeen": "2026-12-15T12:35:23.086Z",
+    "signature": "mp",
+    "norm": 44
+  },
+  "-scaled-walls-smashed-windows-eyewitnesses-on-chhattisgarh-a": {
+    "firstSeen": "2026-12-15T12:35:23.086Z",
+    "signature": "mp",
+    "norm": 44
+  },
+  "cold-wave-conditions-in-kashmir-intensify": {
+    "firstSeen": "2026-12-15T12:35:23.086Z",
+    "signature": "record",
+    "norm": 40.7
+  },
+  "increasing-leopard-encounters-leave-nilgiris-villagers-on-ed": {
+    "firstSeen": "2026-12-15T12:35:23.086Z",
     "signature": "",
     "norm": 36
   },
-  "conference-on-antimicrobial-resistance-begins-at-vit-chennai": {
-    "firstSeen": "2026-12-14T15:31:27.397Z",
+  "explained-what-sim-binding-means-for-whatsapp-and-other-mess": {
+    "firstSeen": "2026-12-15T12:35:23.086Z",
     "signature": "",
     "norm": 36
   },
-  "nlcil-signs-mou-with-central-ground-water-board-for-sustaina": {
-    "firstSeen": "2026-12-14T15:31:27.397Z",
+  "telangana-announces-online-registration-for-tenant-farmers-t": {
+    "firstSeen": "2026-12-15T12:35:23.086Z",
     "signature": "",
     "norm": 36
   },
-  "the-hindu-property-expo-draws-over-2-000-prospective-buyers-": {
-    "firstSeen": "2026-12-14T15:31:27.397Z",
+  "cm-stresses-need-for-projects-to-address-drinking-water-shor": {
+    "firstSeen": "2026-12-15T12:35:23.086Z",
     "signature": "",
     "norm": 36
   },
-  "shopkeeper-neighbours-foil-burglary-bid-two-juveniles-caught": {
-    "firstSeen": "2026-12-14T15:31:27.397Z",
+  "punjab-and-haryana-hc-dismisses-ram-rahim-s-plea-seeking-sus": {
+    "firstSeen": "2026-12-15T12:35:23.086Z",
     "signature": "",
     "norm": 36
   },
-  "telangana-plans-500-metre-buffer-around-schools-to-curb-drug": {
-    "firstSeen": "2026-12-14T15:31:27.397Z",
+  "puducherry-fishers-demand-withdrawal-of-coastal-zone-managem": {
+    "firstSeen": "2026-12-15T12:35:23.086Z",
     "signature": "",
-    "norm": 36
-  },
-  "au-invites-applications-for-self-support-bfa-seats": {
-    "firstSeen": "2026-12-14T15:31:27.397Z",
-    "signature": "",
-    "norm": 36
-  },
-  "two-flights-connecting-hubballi-and-mumbai-cancelled": {
-    "firstSeen": "2026-12-14T15:31:27.397Z",
-    "signature": "",
-    "norm": 36
+    "norm": 33.9
   }
 }
