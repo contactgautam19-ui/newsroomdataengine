@@ -1,32 +1,87 @@
 {
-  "maharashtra-army-veteran-restores-barren-hill-with-70-trench": {
-    "firstSeen": "2026-12-17T22:44:53.715Z",
-    "signature": "army|maharashtra",
-    "norm": 57.1
+  "major-fire-at-west-bengal-poll-chief-office-building-tmc-cri": {
+    "firstSeen": "2026-12-18T02:09:07.881Z",
+    "signature": "blaze|congress|election|election|fire|fire|mamata|mp|poll|record",
+    "norm": 86.2
   },
-  "markets-news-dec-17-2026-nasdaq-jumps-4-s-amp-p-500-rises-3-": {
-    "firstSeen": "2026-12-17T22:44:53.715Z",
-    "signature": "mp|rally|rally",
-    "norm": 54.7
+  "asansol-mine-blast-death-toll-climbs-to-36-as-rescuers-make-": {
+    "firstSeen": "2026-12-18T02:09:07.881Z",
+    "signature": "blast|china|death|explosion|explosion|rescue|rescue|toll",
+    "norm": 83.9
   },
-  "ril-ongc-videsh-join-hands-for-oil-project-in-venezuela": {
-    "firstSeen": "2026-12-17T22:44:53.715Z",
-    "signature": "mp|sanction",
-    "norm": 48.7
+  "bengal-mine-rescue-teams-battle-threat-of-second-blast-one-w": {
+    "firstSeen": "2026-12-18T02:09:07.881Z",
+    "signature": "blast|disaster|fear|rescue|rescue|threat",
+    "norm": 75.8
   },
-  "canadian-family-pledges-ca-100-000-to-protect-107-acres-near": {
-    "firstSeen": "2026-12-17T22:44:53.715Z",
-    "signature": "war",
-    "norm": 48.2
+  "can-indian-it-success-built-on-low-cost-engineering-talent-s": {
+    "firstSeen": "2026-12-18T02:09:07.881Z",
+    "signature": "deal|mp|row|storm",
+    "norm": 75.5
   },
-  "arizona-couple-transforms-grandfather-s-home-with-150-000-ch": {
-    "firstSeen": "2026-12-17T22:44:53.715Z",
-    "signature": "row",
-    "norm": 48.2
+  "us-population-growth-slows-amid-trump-s-immigration-crackdow": {
+    "firstSeen": "2026-12-18T02:09:07.881Z",
+    "signature": "mp|president|row|trump|trump",
+    "norm": 72
   },
-  "canadian-woman-loses-c-75-000-claim-for-improving-former-par": {
-    "firstSeen": "2026-12-17T22:44:53.715Z",
-    "signature": "mp",
-    "norm": 45.9
+  "3-trade-deals-this-week-to-take-economy-to-new-heights-creat": {
+    "firstSeen": "2026-12-18T02:09:07.881Z",
+    "signature": "deal|economy|modi|modi",
+    "norm": 69.6
+  },
+  "bengal-mine-explosion-live-coal-minister-reddy-says-centre-w": {
+    "firstSeen": "2026-12-18T02:09:07.881Z",
+    "signature": "explosion|explosion|minister|toll",
+    "norm": 67.9
+  },
+  "-our-taiwan-policy-unchanged-us-rejects-china-s-inaccurate-a": {
+    "firstSeen": "2026-12-18T02:09:07.881Z",
+    "signature": "china|mp|policy|trump|trump",
+    "norm": 64.6
+  },
+  "-who-could-beat-that-trump-backs-vance-rubio-ticket-for-2028": {
+    "firstSeen": "2026-12-18T02:09:07.881Z",
+    "signature": "mp|president|trump|trump",
+    "norm": 63.5
+  },
+  "gst-tweaks-anti-doping-act-among-6-bills-listed-for-parliame": {
+    "firstSeen": "2026-12-18T02:09:07.881Z",
+    "signature": "bill|crore|gst|parliament",
+    "norm": 61.8
+  },
+  "india-s-semiconductor-story-how-far-has-the-country-come-in-": {
+    "firstSeen": "2026-12-18T02:09:07.881Z",
+    "signature": "crore|lakh|mp",
+    "norm": 57.6
+  },
+  "parents-of-bmc-s-ib-school-write-to-education-minister-over-": {
+    "firstSeen": "2026-12-18T02:09:07.881Z",
+    "signature": "minister|recruitment",
+    "norm": 55.4
+  },
+  "bengaluru-s-illegal-ofcs-wired-for-connection-tangled-in-cha": {
+    "firstSeen": "2026-12-18T02:09:07.881Z",
+    "signature": "minister|mp",
+    "norm": 50.5
+  },
+  "nagaland-police-chief-s-whatsapp-account-hacked-scammer-seek": {
+    "firstSeen": "2026-12-18T02:09:07.881Z",
+    "signature": "scam",
+    "norm": 46.3
+  },
+  "-insurmountable-debt-then-suicide-family-sues-elon-musk-spac": {
+    "firstSeen": "2026-12-18T02:09:07.881Z",
+    "signature": "",
+    "norm": 36
+  },
+  "over-800-meghalaya-schools-without-electricity-despite-94-li": {
+    "firstSeen": "2026-12-18T02:09:07.881Z",
+    "signature": "",
+    "norm": 33.9
+  },
+  "why-some-people-feel-calmer-in-minimal-homes-while-others-lo": {
+    "firstSeen": "2026-12-18T02:09:07.881Z",
+    "signature": "",
+    "norm": 33.9
   }
 }
