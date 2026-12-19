@@ -1,77 +1,302 @@
 {
+  "rahul-gandhi-targets-pm-modi-for-his-shoes-bjp-slams-him-for": {
+    "firstSeen": "2026-12-19T00:25:49.078Z",
+    "signature": "bjp|congress|minister|modi|modi|photos|prime minister|rahul gandhi|slam|slams",
+    "norm": 75.2
+  },
+  "telangana-congress-leader-s-brother-brutally-murdered-in-war": {
+    "firstSeen": "2026-12-19T00:25:49.078Z",
+    "signature": "attack|attack|brutal|cctv|congress|war",
+    "norm": 70.1
+  },
+  "govt-exploring-ways-to-update-laws-to-deal-with-online-crime": {
+    "firstSeen": "2026-12-19T00:25:49.078Z",
+    "signature": "deal|fraud|lakh|mp|record|threat",
+    "norm": 69.6
+  },
+  "rahul-gandhi-warns-social-media-platforms-against-yielding-t": {
+    "firstSeen": "2026-12-19T00:25:49.078Z",
+    "signature": "attack|attack|congress|opposition|rahul gandhi|war",
+    "norm": 68.2
+  },
+  "goat-refused-food-for-six-days-ate-within-20-minutes-of-reun": {
+    "firstSeen": "2026-12-19T00:25:49.078Z",
+    "signature": "mp|rescue|rescue|star",
+    "norm": 68
+  },
+  "uncle-nephew-among-three-shot-dead-in-bihar-gang-rivalry-sus": {
+    "firstSeen": "2026-12-19T00:25:49.078Z",
+    "signature": "dead|dead|fire|fire|killed|killed",
+    "norm": 67
+  },
   "no-toll-can-be-collected-if-road-is-unfinished-broken-suprem": {
     "firstSeen": "2026-12-18T21:04:36.837Z",
     "signature": "khan|lakh|mp|supreme court|toll",
-    "norm": 76.2
+    "norm": 65.8
+  },
+  "2-day-bjp-national-executive-meet-from-today-focus-on-state-": {
+    "firstSeen": "2026-12-19T00:25:49.078Z",
+    "signature": "bjp|deal|economy|election|election|poll",
+    "norm": 65.2
+  },
+  "over-3-crore-aadhaar-numbers-of-dead-people-deactivated": {
+    "firstSeen": "2026-12-19T00:25:49.078Z",
+    "signature": "crore|dead|dead|fraud",
+    "norm": 62
+  },
+  "bihar-judge-gets-sc-rap-for-ignoring-bail-order-to-pay-rs-1-": {
+    "firstSeen": "2026-12-19T00:25:49.078Z",
+    "signature": "high court|lakh|supreme court|war",
+    "norm": 58.9
+  },
+  "luigi-mangione-sentenced-to-35-years-in-jail-for-killing-hea": {
+    "firstSeen": "2026-12-19T00:25:49.078Z",
+    "signature": "investor|mp|shooting",
+    "norm": 58.4
+  },
+  "indian-origin-girl-14-won-wimbledon-u-14-title-now-wins-two-": {
+    "firstSeen": "2026-12-19T00:25:49.078Z",
+    "signature": "match|row",
+    "norm": 57.6
+  },
+  "spotting-of-endangered-kashmir-markhor-close-to-fenced-loc-p": {
+    "firstSeen": "2026-12-19T00:25:49.078Z",
+    "signature": "anger|border|injured",
+    "norm": 56.7
+  },
+  "yemen-s-houthis-say-they-targeted-energy-facilities-across-s": {
+    "firstSeen": "2026-12-19T00:25:49.078Z",
+    "signature": "attack|attack|coalition",
+    "norm": 56.7
   },
   "in-call-with-pm-modi-israel-pm-backs-talks-on-fta-west-asia-": {
     "firstSeen": "2026-12-18T21:04:36.837Z",
     "signature": "defence|israel|modi|modi",
-    "norm": 66.6
+    "norm": 55.6
+  },
+  "punjab-power-play-aap-in-danger-due-to-its-own-overconfidenc": {
+    "firstSeen": "2026-12-19T00:25:49.078Z",
+    "signature": "aap|anger|mp|war",
+    "norm": 55.6
   },
   "gangster-amp-rohtak-honeytrap-suspect-extradited-from-baku": {
     "firstSeen": "2026-12-18T21:04:36.837Z",
     "signature": "fund|gst|mp|star",
-    "norm": 66.3
+    "norm": 55.3
   },
-  "bengal-mine-explosion-highlights-7-teams-deployed-undergroun": {
-    "firstSeen": "2026-12-18T21:04:36.837Z",
-    "signature": "explosion|explosion|rescue|rescue|toll",
-    "norm": 65.1
+  "us-iran-war-iran-s-irgc-warns-tankers-over-unauthorised-ship": {
+    "firstSeen": "2026-12-19T00:25:49.078Z",
+    "signature": "iran|war",
+    "norm": 55
   },
   "36-hour-india-mauritius-joint-operation-on-the-indian-ocean-": {
     "firstSeen": "2026-12-18T21:04:36.837Z",
     "signature": "crore|cry|navy",
-    "norm": 63.9
+    "norm": 54.5
+  },
+  "bengal-mine-explosion-highlights-7-teams-deployed-undergroun": {
+    "firstSeen": "2026-12-18T21:04:36.837Z",
+    "signature": "explosion|explosion|rescue|rescue|toll",
+    "norm": 54
+  },
+  "techie-earning-rs-50-lakh-a-year-regrets-staying-in-india-fe": {
+    "firstSeen": "2026-12-19T00:25:49.078Z",
+    "signature": "fear|lakh",
+    "norm": 52.7
+  },
+  "clinical-establishments-bill-passed-in-maharashtra-assembly": {
+    "firstSeen": "2026-12-19T00:25:49.078Z",
+    "signature": "bill|maharashtra",
+    "norm": 52.7
+  },
+  "zelensky-sees-christmas-truces-as-good-chance-for-permanent-": {
+    "firstSeen": "2026-12-19T00:25:49.078Z",
+    "signature": "fire|fire|mp",
+    "norm": 51.5
+  },
+  "delhi-high-court-issues-contempt-notices-to-four-officials-o": {
+    "firstSeen": "2026-12-19T00:25:49.078Z",
+    "signature": "high court|hospital|mp",
+    "norm": 50
+  },
+  "samajwadi-congress-ecosystem-tried-to-hack-kamal-portal-yogi": {
+    "firstSeen": "2026-12-19T00:25:49.078Z",
+    "signature": "bjp|congress|election|election|opposition|yogi",
+    "norm": 49.9
+  },
+  "bihar-assembly-ethics-panel-issues-7-day-notice-to-prashant-": {
+    "firstSeen": "2026-12-19T00:25:49.078Z",
+    "signature": "mla|mp",
+    "norm": 48.7
+  },
+  "muttikompan-cannot-be-released-into-the-wild-for-now-says-re": {
+    "firstSeen": "2026-12-19T00:25:49.078Z",
+    "signature": "mp|panic",
+    "norm": 45.4
+  },
+  "couple-living-together-as-husband-wife-sufficient-to-charge-": {
+    "firstSeen": "2026-12-19T00:25:49.078Z",
+    "signature": "deal|death",
+    "norm": 45.4
+  },
+  "uk-pm-denies-rift-with-king-charles-over-house-of-lords-abol": {
+    "firstSeen": "2026-12-19T00:25:49.078Z",
+    "signature": "result|vote",
+    "norm": 45.4
+  },
+  "supreme-court-upholds-trial-court-order-allowing-survey-of-s": {
+    "firstSeen": "2026-12-19T00:25:49.078Z",
+    "signature": "mp|supreme court|video",
+    "norm": 44.6
+  },
+  "india-s-big-role-in-rs-1-050-crore-drug-seizure-4-pakistanis": {
+    "firstSeen": "2026-12-19T00:25:49.078Z",
+    "signature": "crore|navy|pakistan",
+    "norm": 43.5
   },
   "india-us-sign-agreement-on-mutual-submarine-rescue-support": {
     "firstSeen": "2026-12-18T21:04:36.837Z",
     "signature": "rescue|rescue",
-    "norm": 54.2
+    "norm": 42.2
+  },
+  "inside-the-bengal-mine-where-workers-say-basic-safety-gear-w": {
+    "firstSeen": "2026-12-19T00:25:49.078Z",
+    "signature": "explosion|explosion",
+    "norm": 42.2
+  },
+  "-bjp-misusing-central-agencies-to-obstruct-opposition-activi": {
+    "firstSeen": "2026-12-19T00:25:49.078Z",
+    "signature": "bjp|opposition|poll|ruling",
+    "norm": 41.8
+  },
+  "punjab-congress-leader-murder-police-apprehend-two-suspects": {
+    "firstSeen": "2026-12-19T00:25:49.078Z",
+    "signature": "congress",
+    "norm": 41
   },
   "will-detect-deport-every-infiltrator-from-country-delete-the": {
     "firstSeen": "2026-12-18T21:04:36.837Z",
     "signature": "amit shah|congress|vote",
-    "norm": 52.7
+    "norm": 40.6
   },
   "don-t-deny-ration-to-those-off-voter-rolls-supreme-court-to-": {
     "firstSeen": "2026-12-18T21:04:36.837Z",
     "signature": "supreme court|vote",
-    "norm": 50.5
+    "norm": 38
+  },
+  "t-n-govt-rolls-back-offline-tender-option-mandates-online-bi": {
+    "firstSeen": "2026-12-19T00:25:49.078Z",
+    "signature": "lakh|tax",
+    "norm": 38
+  },
+  "luigi-mangione-gets-over-35-years-in-prison-for-killing-unit": {
+    "firstSeen": "2026-12-19T00:25:49.078Z",
+    "signature": "mp",
+    "norm": 37.5
+  },
+  "congress-walks-out-of-assam-assembly-as-bjp-mla-moves-resolu": {
+    "firstSeen": "2026-12-19T00:25:49.078Z",
+    "signature": "bjp|congress|mla",
+    "norm": 36
+  },
+  "row-over-tvk-flag-colours-on-government-school-building-in-t": {
+    "firstSeen": "2026-12-19T00:25:49.078Z",
+    "signature": "row",
+    "norm": 35.5
+  },
+  "whatsapp-rolls-out-sim-binding-in-india-warns-of-deactivatio": {
+    "firstSeen": "2026-12-19T00:25:49.078Z",
+    "signature": "war",
+    "norm": 35.5
   },
   "curbs-proposed-on-use-of-ai-chatbots-by-children-it-s-up-to-": {
     "firstSeen": "2026-12-18T21:04:36.837Z",
     "signature": "mp",
-    "norm": 45.9
+    "norm": 32.8
   },
   "epstein-files-transparency-act-ii-what-it-does": {
     "firstSeen": "2026-12-18T21:04:36.837Z",
     "signature": "mp",
-    "norm": 44
+    "norm": 32.8
+  },
+  "finding-new-materials-with-ai": {
+    "firstSeen": "2026-12-19T00:25:49.078Z",
+    "signature": "mp",
+    "norm": 32.8
+  },
+  "541-graduands-receive-degrees-during-73rd-graduation-day-of-": {
+    "firstSeen": "2026-12-19T00:25:49.078Z",
+    "signature": "mp",
+    "norm": 32.8
+  },
+  "cbfc-chairman-engages-with-stakeholders-in-chennai": {
+    "firstSeen": "2026-12-19T00:25:49.078Z",
+    "signature": "mp",
+    "norm": 32.8
+  },
+  "seven-arrested-in-odisha-to-hyderabad-marijuana-supply-netwo": {
+    "firstSeen": "2026-12-19T00:25:49.078Z",
+    "signature": "lakh",
+    "norm": 32.8
+  },
+  "nagaland-expects-centre-s-response-on-riin-by-mid-january-mi": {
+    "firstSeen": "2026-12-19T00:25:49.078Z",
+    "signature": "minister",
+    "norm": 32.8
+  },
+  "why-some-adults-feel-uncomfortable-asking-their-parents-for-": {
+    "firstSeen": "2026-12-19T00:25:49.078Z",
+    "signature": "",
+    "norm": 30.7
+  },
+  "can-patrick-and-brittany-mahomes-businesses-thrive-without-n": {
+    "firstSeen": "2026-12-19T00:25:49.078Z",
+    "signature": "",
+    "norm": 30.7
+  },
+  "bihar-pocso-court-convicts-five-accused-in-jamui-assault-cas": {
+    "firstSeen": "2026-12-19T00:25:49.078Z",
+    "signature": "",
+    "norm": 30.7
+  },
+  "jason-kelce-s-be-philly-foundation-targets-1-200-children-wi": {
+    "firstSeen": "2026-12-19T00:25:49.078Z",
+    "signature": "",
+    "norm": 30.7
   },
   "cag-flags-systemic-lapses-unfruitful-spending-across-assam-g": {
     "firstSeen": "2026-12-18T21:04:36.837Z",
     "signature": "",
-    "norm": 36
+    "norm": 21.2
   },
-  "miami-beach-hotel-fought-road-closures-court-upholds-curbs-o": {
-    "firstSeen": "2026-12-18T21:04:36.837Z",
+  "sunburn-festival-2026-mumbai-traffic-police-issue-advisory-f": {
+    "firstSeen": "2026-12-19T00:25:49.078Z",
     "signature": "",
-    "norm": 33.9
+    "norm": 21.2
   },
-  "texas-turns-remains-of-6-620ft-bridge-into-reef-seven-types-": {
-    "firstSeen": "2026-12-18T21:04:36.837Z",
+  "t-n-govt-invites-applications-for-child-welfare-committee-po": {
+    "firstSeen": "2026-12-19T00:25:49.078Z",
     "signature": "",
-    "norm": 33.9
+    "norm": 21.2
   },
-  "why-reminding-children-how-hard-your-childhood-was-may-make-": {
-    "firstSeen": "2026-12-18T21:04:36.837Z",
+  "-minority-welfare-must-go-beyond-protection-and-distribution": {
+    "firstSeen": "2026-12-19T00:25:49.078Z",
     "signature": "",
-    "norm": 33.9
+    "norm": 21.2
   },
-  "how-seabirds-may-help-scientists-track-ships-that-go-unnotic": {
-    "firstSeen": "2026-12-18T21:04:36.837Z",
+  "syndicates-of-four-more-state-run-universities-appoint-v-cs-": {
+    "firstSeen": "2026-12-19T00:25:49.078Z",
     "signature": "",
-    "norm": 33.9
+    "norm": 21.2
+  },
+  "iron-age-human-skeletons-discovered-in-malayadipatti": {
+    "firstSeen": "2026-12-19T00:25:49.078Z",
+    "signature": "",
+    "norm": 21.2
+  },
+  "us-planning-military-operation-in-cuba-pentagon-held-secret-": {
+    "firstSeen": "2026-12-19T00:25:49.078Z",
+    "signature": "",
+    "norm": 21.2
   }
 }
