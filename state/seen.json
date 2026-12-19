@@ -1,126 +1,146 @@
 {
-  "journalists-allegedly-attacked-threatened-by-minister-keerth": {
-    "firstSeen": "2026-12-19T06:06:12.152Z",
-    "signature": "attack|attack|minister|mp|row|threat",
-    "norm": 78.9
+  "sir-constitution-amendment-bill-exposed-pm-modi-bjp-says-cjp": {
+    "firstSeen": "2026-12-19T13:07:34.337Z",
+    "signature": "bill|bjp|election|election|election commission|fraud|modi|modi",
+    "norm": 78.4
   },
-  "-he-had-pm-ambitions-congress-on-why-sharad-pawar-quit-the-p": {
-    "firstSeen": "2026-12-19T06:06:12.152Z",
-    "signature": "bill|congress|maharashtra|minister|president|prime minister|war",
-    "norm": 73.5
+  "ex-dsp-s-son-found-dead-at-congress-mp-tariq-anwar-s-guest-h": {
+    "firstSeen": "2026-12-19T13:07:34.337Z",
+    "signature": "congress|dead|dead|mp|war",
+    "norm": 75
   },
-  "bengal-mine-blast-rescue-teams-inches-closer-to-pockets-wher": {
-    "firstSeen": "2026-12-19T06:06:12.152Z",
-    "signature": "blast|dead|dead|rescue|rescue",
-    "norm": 70.9
+  "west-bengal-mine-explosion-live-director-of-company-linked-t": {
+    "firstSeen": "2026-12-19T13:07:34.337Z",
+    "signature": "china|explosion|explosion|mp|rescue|rescue",
+    "norm": 73
   },
-  "rohit-sharma-on-the-brink-of-history-record-no-indian-has-ev": {
-    "firstSeen": "2026-12-19T06:06:12.152Z",
-    "signature": "cricket|cricketer|match|record|rohit|sharma",
-    "norm": 70
+  "lok-sabha-secretariat-warns-mps-against-protests-inside-parl": {
+    "firstSeen": "2026-12-19T13:07:34.337Z",
+    "signature": "lok sabha|mp|parliament|protest|protest|war",
+    "norm": 72.3
   },
-  "-meta-will-pay-a-price-with-us-rahul-gandhi-alleges-tech-gia": {
-    "firstSeen": "2026-12-19T06:06:12.152Z",
-    "signature": "price|rahul gandhi|slam",
-    "norm": 63.9
+  "retired-dsp-s-son-found-dead-at-cong-mp-tariq-anwar-s-guest-": {
+    "firstSeen": "2026-12-19T13:07:34.337Z",
+    "signature": "dead|dead|mp|war",
+    "norm": 71
   },
-  "film-producer-ravindhar-among-three-arrested-in-8-84-crore-p": {
-    "firstSeen": "2026-12-19T06:06:12.152Z",
-    "signature": "crore|film|fraud",
-    "norm": 62.5
+  "aap-did-not-deliver-on-its-promises-after-coming-to-power-in": {
+    "firstSeen": "2026-12-19T13:07:34.337Z",
+    "signature": "aap|chief minister|jobs|lakh|minister|poll",
+    "norm": 65
   },
-  "clat-2027-candidates-demand-re-test-after-allegations-of-ans": {
-    "firstSeen": "2026-12-19T06:06:12.152Z",
-    "signature": "exam|mp|supreme court",
+  "trump-aide-shared-his-post-with-republicans-before-epstein-v": {
+    "firstSeen": "2026-12-19T13:07:34.337Z",
+    "signature": "mp|trump|trump|vote",
+    "norm": 63.5
+  },
+  "northwest-india-will-be-the-worst-sufferer-of-delimitation-m": {
+    "firstSeen": "2026-12-19T13:07:34.337Z",
+    "signature": "congress|mp|war",
+    "norm": 61.4
+  },
+  "asi-digitises-tirumala-temple-inscriptions-says-devotees-mus": {
+    "firstSeen": "2026-12-19T13:07:34.337Z",
+    "signature": "mp|vote|war",
+    "norm": 61.4
+  },
+  "-avengers-may-return-but-these-11-things-won-t-pm-modi-s-mar": {
+    "firstSeen": "2026-12-19T13:07:34.337Z",
+    "signature": "bjp|modi|modi",
     "norm": 59.7
   },
-  "nine-year-old-girl-killed-after-being-assaulted-by-drunk-man": {
-    "firstSeen": "2026-12-19T06:06:12.152Z",
-    "signature": "killed|killed",
-    "norm": 57.6
-  },
-  "over-40-mumbai-eateries-lose-licences-as-maharashtra-fda-int": {
-    "firstSeen": "2026-12-19T06:06:12.152Z",
-    "signature": "china|maharashtra",
-    "norm": 57.1
-  },
-  "uidai-deactivates-over-3-crore-aadhaar-numbers-of-deceased-p": {
-    "firstSeen": "2026-12-19T06:06:12.152Z",
-    "signature": "crore|fraud",
+  "company-director-2-others-surrender-in-asansol-mine-blast-ca": {
+    "firstSeen": "2026-12-19T13:07:34.337Z",
+    "signature": "blast|mp",
     "norm": 55.4
   },
-  "puthukkad-flyover-in-keralam-action-committee-to-intensify-p": {
-    "firstSeen": "2026-12-19T06:06:12.152Z",
-    "signature": "protest|protest",
-    "norm": 54.2
+  "maharashtra-plans-yellow-number-plates-for-e-commerce-delive": {
+    "firstSeen": "2026-12-19T13:07:34.337Z",
+    "signature": "maharashtra|tax",
+    "norm": 55.4
   },
-  "west-bengal-mine-explosion-live-search-continues-for-trapped": {
-    "firstSeen": "2026-12-19T06:06:12.152Z",
-    "signature": "explosion|explosion",
-    "norm": 54.2
+  "azam-khan-asks-akhilesh-yadav-to-shed-excessive-tolerance-sp": {
+    "firstSeen": "2026-12-19T13:07:34.337Z",
+    "signature": "anger|khan",
+    "norm": 53.9
   },
-  "ramlila-maidan-protests-one-day-limit-10-day-notice-10am-5pm": {
-    "firstSeen": "2026-12-19T06:06:12.152Z",
-    "signature": "protest|protest",
-    "norm": 52.4
+  "priyanka-gandhi-vadra-terms-probe-against-sonia-gandhi-compl": {
+    "firstSeen": "2026-12-19T13:07:34.337Z",
+    "signature": "congress|lok sabha|mp",
+    "norm": 52.7
   },
-  "-no-work-no-pay-won-t-apply-if-employer-denies-work-mp-hc": {
-    "firstSeen": "2026-12-19T06:06:12.152Z",
-    "signature": "high court|mp",
+  "woman-hunting-for-diamonds-in-amazon-may-have-found-13-000-y": {
+    "firstSeen": "2026-12-19T13:07:34.337Z",
+    "signature": "mp|unexpected",
+    "norm": 50.2
+  },
+  "sonia-gandhi-rahul-should-answer-on-her-vote-chori-bjp-on-co": {
+    "firstSeen": "2026-12-19T13:07:34.337Z",
+    "signature": "bjp|vote",
     "norm": 48.7
   },
-  "-army-man-needs-peaceful-married-life-supreme-court-grants-d": {
-    "firstSeen": "2026-12-19T06:06:12.152Z",
-    "signature": "army|supreme court",
-    "norm": 48.7
-  },
-  "bihar-assembly-ethics-panel-issues-7-day-notice-to-prashant-": {
-    "firstSeen": "2026-12-19T00:25:49.078Z",
-    "signature": "mla|mp",
-    "norm": 48.7
-  },
-  "philadelphia-study-finds-greening-vacant-lots-linked-to-9-dr": {
-    "firstSeen": "2026-12-19T06:06:12.152Z",
-    "signature": "exam",
+  "why-parents-who-shout-at-children-over-small-mistakes-may-be": {
+    "firstSeen": "2026-12-19T13:07:34.337Z",
+    "signature": "ipl",
     "norm": 46.3
   },
-  "one-of-two-shooters-involved-in-punjab-congress-leader-s-mur": {
-    "firstSeen": "2026-12-19T06:06:12.152Z",
-    "signature": "congress",
+  "regulation-not-ban-needed-to-safeguard-children-on-social-me": {
+    "firstSeen": "2026-12-19T13:07:34.337Z",
+    "signature": "mp",
     "norm": 45.9
   },
-  "avengers-doomsday-collection-day-2-live-updates-lowest-rated": {
-    "firstSeen": "2026-12-19T06:06:12.152Z",
-    "signature": "film",
-    "norm": 44.3
-  },
-  "could-bring-down-j-k-government-in-10-minutes-bjp-do-it-toda": {
-    "firstSeen": "2026-12-19T06:06:12.152Z",
-    "signature": "bjp",
+  "ex-iaf-chief-rks-bhadauria-on-why-india-must-build-its-own-f": {
+    "firstSeen": "2026-12-19T13:07:34.337Z",
+    "signature": "defence",
     "norm": 44
   },
-  "delhi-water-supply-to-be-hit-for-3-days-from-today-mayur-vih": {
-    "firstSeen": "2026-12-19T06:06:12.152Z",
+  "india-opened-its-nuclear-gates-to-private-firms-a-year-ago-h": {
+    "firstSeen": "2026-12-19T13:07:34.337Z",
     "signature": "mp",
     "norm": 44
   },
-  "manusmriti-burning-programme-to-mark-99th-year-of-historic-e": {
-    "firstSeen": "2026-12-19T06:06:12.152Z",
+  "new-scorpion-species-found-surviving-at-nearly-4-000m-in-chi": {
+    "firstSeen": "2026-12-19T13:07:34.337Z",
+    "signature": "mp",
+    "norm": 44
+  },
+  "police-serve-fresh-notice-to-abhishek-banerjee-over-alleged-": {
+    "firstSeen": "2026-12-19T13:07:34.337Z",
+    "signature": "mp",
+    "norm": 44
+  },
+  "policymakers-seek-rebalancing-of-powers-and-responsibilities": {
+    "firstSeen": "2026-12-19T13:07:34.337Z",
+    "signature": "policy",
+    "norm": 44
+  },
+  "state-government-engaged-in-looting-state-treasury-says-form": {
+    "firstSeen": "2026-12-19T13:07:34.337Z",
+    "signature": "mp",
+    "norm": 44
+  },
+  "ed-s-money-laundering-probe-leads-to-discovery-of-food-ancil": {
+    "firstSeen": "2026-12-19T13:07:34.337Z",
     "signature": "",
     "norm": 36
   },
-  "kerala-woman-turns-five-acres-of-barren-land-into-forest-wit": {
-    "firstSeen": "2026-12-19T06:06:12.152Z",
+  "rpf-organises-yoga-fitness-session-for-staff-public": {
+    "firstSeen": "2026-12-19T13:07:34.337Z",
+    "signature": "",
+    "norm": 36
+  },
+  "california-man-owes-176-831-in-child-support-court-backs-pay": {
+    "firstSeen": "2026-12-19T13:07:34.337Z",
     "signature": "",
     "norm": 33.9
   },
-  "virginia-woman-loses-inheritance-after-750-court-payment-arr": {
-    "firstSeen": "2026-12-19T06:06:12.152Z",
+  "indian-doctors-in-uk-take-govt-to-court-over-unfair-nhs-rule": {
+    "firstSeen": "2026-12-19T13:07:34.337Z",
     "signature": "",
     "norm": 33.9
   },
-  "human-elephant-conflicts-have-affected-9-9-of-wayanad-says-s": {
-    "firstSeen": "2026-12-19T06:06:12.152Z",
+  "telangana-cm-revanth-challenges-ktr-to-seek-cbi-or-ed-probe-": {
+    "firstSeen": "2026-12-19T13:07:34.337Z",
     "signature": "",
     "norm": 33.9
   }
