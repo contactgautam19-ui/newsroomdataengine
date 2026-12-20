@@ -1,152 +1,202 @@
 {
-  "6-killed-32-injured-in-bus-tanker-head-on-collision-in-rajas": {
-    "firstSeen": "2026-12-20T06:09:23.290Z",
-    "signature": "injured|ipl|killed|killed|mp|result",
-    "norm": 85.4
+  "gold-silver-prices-outlook-us-data-fed-signals-to-keep-bulli": {
+    "firstSeen": "2026-12-20T13:12:06.279Z",
+    "signature": "gold|inflation|investor|policy|price|prices|watch",
+    "norm": 76.3
   },
-  "9-killed-11-injured-in-massive-fire-at-furniture-factory-in-": {
-    "firstSeen": "2026-12-20T06:09:23.290Z",
-    "signature": "actor|died|fire|fire|hospital|injured|killed|killed",
-    "norm": 83.3
-  },
-  "three-cousins-killed-in-jaipur-suv-truck-crash-during-birthd": {
-    "firstSeen": "2026-12-20T06:09:23.290Z",
-    "signature": "crash|crash|died|killed|killed|trailer",
-    "norm": 82.3
-  },
-  "just-like-that-the-price-tag-on-sacred-fire-india-s-unfinish": {
-    "firstSeen": "2026-12-20T06:09:23.290Z",
-    "signature": "fire|fire|price|war|wedding",
-    "norm": 79.4
-  },
-  "nine-killed-after-fire-erupts-at-furniture-warehouse-in-sura": {
-    "firstSeen": "2026-12-20T06:09:23.290Z",
-    "signature": "blaze|fire|fire|killed|killed|war",
-    "norm": 75.9
-  },
-  "after-2024-elections-congress-income-declined-by-40-but-spen": {
-    "firstSeen": "2026-12-20T06:09:23.290Z",
-    "signature": "congress|election|election|row|supreme court",
-    "norm": 72
-  },
-  "jordan-mass-execution-nine-terror-convicts-hanged-including-": {
-    "firstSeen": "2026-12-20T06:09:23.290Z",
-    "signature": "attack|attack|terror|terror",
+  "temple-funds-cannot-be-used-to-pay-salaries-pension-and-allo": {
+    "firstSeen": "2026-12-20T13:12:06.279Z",
+    "signature": "fund|high court|mp|war",
     "norm": 69.6
   },
-  "bjp-hits-back-at-rahul-gandhi-s-goa-remarks-accuses-congress": {
-    "firstSeen": "2026-12-20T06:09:23.290Z",
-    "signature": "bjp|congress|protest|protest|rahul gandhi",
-    "norm": 67.3
+  "ohio-couple-s-basement-flooded-court-upholds-dismissal-over-": {
+    "firstSeen": "2026-12-20T13:12:06.279Z",
+    "signature": "dead|dead|flood|flood",
+    "norm": 68.4
   },
-  "india-s-ignominious-top-three-chennai-ranked-third-in-road-a": {
-    "firstSeen": "2026-12-20T06:09:23.290Z",
-    "signature": "accident|death|record",
+  "plea-in-delhi-high-court-challenges-clat-ug-2027-answer-key-": {
+    "firstSeen": "2026-12-20T13:12:06.279Z",
+    "signature": "high court|result|results|results",
+    "norm": 65.1
+  },
+  "janardhan-reddy-inspects-56-crore-bypass-road-on-surprise-vi": {
+    "firstSeen": "2026-12-20T13:12:06.279Z",
+    "signature": "crore|minister|mp|surprise",
     "norm": 64.9
   },
-  "at-national-executive-meet-pm-modi-says-service-to-poor-nati": {
-    "firstSeen": "2026-12-20T06:09:23.290Z",
-    "signature": "bjp|chief minister|minister|modi|modi|poll|president",
-    "norm": 63.7
+  "bangladesh-unrest-injured-awami-league-supporter-taken-into-": {
+    "firstSeen": "2026-12-20T13:12:06.279Z",
+    "signature": "clash|clash|injured",
+    "norm": 63.2
   },
-  "-make-service-to-poor-our-defining-identity-pm-to-bjp-leader": {
-    "firstSeen": "2026-12-20T06:09:23.290Z",
-    "signature": "bjp|congress|minister|modi|modi|prime minister",
-    "norm": 63.4
+  "tripura-accident-class-9-student-among-3-killed-as-autoricks": {
+    "firstSeen": "2026-12-20T13:12:06.279Z",
+    "signature": "accident|killed|killed",
+    "norm": 62.9
   },
-  "west-bengal-mine-explosion-live-one-more-body-recovered-35-o": {
-    "firstSeen": "2026-12-20T06:09:23.290Z",
+  "west-bengal-mine-explosion-live-two-more-arrested-for-allege": {
+    "firstSeen": "2026-12-20T13:12:06.279Z",
     "signature": "explosion|explosion|rescue|rescue",
-    "norm": 60.8
+    "norm": 62.5
   },
-  "cpi-m-demands-permanent-school-building-for-piribanda-tribal": {
-    "firstSeen": "2026-12-20T06:09:23.290Z",
-    "signature": "collapse|collapse|collapse",
-    "norm": 60
+  "egypt-s-defence-minister-to-visit-india-hold-talks-with-rajn": {
+    "firstSeen": "2026-12-20T13:12:06.279Z",
+    "signature": "defence|minister|row",
+    "norm": 61.4
   },
-  "george-washington-s-1776-letter-on-army-s-survival-goes-publ": {
-    "firstSeen": "2026-12-20T06:09:23.290Z",
-    "signature": "army|fear",
-    "norm": 55.4
+  "siddaramaiah-son-against-his-2028-election-bid": {
+    "firstSeen": "2026-12-20T13:12:06.279Z",
+    "signature": "election|election",
+    "norm": 58.3
   },
-  "-lifetime-ban-seems-over-the-top-aca-chief-backs-mitchell-ma": {
-    "firstSeen": "2026-12-20T06:09:23.290Z",
-    "signature": "deal|ipl",
-    "norm": 55.4
+  "plea-in-delhi-hc-challenging-answer-key-results-of-clat-ug-2": {
+    "firstSeen": "2026-12-20T13:12:06.279Z",
+    "signature": "result|results|results",
+    "norm": 57.8
   },
-  "bengal-police-recover-rare-photos-manuscripts-linked-to-film": {
-    "firstSeen": "2026-12-20T06:09:23.290Z",
-    "signature": "film|movie|photos",
+  "colorado-man-lost-condo-after-two-fires-judge-rejects-remain": {
+    "firstSeen": "2026-12-20T13:12:06.279Z",
+    "signature": "fire|fire",
     "norm": 52.4
   },
-  "man-arrested-for-smashing-cctv-after-asansol-mine-blast-35-b": {
-    "firstSeen": "2026-12-20T06:09:23.290Z",
-    "signature": "blast|cctv",
-    "norm": 52.4
+  "india-pakistan-summon-each-other-envoys-over-border-incident": {
+    "firstSeen": "2026-12-20T13:12:06.279Z",
+    "signature": "border|pakistan",
+    "norm": 51.7
   },
-  "all-party-meeting-underway-ahead-of-winter-session-oppositio": {
-    "firstSeen": "2026-12-20T06:09:23.290Z",
-    "signature": "defence|minister|opposition|parliament",
-    "norm": 52.1
+  "lucknow-celebratory-firing-woman-boy-injured-at-birthday-par": {
+    "firstSeen": "2026-12-20T13:12:06.279Z",
+    "signature": "injured",
+    "norm": 49.4
   },
-  "tamil-nadu-steps-up-efforts-to-secure-full-12-tmc-allocation": {
-    "firstSeen": "2026-12-20T06:09:23.290Z",
-    "signature": "cabinet|minister",
+  "rajnath-singh-to-hold-talks-with-egyptian-defence-minister-o": {
+    "firstSeen": "2026-12-20T13:12:06.279Z",
+    "signature": "defence|minister",
     "norm": 48.7
   },
-  "delhi-s-air-quality-remains-poor-as-temperature-dips-to-7-4-": {
-    "firstSeen": "2026-12-20T06:09:23.290Z",
+  "mamata-banerjees-brother-babun-opens-kaka-tea-stall-near-her": {
+    "firstSeen": "2026-12-20T13:12:06.279Z",
+    "signature": "congress|mamata",
+    "norm": 48.7
+  },
+  "punjab-polls-cong-promises-free-power-rs-2-100-for-women": {
+    "firstSeen": "2026-12-20T13:12:06.279Z",
+    "signature": "poll",
+    "norm": 47.1
+  },
+  "food-safety-raids-in-keralam-s-thrissur-penalty-recommended-": {
+    "firstSeen": "2026-12-20T13:12:06.279Z",
+    "signature": "war",
+    "norm": 46.3
+  },
+  "nandyal-mp-distributes-bicycles-to-schoolgirls": {
+    "firstSeen": "2026-12-20T13:12:06.279Z",
     "signature": "mp",
     "norm": 45.9
   },
-  "india-eu-fta-to-open-fresh-opportunities-for-swedish-firms-t": {
-    "firstSeen": "2026-12-20T06:09:23.290Z",
+  "telangana-announces-helpline-for-complaints-against-fertilit": {
+    "firstSeen": "2026-12-20T13:12:06.279Z",
     "signature": "mp",
-    "norm": 45.9
-  },
-  "haryana-man-gives-179-kanals-to-nephews-who-cared-for-him": {
-    "firstSeen": "2026-12-20T06:09:23.290Z",
-    "signature": "supreme court",
-    "norm": 45.9
-  },
-  "karnataka-government-reviews-preparation-for-aero-india-2027": {
-    "firstSeen": "2026-12-20T06:09:23.290Z",
-    "signature": "air force",
     "norm": 44
   },
-  "medical-equipment-irregularities-case-allahabad-high-court-d": {
-    "firstSeen": "2026-12-20T06:09:23.290Z",
-    "signature": "high court",
+  "opportunity-to-regularise-lapsed-registration-for-shrimp-far": {
+    "firstSeen": "2026-12-20T13:12:06.279Z",
+    "signature": "mp",
     "norm": 44
   },
-  "max-alexander-10-becomes-youngest-designer-to-present-at-par": {
-    "firstSeen": "2026-12-20T06:09:23.290Z",
-    "signature": "record",
+  "police-serve-fresh-notice-to-abhishek-banerjee-over-alleged-": {
+    "firstSeen": "2026-12-20T13:12:06.279Z",
+    "signature": "mp",
+    "norm": 44
+  },
+  "pakistan-faces-development-failure-as-rawalpindi-infrastruct": {
+    "firstSeen": "2026-12-20T13:12:06.279Z",
+    "signature": "pakistan",
+    "norm": 44
+  },
+  "india-electronics-exports-could-expand-beyond-smartphones-un": {
+    "firstSeen": "2026-12-20T13:12:06.279Z",
+    "signature": "deal",
+    "norm": 44
+  },
+  "fir-against-sonia-gandhi-on-electoral-roll-issue-ridiculous-": {
+    "firstSeen": "2026-12-20T13:12:06.279Z",
+    "signature": "vote",
+    "norm": 44
+  },
+  "13-cybercriminals-arrested-in-jharkhand-s-deoghar": {
+    "firstSeen": "2026-12-20T13:12:06.279Z",
+    "signature": "khan",
+    "norm": 42.4
+  },
+  "a-divided-security-council-leaves-the-un-turning-to-an-inter": {
+    "firstSeen": "2026-12-20T13:12:06.279Z",
+    "signature": "watch",
     "norm": 40.7
+  },
+  "visual-art-remains-a-neglected-field-says-artist": {
+    "firstSeen": "2026-12-20T13:12:06.279Z",
+    "signature": "",
+    "norm": 37.4
+  },
+  "what-cooking-rjd-ncp-sp-skip-all-party-meet-ahead-of-winter-": {
+    "firstSeen": "2026-12-20T13:12:06.279Z",
+    "signature": "",
+    "norm": 37.4
+  },
+  "rrb-ntpc-cen-06-2026-cbt-1-admit-card-out-link-to-download": {
+    "firstSeen": "2026-12-20T13:12:06.279Z",
+    "signature": "",
+    "norm": 37.4
+  },
+  "city-corporation-all-set-for-census-2027-1-123-enumerators-t": {
+    "firstSeen": "2026-12-20T13:12:06.279Z",
+    "signature": "",
+    "norm": 36
+  },
+  "irctc-announces-domestic-international-tours-from-hyderabad": {
+    "firstSeen": "2026-12-20T13:12:06.279Z",
+    "signature": "",
+    "norm": 36
+  },
+  "sgou-s-vihayas-2026-from-december-21": {
+    "firstSeen": "2026-12-20T13:12:06.279Z",
+    "signature": "",
+    "norm": 36
+  },
+  "two-food-units-shut-down-over-hygiene-violations-18-3-tonnes": {
+    "firstSeen": "2026-12-20T13:12:06.279Z",
+    "signature": "",
+    "norm": 36
+  },
+  "lost-in-asansol-mine-missing-from-ecl-list-families-search-f": {
+    "firstSeen": "2026-12-20T13:12:06.279Z",
+    "signature": "",
+    "norm": 36
+  },
+  "early-diagnosis-key-to-tackling-kidney-diseases-nephrologist": {
+    "firstSeen": "2026-12-20T13:12:06.279Z",
+    "signature": "",
+    "norm": 36
+  },
+  "homeowners-object-to-only-29-parking-slots-for-42-flats-what": {
+    "firstSeen": "2026-12-20T13:12:06.279Z",
+    "signature": "",
+    "norm": 33.9
+  },
+  "-aadhaar-does-not-establish-authority-to-occupy-land-calcutt": {
+    "firstSeen": "2026-12-20T13:12:06.279Z",
+    "signature": "",
+    "norm": 33.9
+  },
+  "delhi-police-busts-psychotropic-medicine-syndicate-five-arre": {
+    "firstSeen": "2026-12-20T13:12:06.279Z",
+    "signature": "",
+    "norm": 33.9
   },
   "nandyal-collector-suspends-midthur-tahsildar-over-land-mutat": {
     "firstSeen": "2026-12-20T06:09:23.290Z",
     "signature": "",
-    "norm": 36
-  },
-  "47-roads-blocked-across-himachal-amid-snowfall-12-power-tran": {
-    "firstSeen": "2026-12-20T06:09:23.290Z",
-    "signature": "",
-    "norm": 36
-  },
-  "body-parts-found-in-perumbavoor-of-missing-odisha-worker-cou": {
-    "firstSeen": "2026-12-20T06:09:23.290Z",
-    "signature": "",
-    "norm": 36
-  },
-  "canadian-court-lifts-asset-freeze-after-man-omits-nearly-c-7": {
-    "firstSeen": "2026-12-20T06:09:23.290Z",
-    "signature": "",
-    "norm": 33.9
-  },
-  "odisha-man-dips-1-year-old-son-in-boiling-water-after-fight-": {
-    "firstSeen": "2026-12-20T06:09:23.290Z",
-    "signature": "",
-    "norm": 33.9
+    "norm": 32
   }
 }
