@@ -1,202 +1,302 @@
 {
-  "gold-silver-prices-outlook-us-data-fed-signals-to-keep-bulli": {
-    "firstSeen": "2026-12-20T13:12:06.279Z",
-    "signature": "gold|inflation|investor|policy|price|prices|watch",
-    "norm": 76.3
+  "three-friends-killed-two-critically-injured-as-speeding-car-": {
+    "firstSeen": "2026-12-20T18:15:11.651Z",
+    "signature": "crash|crash|injured|killed|killed|mp|war",
+    "norm": 87.3
   },
-  "temple-funds-cannot-be-used-to-pay-salaries-pension-and-allo": {
-    "firstSeen": "2026-12-20T13:12:06.279Z",
-    "signature": "fund|high court|mp|war",
-    "norm": 69.6
+  "israel-s-eisenkot-names-pmo-team-as-tel-aviv-clashes-test-hi": {
+    "firstSeen": "2026-12-20T18:15:11.651Z",
+    "signature": "clash|clash|israel|minister|policy|prime minister|protest|protest",
+    "norm": 86
   },
-  "ohio-couple-s-basement-flooded-court-upholds-dismissal-over-": {
-    "firstSeen": "2026-12-20T13:12:06.279Z",
-    "signature": "dead|dead|flood|flood",
-    "norm": 68.4
+  "india-at-historic-juncture-with-women-s-reservation-and-trad": {
+    "firstSeen": "2026-12-20T18:15:11.651Z",
+    "signature": "bjp|deal|economy|minister|modi|modi|prime minister|row",
+    "norm": 84.5
   },
-  "plea-in-delhi-high-court-challenges-clat-ug-2027-answer-key-": {
-    "firstSeen": "2026-12-20T13:12:06.279Z",
-    "signature": "high court|result|results|results",
-    "norm": 65.1
+  "dance-india-dance-fame-khushboo-companion-killed-as-scooter-": {
+    "firstSeen": "2026-12-20T18:15:11.651Z",
+    "signature": "died|hospital|injured|killed|killed|mp",
+    "norm": 78.3
   },
-  "janardhan-reddy-inspects-56-crore-bypass-road-on-surprise-vi": {
-    "firstSeen": "2026-12-20T13:12:06.279Z",
-    "signature": "crore|minister|mp|surprise",
-    "norm": 64.9
+  "two-teenagers-arrested-over-arson-attack-on-police-car-durin": {
+    "firstSeen": "2026-12-20T18:15:11.651Z",
+    "signature": "attack|attack|israel|protest|protest",
+    "norm": 78.2
   },
-  "bangladesh-unrest-injured-awami-league-supporter-taken-into-": {
-    "firstSeen": "2026-12-20T13:12:06.279Z",
-    "signature": "clash|clash|injured",
+  "after-trade-deal-pm-modi-sets-a-new-goal-for-india-inc-make-": {
+    "firstSeen": "2026-12-20T18:15:11.651Z",
+    "signature": "deal|modi|modi",
+    "norm": 66.7
+  },
+  "gm-enters-tomahawk-missile-supply-chain-as-raytheon-awards-n": {
+    "firstSeen": "2026-12-20T18:15:11.651Z",
+    "signature": "deal|defence|war",
+    "norm": 66.7
+  },
+  "40-tonnes-of-biscuits-from-varanasi-to-oman-in-a-month-pm-mo": {
+    "firstSeen": "2026-12-20T18:15:11.651Z",
+    "signature": "deal|modi|modi",
+    "norm": 66.7
+  },
+  "bengal-mine-rescue-ops-remotely-operated-vehicles-and-cadave": {
+    "firstSeen": "2026-12-20T18:15:11.651Z",
+    "signature": "fear|rescue|rescue",
     "norm": 63.2
   },
-  "tripura-accident-class-9-student-among-3-killed-as-autoricks": {
-    "firstSeen": "2026-12-20T13:12:06.279Z",
-    "signature": "accident|killed|killed",
-    "norm": 62.9
-  },
-  "west-bengal-mine-explosion-live-two-more-arrested-for-allege": {
-    "firstSeen": "2026-12-20T13:12:06.279Z",
-    "signature": "explosion|explosion|rescue|rescue",
+  "-shallow-understanding-of-woman-s-dignity-tvk-s-keerthana-sl": {
+    "firstSeen": "2026-12-20T18:15:11.651Z",
+    "signature": "minister|slam|slams",
     "norm": 62.5
   },
-  "egypt-s-defence-minister-to-visit-india-hold-talks-with-rajn": {
-    "firstSeen": "2026-12-20T13:12:06.279Z",
-    "signature": "defence|minister|row",
-    "norm": 61.4
+  "vedanta-anil-agarwal-plans-1-lakh-crore-investment-in-bihar-": {
+    "firstSeen": "2026-12-20T18:15:11.651Z",
+    "signature": "crore|ipl|lakh",
+    "norm": 62.5
   },
-  "siddaramaiah-son-against-his-2028-election-bid": {
-    "firstSeen": "2026-12-20T13:12:06.279Z",
-    "signature": "election|election",
+  "-growing-at-7-9-is-not-good-enough-niranjan-hiranandani-make": {
+    "firstSeen": "2026-12-20T18:15:11.651Z",
+    "signature": "iran|row",
+    "norm": 60.4
+  },
+  "school-holiday-tomorrow-21-december-2026-are-schools-closed-": {
+    "firstSeen": "2026-12-20T18:15:11.651Z",
+    "signature": "mp|row",
     "norm": 58.3
   },
-  "plea-in-delhi-hc-challenging-answer-key-results-of-clat-ug-2": {
-    "firstSeen": "2026-12-20T13:12:06.279Z",
+  "new-accounting-standard-to-redraw-corporate-results-from-fy2": {
+    "firstSeen": "2026-12-20T18:15:11.651Z",
     "signature": "result|results|results",
     "norm": 57.8
   },
-  "colorado-man-lost-condo-after-two-fires-judge-rejects-remain": {
-    "firstSeen": "2026-12-20T13:12:06.279Z",
-    "signature": "fire|fire",
-    "norm": 52.4
+  "michigan-man-drives-50-miles-to-find-missing-dog-earns-3-000": {
+    "firstSeen": "2026-12-20T18:15:11.651Z",
+    "signature": "hospital|war",
+    "norm": 57.6
   },
-  "india-pakistan-summon-each-other-envoys-over-border-incident": {
-    "firstSeen": "2026-12-20T13:12:06.279Z",
-    "signature": "border|pakistan",
+  "us-paper-company-helps-permanently-protect-nearly-34-000-acr": {
+    "firstSeen": "2026-12-20T18:15:11.651Z",
+    "signature": "border|mp|tax",
+    "norm": 57.6
+  },
+  "theobroma-charges-ludhiana-man-10-for-carry-bag-consumer-cou": {
+    "firstSeen": "2026-12-20T18:15:11.651Z",
+    "signature": "fund|mp",
+    "norm": 56.1
+  },
+  "fort-catholic-girls-school-holds-jubilee-marathon-as-part-of": {
+    "firstSeen": "2026-12-20T18:15:11.651Z",
+    "signature": "ipl|mp",
+    "norm": 55.4
+  },
+  "surge-in-unauthorised-street-vending-reignites-traders-stir": {
+    "firstSeen": "2026-12-20T18:15:11.651Z",
+    "signature": "deal|mp",
+    "norm": 55
+  },
+  "bigg-boss-20-grand-finale-salman-khan-praises-yung-dsa-journ": {
+    "firstSeen": "2026-12-20T18:15:11.651Z",
+    "signature": "khan|mp",
+    "norm": 54.7
+  },
+  "made-in-india-hercules-lockheed-eyes-india-hub-amid-rs-1-lak": {
+    "firstSeen": "2026-12-20T18:15:11.651Z",
+    "signature": "air force|lakh",
+    "norm": 53.2
+  },
+  "bjp-casts-itself-as-a-party-that-takes-allies-along-calls-co": {
+    "firstSeen": "2026-12-20T18:15:11.651Z",
+    "signature": "bjp|congress",
     "norm": 51.7
   },
-  "lucknow-celebratory-firing-woman-boy-injured-at-birthday-par": {
-    "firstSeen": "2026-12-20T13:12:06.279Z",
-    "signature": "injured",
+  "delhi-to-create-123-post-gst-executive-cadre-to-tackle-tax-e": {
+    "firstSeen": "2026-12-20T18:15:11.651Z",
+    "signature": "gst|tax",
+    "norm": 51.7
+  },
+  "top-3-stocks-to-buy-on-mon-dec-21-stock-market-expert-recomm": {
+    "firstSeen": "2026-12-20T18:15:11.651Z",
+    "signature": "stock market|stocks",
+    "norm": 51.7
+  },
+  "sebi-board-may-scrap-additional-fpi-disclosures-halve-sme-ip": {
+    "firstSeen": "2026-12-20T18:15:11.651Z",
+    "signature": "fpi|ipo",
+    "norm": 51.7
+  },
+  "5-red-flags-to-watch-out-for-when-buying-products-from-insta": {
+    "firstSeen": "2026-12-20T18:15:11.651Z",
+    "signature": "instagram|watch",
+    "norm": 51.7
+  },
+  "-we-are-losing-out-to-vietnam-thailand-goa-hotel-operator-fl": {
+    "firstSeen": "2026-12-20T18:15:11.651Z",
+    "signature": "row",
     "norm": 49.4
   },
-  "rajnath-singh-to-hold-talks-with-egyptian-defence-minister-o": {
-    "firstSeen": "2026-12-20T13:12:06.279Z",
-    "signature": "defence|minister",
-    "norm": 48.7
+  "haryana-school-holiday-on-21-december-2026-schools-closed-to": {
+    "firstSeen": "2026-12-20T18:15:11.651Z",
+    "signature": "row",
+    "norm": 49.4
   },
-  "mamata-banerjees-brother-babun-opens-kaka-tea-stall-near-her": {
-    "firstSeen": "2026-12-20T13:12:06.279Z",
-    "signature": "congress|mamata",
-    "norm": 48.7
+  "who-is-ma-siddique-meet-ias-officer-with-air-2-in-upsc-set-t": {
+    "firstSeen": "2026-12-20T18:15:11.651Z",
+    "signature": "upsc",
+    "norm": 49.4
   },
-  "punjab-polls-cong-promises-free-power-rs-2-100-for-women": {
-    "firstSeen": "2026-12-20T13:12:06.279Z",
-    "signature": "poll",
+  "sbi-chief-setty-tells-public-to-be-vigilant-on-increasing-cy": {
+    "firstSeen": "2026-12-20T18:15:11.651Z",
+    "signature": "fraud",
+    "norm": 49.4
+  },
+  "fewer-offers-lower-pay-longer-bonds-tech-campus-hiring-falls": {
+    "firstSeen": "2026-12-20T18:15:11.651Z",
+    "signature": "mp",
     "norm": 47.1
   },
-  "food-safety-raids-in-keralam-s-thrissur-penalty-recommended-": {
-    "firstSeen": "2026-12-20T13:12:06.279Z",
-    "signature": "war",
+  "-no-country-has-succeeded-without-good-export-montek-singh-a": {
+    "firstSeen": "2026-12-20T18:15:11.651Z",
+    "signature": "deal",
+    "norm": 47.1
+  },
+  "jk-tyre-big-6-000-crore-bet-production-capacity-to-rise-25-a": {
+    "firstSeen": "2026-12-20T18:15:11.651Z",
+    "signature": "crore",
+    "norm": 47.1
+  },
+  "bikanervala-loses-exclusive-claim-over-bikaner-and-vala-but-": {
+    "firstSeen": "2026-12-20T18:15:11.651Z",
+    "signature": "lakh",
+    "norm": 47.1
+  },
+  "government-raises-60-262-cr-through-disinvestment-in-2026-hi": {
+    "firstSeen": "2026-12-20T18:15:11.651Z",
+    "signature": "deal",
+    "norm": 47.1
+  },
+  "year-ender-2026-top-government-jobs-by-applications-received": {
+    "firstSeen": "2026-12-20T18:15:11.651Z",
+    "signature": "jobs",
+    "norm": 47.1
+  },
+  "bigg-boss-tamil-10-winner-wildcard-constestant-ttf-vasan-lif": {
+    "firstSeen": "2026-12-20T18:15:11.651Z",
+    "signature": "lakh",
+    "norm": 47.1
+  },
+  "telangana-girl-joshitha-sets-her-sights-high-after-khelo-ind": {
+    "firstSeen": "2026-12-20T18:15:11.651Z",
+    "signature": "gold",
     "norm": 46.3
   },
-  "nandyal-mp-distributes-bicycles-to-schoolgirls": {
-    "firstSeen": "2026-12-20T13:12:06.279Z",
+  "-a-hero-for-humanity-pilot-smit-machchhar-visits-abu-dhabi-t": {
+    "firstSeen": "2026-12-20T18:15:11.651Z",
     "signature": "mp",
     "norm": 45.9
   },
-  "telangana-announces-helpline-for-complaints-against-fertilit": {
-    "firstSeen": "2026-12-20T13:12:06.279Z",
+  "anthropic-stock-may-rise-41-in-2027-as-analysts-set-price-ta": {
+    "firstSeen": "2026-12-20T18:15:11.651Z",
+    "signature": "price",
+    "norm": 44
+  },
+  "pink-1969-shelby-gt500-playboy-mystery-pink-shelby-gt500-fou": {
+    "firstSeen": "2026-12-20T18:15:11.651Z",
+    "signature": "mystery",
+    "norm": 44
+  },
+  "connie-kreski-got-a-pink-shelby-gt500-in-1969-from-playboy-i": {
+    "firstSeen": "2026-12-20T18:15:11.651Z",
+    "signature": "sudden|suddenly",
+    "norm": 44
+  },
+  "rural-development-ministry-disputes-nrega-sangharsh-morcha-s": {
+    "firstSeen": "2026-12-20T18:15:11.651Z",
     "signature": "mp",
     "norm": 44
   },
-  "opportunity-to-regularise-lapsed-registration-for-shrimp-far": {
-    "firstSeen": "2026-12-20T13:12:06.279Z",
+  "hezbollah-rallies-near-government-hq-as-lebanon-power-strugg": {
+    "firstSeen": "2026-12-20T18:15:11.651Z",
     "signature": "mp",
     "norm": 44
   },
-  "police-serve-fresh-notice-to-abhishek-banerjee-over-alleged-": {
-    "firstSeen": "2026-12-20T13:12:06.279Z",
-    "signature": "mp",
-    "norm": 44
+  "lkg-student-beaten-with-stick-by-teacher-in-telangana": {
+    "firstSeen": "2026-12-20T18:15:11.651Z",
+    "signature": "cctv",
+    "norm": 42.7
   },
-  "pakistan-faces-development-failure-as-rawalpindi-infrastruct": {
-    "firstSeen": "2026-12-20T13:12:06.279Z",
-    "signature": "pakistan",
-    "norm": 44
-  },
-  "india-electronics-exports-could-expand-beyond-smartphones-un": {
-    "firstSeen": "2026-12-20T13:12:06.279Z",
-    "signature": "deal",
-    "norm": 44
-  },
-  "fir-against-sonia-gandhi-on-electoral-roll-issue-ridiculous-": {
-    "firstSeen": "2026-12-20T13:12:06.279Z",
-    "signature": "vote",
-    "norm": 44
-  },
-  "13-cybercriminals-arrested-in-jharkhand-s-deoghar": {
-    "firstSeen": "2026-12-20T13:12:06.279Z",
-    "signature": "khan",
-    "norm": 42.4
-  },
-  "a-divided-security-council-leaves-the-un-turning-to-an-inter": {
-    "firstSeen": "2026-12-20T13:12:06.279Z",
-    "signature": "watch",
-    "norm": 40.7
-  },
-  "visual-art-remains-a-neglected-field-says-artist": {
-    "firstSeen": "2026-12-20T13:12:06.279Z",
+  "bank-dividend-king-sbi-vs-hdfc-bank-vs-icici-bank-vs-bank-of": {
+    "firstSeen": "2026-12-20T18:15:11.651Z",
     "signature": "",
     "norm": 37.4
   },
-  "what-cooking-rjd-ncp-sp-skip-all-party-meet-ahead-of-winter-": {
-    "firstSeen": "2026-12-20T13:12:06.279Z",
+  "honda-dethrones-toyota-as-the-world-most-reliable-car-brand-": {
+    "firstSeen": "2026-12-20T18:15:11.651Z",
     "signature": "",
     "norm": 37.4
   },
-  "rrb-ntpc-cen-06-2026-cbt-1-admit-card-out-link-to-download": {
-    "firstSeen": "2026-12-20T13:12:06.279Z",
+  "convergence-of-ai-and-math-opens-up-wider-opportunities-says": {
+    "firstSeen": "2026-12-20T18:15:11.651Z",
     "signature": "",
     "norm": 37.4
   },
-  "city-corporation-all-set-for-census-2027-1-123-enumerators-t": {
-    "firstSeen": "2026-12-20T13:12:06.279Z",
+  "micro-management-the-hindubusinessline": {
+    "firstSeen": "2026-12-20T18:15:11.651Z",
+    "signature": "",
+    "norm": 37.4
+  },
+  "understanding-india-through-battlefields-the-hindubusinessli": {
+    "firstSeen": "2026-12-20T18:15:11.651Z",
+    "signature": "",
+    "norm": 37.4
+  },
+  "ownly-to-pass-delivery-costs-to-customers-while-keeping-rest": {
+    "firstSeen": "2026-12-20T18:15:11.651Z",
+    "signature": "",
+    "norm": 37.4
+  },
+  "ashok-khemka-on-tukaram-mundhe-tenure-political-support-key-": {
+    "firstSeen": "2026-12-20T18:15:11.651Z",
+    "signature": "",
+    "norm": 37.4
+  },
+  "iaf-to-induct-indigenous-basic-trainer-aircraft-htt-40-on-de": {
+    "firstSeen": "2026-12-20T18:15:11.651Z",
+    "signature": "",
+    "norm": 37.4
+  },
+  "letters-to-the-editor-dated-december-18-2026-the-hindubusine": {
+    "firstSeen": "2026-12-20T18:15:11.651Z",
+    "signature": "",
+    "norm": 37.4
+  },
+  "100-year-old-sheikhpura-kothi-gets-haryana-farm-stay-licence": {
+    "firstSeen": "2026-12-20T18:15:11.651Z",
+    "signature": "",
+    "norm": 37.4
+  },
+  "chinese-national-with-a-background-in-atmospheric-science-ge": {
+    "firstSeen": "2026-12-20T18:15:11.651Z",
+    "signature": "",
+    "norm": 37.4
+  },
+  "high-frequency-traders-drive-trading-surge-in-new-10-year-be": {
+    "firstSeen": "2026-12-20T18:15:11.651Z",
+    "signature": "",
+    "norm": 37.4
+  },
+  "dmk-will-never-act-against-interests-of-minorities-stalin": {
+    "firstSeen": "2026-12-20T18:15:11.651Z",
     "signature": "",
     "norm": 36
   },
-  "irctc-announces-domestic-international-tours-from-hyderabad": {
-    "firstSeen": "2026-12-20T13:12:06.279Z",
+  "man-assaulted-during-quarrel-at-cafe-in-south-delhi-s-lado-s": {
+    "firstSeen": "2026-12-20T18:15:11.651Z",
     "signature": "",
     "norm": 36
   },
-  "sgou-s-vihayas-2026-from-december-21": {
-    "firstSeen": "2026-12-20T13:12:06.279Z",
-    "signature": "",
-    "norm": 36
-  },
-  "two-food-units-shut-down-over-hygiene-violations-18-3-tonnes": {
-    "firstSeen": "2026-12-20T13:12:06.279Z",
-    "signature": "",
-    "norm": 36
-  },
-  "lost-in-asansol-mine-missing-from-ecl-list-families-search-f": {
-    "firstSeen": "2026-12-20T13:12:06.279Z",
-    "signature": "",
-    "norm": 36
-  },
-  "early-diagnosis-key-to-tackling-kidney-diseases-nephrologist": {
-    "firstSeen": "2026-12-20T13:12:06.279Z",
-    "signature": "",
-    "norm": 36
-  },
-  "homeowners-object-to-only-29-parking-slots-for-42-flats-what": {
-    "firstSeen": "2026-12-20T13:12:06.279Z",
+  "apple-250-million-settlement-iphone-users-have-until-decembe": {
+    "firstSeen": "2026-12-20T18:15:11.651Z",
     "signature": "",
     "norm": 33.9
-  },
-  "-aadhaar-does-not-establish-authority-to-occupy-land-calcutt": {
-    "firstSeen": "2026-12-20T13:12:06.279Z",
-    "signature": "",
-    "norm": 33.9
-  },
-  "delhi-police-busts-psychotropic-medicine-syndicate-five-arre": {
-    "firstSeen": "2026-12-20T13:12:06.279Z",
-    "signature": "",
-    "norm": 33.9
-  },
-  "nandyal-collector-suspends-midthur-tahsildar-over-land-mutat": {
-    "firstSeen": "2026-12-20T06:09:23.290Z",
-    "signature": "",
-    "norm": 32
   }
 }
