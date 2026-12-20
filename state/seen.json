@@ -1,302 +1,152 @@
 {
-  "pm-modi-taps-avengers-doomsday-buzz-to-pitch-govt-report-car": {
-    "firstSeen": "2026-12-19T22:01:10.708Z",
-    "signature": "fuel|minister|modi|modi|prime minister|record|terror|terror",
-    "norm": 85.9
+  "6-killed-32-injured-in-bus-tanker-head-on-collision-in-rajas": {
+    "firstSeen": "2026-12-20T06:09:23.290Z",
+    "signature": "injured|ipl|killed|killed|mp|result",
+    "norm": 85.4
   },
-  "-just-a-brief-pause-rohit-pawar-hospitalised-after-nagpur-fa": {
-    "firstSeen": "2026-12-19T22:01:10.708Z",
-    "signature": "hospital|maharashtra|policy|protest|protest|rohit|war",
-    "norm": 83.7
+  "9-killed-11-injured-in-massive-fire-at-furniture-factory-in-": {
+    "firstSeen": "2026-12-20T06:09:23.290Z",
+    "signature": "actor|died|fire|fire|hospital|injured|killed|killed",
+    "norm": 83.3
   },
-  "those-seriously-hurt-in-road-crashes-to-get-rs-1-lakh-interi": {
-    "firstSeen": "2026-12-19T22:01:10.708Z",
-    "signature": "accident|crash|crash|injured|killed|killed|lakh|mp",
-    "norm": 77.8
+  "three-cousins-killed-in-jaipur-suv-truck-crash-during-birthd": {
+    "firstSeen": "2026-12-20T06:09:23.290Z",
+    "signature": "crash|crash|died|killed|killed|trailer",
+    "norm": 82.3
   },
-  "west-bengal-mine-explosion-updates-cm-adhikari-chairs-review": {
-    "firstSeen": "2026-12-19T22:01:10.708Z",
-    "signature": "army|death|explosion|explosion|mp|rescue|rescue|toll",
-    "norm": 76.6
+  "just-like-that-the-price-tag-on-sacred-fire-india-s-unfinish": {
+    "firstSeen": "2026-12-20T06:09:23.290Z",
+    "signature": "fire|fire|price|war|wedding",
+    "norm": 79.4
   },
-  "7-die-in-clashes-between-awami-supporters-amp-security-perso": {
-    "firstSeen": "2026-12-19T22:01:10.708Z",
-    "signature": "clash|clash|dead|dead|died|killed|killed|mp",
-    "norm": 76.2
+  "nine-killed-after-fire-erupts-at-furniture-warehouse-in-sura": {
+    "firstSeen": "2026-12-20T06:09:23.290Z",
+    "signature": "blaze|fire|fire|killed|killed|war",
+    "norm": 75.9
   },
-  "dmk-slams-tvk-over-clash-between-tamil-nadu-minister-s-suppo": {
-    "firstSeen": "2026-12-19T22:01:10.708Z",
-    "signature": "clash|clash|minister|mp|shooting|slam|slams|visuals",
-    "norm": 73.1
+  "after-2024-elections-congress-income-declined-by-40-but-spen": {
+    "firstSeen": "2026-12-20T06:09:23.290Z",
+    "signature": "congress|election|election|row|supreme court",
+    "norm": 72
   },
-  "25-years-on-equal-relief-to-2-women-claiming-to-be-dead-man-": {
-    "firstSeen": "2026-12-19T22:01:10.708Z",
-    "signature": "dead|dead|death|fund|supreme court",
-    "norm": 70.2
+  "jordan-mass-execution-nine-terror-convicts-hanged-including-": {
+    "firstSeen": "2026-12-20T06:09:23.290Z",
+    "signature": "attack|attack|terror|terror",
+    "norm": 69.6
   },
-  "-blatant-disregard-hamas-accuses-israeli-pm-of-ceasefire-vio": {
-    "firstSeen": "2026-12-19T22:01:10.708Z",
-    "signature": "fire|fire|israel|mp|president|trump|trump",
-    "norm": 70
+  "bjp-hits-back-at-rahul-gandhi-s-goa-remarks-accuses-congress": {
+    "firstSeen": "2026-12-20T06:09:23.290Z",
+    "signature": "bjp|congress|protest|protest|rahul gandhi",
+    "norm": 67.3
   },
-  "bsf-rejects-pakistan-s-claim-of-killing-civilian-says-intrud": {
-    "firstSeen": "2026-12-20T00:51:19.890Z",
-    "signature": "border|killed|killed|pakistan",
-    "norm": 67.6
+  "india-s-ignominious-top-three-chennai-ranked-third-in-road-a": {
+    "firstSeen": "2026-12-20T06:09:23.290Z",
+    "signature": "accident|death|record",
+    "norm": 64.9
   },
-  "us-senate-to-probe-how-trump-got-into-war-with-iran-report": {
-    "firstSeen": "2026-12-19T22:01:10.708Z",
-    "signature": "election|election|iran|mp|trump|trump|war",
-    "norm": 67.1
+  "at-national-executive-meet-pm-modi-says-service-to-poor-nati": {
+    "firstSeen": "2026-12-20T06:09:23.290Z",
+    "signature": "bjp|chief minister|minister|modi|modi|poll|president",
+    "norm": 63.7
   },
-  "grief-and-anger-mount-as-death-toll-rises-to-50-in-india-min": {
-    "firstSeen": "2026-12-19T22:01:10.708Z",
-    "signature": "anger|blast|death|grief|mp|toll",
-    "norm": 66.1
+  "-make-service-to-poor-our-defining-identity-pm-to-bjp-leader": {
+    "firstSeen": "2026-12-20T06:09:23.290Z",
+    "signature": "bjp|congress|minister|modi|modi|prime minister",
+    "norm": 63.4
   },
-  "maharashtra-government-funds-cricket-board-s-bank-account-hi": {
-    "firstSeen": "2026-12-19T18:18:07.982Z",
-    "signature": "cricket|crore|fraud|fund|maharashtra|mp",
-    "norm": 62.8
+  "west-bengal-mine-explosion-live-one-more-body-recovered-35-o": {
+    "firstSeen": "2026-12-20T06:09:23.290Z",
+    "signature": "explosion|explosion|rescue|rescue",
+    "norm": 60.8
   },
-  "pakistan-s-claim-of-unarmed-civilian-being-shot-on-border-fa": {
-    "firstSeen": "2026-12-20T00:51:19.890Z",
-    "signature": "border|defence|fire|fire|pakistan",
-    "norm": 62
+  "cpi-m-demands-permanent-school-building-for-piribanda-tribal": {
+    "firstSeen": "2026-12-20T06:09:23.290Z",
+    "signature": "collapse|collapse|collapse",
+    "norm": 60
   },
-  "dozens-hurt-20-arrested-after-netanyahu-s-mass-anti-governme": {
-    "firstSeen": "2026-12-20T00:51:19.890Z",
-    "signature": "rally|rally|riot",
-    "norm": 61.1
-  },
-  "virginia-woman-s-lawyer-paid-750-a-week-late-court-upholds-i": {
-    "firstSeen": "2026-12-20T00:51:19.890Z",
-    "signature": "death|fire|fire",
-    "norm": 60.7
-  },
-  "waterlogging-hampers-asansol-mine-rescue-army-divers-deploye": {
-    "firstSeen": "2026-12-19T22:01:10.708Z",
-    "signature": "army|flood|flood|mp|rescue|rescue",
-    "norm": 60.4
-  },
-  "-false-and-baseless-india-border-force-rebuffs-pak-s-civilia": {
-    "firstSeen": "2026-12-19T18:18:07.982Z",
-    "signature": "border|fire|fire|killed|killed|pakistan",
-    "norm": 60.4
-  },
-  "india-amp-france-in-talks-for-emmanuel-macron-visit-in-febru": {
-    "firstSeen": "2026-12-19T22:01:10.708Z",
-    "signature": "election|election|minister|modi|modi|mp|president|prime minister|summit",
-    "norm": 59.8
-  },
-  "fresh-bomb-threat-issued-hours-before-diljit-dosanjh-concert": {
-    "firstSeen": "2026-12-19T22:01:10.708Z",
-    "signature": "bomb|chief minister|minister|mp|threat",
-    "norm": 59.3
-  },
-  "bjp-chief-lays-out-blueprint-to-expand-party-reach-win-polls": {
-    "firstSeen": "2026-12-19T22:01:10.708Z",
-    "signature": "bjp|election|election|poll|row",
-    "norm": 59.3
-  },
-  "after-fir-on-sonia-gandhi-congress-cries-vendetta-bjp-slams-": {
-    "firstSeen": "2026-12-19T22:01:10.708Z",
-    "signature": "bjp|congress|rahul gandhi|slam|slams|vote",
-    "norm": 58.9
-  },
-  "iowa-mum-moved-50k-to-son-s-account-a-week-before-death-cour": {
-    "firstSeen": "2026-12-20T00:51:19.890Z",
-    "signature": "death|fund",
-    "norm": 57.1
-  },
-  "newly-married-chinakuri-mine-official-forced-to-join-duty-on": {
-    "firstSeen": "2026-12-19T18:18:07.982Z",
-    "signature": "blast|china|fear|killed|killed",
-    "norm": 56.5
-  },
-  "rajasthan-mp-hanuman-beniwal-faces-fir-as-he-abuses-his-secu": {
-    "firstSeen": "2026-12-19T22:01:10.708Z",
-    "signature": "mp|protest|protest|video|war",
-    "norm": 56.1
-  },
-  "girl-began-planting-trees-as-a-child-her-foundation-has-now-": {
-    "firstSeen": "2026-12-20T00:51:19.890Z",
-    "signature": "cyclone|lakh",
+  "george-washington-s-1776-letter-on-army-s-survival-goes-publ": {
+    "firstSeen": "2026-12-20T06:09:23.290Z",
+    "signature": "army|fear",
     "norm": 55.4
   },
-  "unidentified-women-booked-for-causing-public-nuisance-in-ben": {
-    "firstSeen": "2026-12-19T22:01:10.708Z",
-    "signature": "attack|attack|video",
-    "norm": 53.8
+  "-lifetime-ban-seems-over-the-top-aca-chief-backs-mitchell-ma": {
+    "firstSeen": "2026-12-20T06:09:23.290Z",
+    "signature": "deal|ipl",
+    "norm": 55.4
   },
-  "army-divers-join-chinakuri-search-operation-toll-remains-at-": {
-    "firstSeen": "2026-12-19T22:01:10.708Z",
-    "signature": "army|chief minister|china|minister|toll",
-    "norm": 53.4
+  "bengal-police-recover-rare-photos-manuscripts-linked-to-film": {
+    "firstSeen": "2026-12-20T06:09:23.290Z",
+    "signature": "film|movie|photos",
+    "norm": 52.4
   },
-  "cybercriminals-siphon-off-92-cr-from-bank-of-maharashtra-bcc": {
-    "firstSeen": "2026-12-19T22:01:10.708Z",
-    "signature": "fraud|maharashtra|mp",
-    "norm": 52.7
+  "man-arrested-for-smashing-cctv-after-asansol-mine-blast-35-b": {
+    "firstSeen": "2026-12-20T06:09:23.290Z",
+    "signature": "blast|cctv",
+    "norm": 52.4
   },
-  "west-bengal-s-draft-voter-list-puts-electorate-at-6-85-crore": {
-    "firstSeen": "2026-12-20T00:51:19.890Z",
-    "signature": "crore|lakh|vote",
-    "norm": 51.8
+  "all-party-meeting-underway-ahead-of-winter-session-oppositio": {
+    "firstSeen": "2026-12-20T06:09:23.290Z",
+    "signature": "defence|minister|opposition|parliament",
+    "norm": 52.1
   },
-  "-factually-incorrect-devoid-of-truth-bsf-rejects-pakistan-s-": {
-    "firstSeen": "2026-12-19T18:18:07.982Z",
-    "signature": "border|killed|killed|pakistan",
-    "norm": 50.8
+  "tamil-nadu-steps-up-efforts-to-secure-full-12-tmc-allocation": {
+    "firstSeen": "2026-12-20T06:09:23.290Z",
+    "signature": "cabinet|minister",
+    "norm": 48.7
   },
-  "degree-with-a-side-of-dowry": {
-    "firstSeen": "2026-12-20T00:51:19.890Z",
-    "signature": "fund|gold|price",
-    "norm": 50
+  "delhi-s-air-quality-remains-poor-as-temperature-dips-to-7-4-": {
+    "firstSeen": "2026-12-20T06:09:23.290Z",
+    "signature": "mp",
+    "norm": 45.9
   },
-  "-doesn-t-establish-crime-bjp-ally-sanjay-nishad-on-fir-again": {
-    "firstSeen": "2026-12-19T22:01:10.708Z",
-    "signature": "bjp|congress|khan|opposition|rahul gandhi",
-    "norm": 45.5
+  "india-eu-fta-to-open-fresh-opportunities-for-swedish-firms-t": {
+    "firstSeen": "2026-12-20T06:09:23.290Z",
+    "signature": "mp",
+    "norm": 45.9
   },
-  "time-to-prepare-a-different-kind-of-military-cds-gen-ns-raja": {
-    "firstSeen": "2026-12-19T22:01:10.708Z",
-    "signature": "defence|war",
-    "norm": 45.4
+  "haryana-man-gives-179-kanals-to-nephews-who-cared-for-him": {
+    "firstSeen": "2026-12-20T06:09:23.290Z",
+    "signature": "supreme court",
+    "norm": 45.9
   },
-  "four-year-old-boy-dies-in-hit-and-run-crash-in-bengaluru": {
-    "firstSeen": "2026-12-19T22:01:10.708Z",
-    "signature": "crash|crash",
-    "norm": 45.4
+  "karnataka-government-reviews-preparation-for-aero-india-2027": {
+    "firstSeen": "2026-12-20T06:09:23.290Z",
+    "signature": "air force",
+    "norm": 44
   },
-  "nitin-nabin-presents-4d-formula-for-bjp-urges-workers-to-eng": {
-    "firstSeen": "2026-12-19T18:18:07.982Z",
-    "signature": "bjp|election|election|president",
-    "norm": 42.9
+  "medical-equipment-irregularities-case-allahabad-high-court-d": {
+    "firstSeen": "2026-12-20T06:09:23.290Z",
+    "signature": "high court",
+    "norm": 44
   },
-  "tamil-nadu-shocker-4-including-minor-sexually-assault-woman-": {
-    "firstSeen": "2026-12-19T22:01:10.708Z",
-    "signature": "shock|shock|shocker",
-    "norm": 41
+  "max-alexander-10-becomes-youngest-designer-to-present-at-par": {
+    "firstSeen": "2026-12-20T06:09:23.290Z",
+    "signature": "record",
+    "norm": 40.7
   },
-  "absence-of-economic-drivers-pushes-real-estate-sector-in-vij": {
-    "firstSeen": "2026-12-19T18:18:07.982Z",
-    "signature": "mp|row",
-    "norm": 40.4
+  "nandyal-collector-suspends-midthur-tahsildar-over-land-mutat": {
+    "firstSeen": "2026-12-20T06:09:23.290Z",
+    "signature": "",
+    "norm": 36
   },
-  "don-t-give-me-poll-ticket-but-implement-quota-for-my-communi": {
-    "firstSeen": "2026-12-19T22:01:10.708Z",
-    "signature": "bjp|chief minister|minister|mp|opposition|poll|yogi",
-    "norm": 38.4
+  "47-roads-blocked-across-himachal-amid-snowfall-12-power-tran": {
+    "firstSeen": "2026-12-20T06:09:23.290Z",
+    "signature": "",
+    "norm": 36
   },
-  "fir-against-sonia-gandhi-over-her-illegal-inclusion-as-voter": {
-    "firstSeen": "2026-12-19T22:01:10.708Z",
-    "signature": "mp|vote",
-    "norm": 38
+  "body-parts-found-in-perumbavoor-of-missing-odisha-worker-cou": {
+    "firstSeen": "2026-12-20T06:09:23.290Z",
+    "signature": "",
+    "norm": 36
   },
-  "inld-leader-sampat-singh-accuses-haryana-bjp-of-regional-bia": {
-    "firstSeen": "2026-12-19T22:01:10.708Z",
-    "signature": "bjp|mp",
-    "norm": 38
-  },
-  "former-union-minister-srikant-jena-calls-for-convening-a-spe": {
-    "firstSeen": "2026-12-19T22:01:10.708Z",
-    "signature": "chief minister|minister",
-    "norm": 38
-  },
-  "pangolin-rescued-suspected-wildlife-trafficker-intercepted-i": {
-    "firstSeen": "2026-12-19T22:01:10.708Z",
-    "signature": "rescue|rescue",
-    "norm": 37.7
-  },
-  "ny-official-faced-charge-over-10-minute-plumbing-job-city-se": {
-    "firstSeen": "2026-12-20T00:51:19.890Z",
+  "canadian-court-lifts-asset-freeze-after-man-omits-nearly-c-7": {
+    "firstSeen": "2026-12-20T06:09:23.290Z",
     "signature": "",
     "norm": 33.9
   },
-  "sonia-gandhi-rahul-should-answer-on-her-vote-chori-bjp-on-co": {
-    "firstSeen": "2026-12-19T22:01:10.708Z",
-    "signature": "bjp|vote",
-    "norm": 33.4
-  },
-  "harassment-attempt-on-boy-congress-leader-held-in-keralam-s-": {
-    "firstSeen": "2026-12-19T22:01:10.708Z",
-    "signature": "congress|mp",
-    "norm": 33.4
-  },
-  "what-s-in-fir-on-sonia-gandhi-serial-no-388-on-a-1980-voter-": {
-    "firstSeen": "2026-12-19T22:01:10.708Z",
-    "signature": "congress|vote",
-    "norm": 33.4
-  },
-  "inld-leader-alleges-regional-bias-in-haryana-s-medical-facul": {
-    "firstSeen": "2026-12-20T00:51:19.890Z",
-    "signature": "policy",
-    "norm": 32.8
-  },
-  "can-t-claim-maintenance-after-brief-live-in-says-supreme-cou": {
-    "firstSeen": "2026-12-19T22:01:10.708Z",
-    "signature": "supreme court",
-    "norm": 32.8
-  },
-  "bjp-national-executive-vows-to-further-empower-women-youth-n": {
-    "firstSeen": "2026-12-19T18:18:07.982Z",
-    "signature": "bjp|mp|president",
-    "norm": 32
-  },
-  "karnataka-lokayukta-probes-alleged-irregularities-in-khata-t": {
-    "firstSeen": "2026-12-19T22:01:10.708Z",
-    "signature": "record",
-    "norm": 29.2
-  },
-  "tmc-m-seeks-supreme-court-bench-in-chennai": {
-    "firstSeen": "2026-12-19T22:01:10.708Z",
-    "signature": "supreme court",
-    "norm": 27.8
-  },
-  "cambridge-investigates-chancellor-over-alleged-inappropriate": {
-    "firstSeen": "2026-12-19T22:01:10.708Z",
-    "signature": "mp",
-    "norm": 27.8
-  },
-  "cm-announces-allotment-of-temporary-houses-for-kolathur-resi": {
-    "firstSeen": "2026-12-19T22:01:10.708Z",
-    "signature": "mp",
-    "norm": 27.8
-  },
-  "indian-origin-care-homes-provider-receives-royal-honour-from": {
-    "firstSeen": "2026-12-19T22:01:10.708Z",
-    "signature": "mp",
-    "norm": 27.8
-  },
-  "madison-huang-tries-to-steady-the-ship-after-her-dad-s-scand": {
-    "firstSeen": "2026-12-19T22:01:10.708Z",
+  "odisha-man-dips-1-year-old-son-in-boiling-water-after-fight-": {
+    "firstSeen": "2026-12-20T06:09:23.290Z",
     "signature": "",
-    "norm": 21.2
-  },
-  "over-400-articles-submitted-as-part-of-ieee-india-conference": {
-    "firstSeen": "2026-12-19T22:01:10.708Z",
-    "signature": "",
-    "norm": 21.2
-  },
-  "cops-recover-missing-woman-s-body-buried-behind-her-house-in": {
-    "firstSeen": "2026-12-19T22:01:10.708Z",
-    "signature": "",
-    "norm": 15.1
-  },
-  "tanker-founder-receives-indian-society-of-nephrology-medal": {
-    "firstSeen": "2026-12-19T22:01:10.708Z",
-    "signature": "",
-    "norm": 15.1
-  },
-  "man-kills-live-in-partner-in-delhi-over-suspicion-of-affair-": {
-    "firstSeen": "2026-12-19T22:01:10.708Z",
-    "signature": "",
-    "norm": 15.1
-  },
-  "man-kills-wife-in-bengaluru-chokes-her-with-scarf-before-sli": {
-    "firstSeen": "2026-12-19T22:01:10.708Z",
-    "signature": "",
-    "norm": 15.1
+    "norm": 33.9
   }
 }
