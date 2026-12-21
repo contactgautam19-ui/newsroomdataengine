@@ -1,86 +1,246 @@
 {
-  "crude-oil-continues-to-rally-as-attacks-on-tankers-raise-sup": {
-    "firstSeen": "2026-12-21T01:58:51.541Z",
-    "signature": "attack|attack|fear|fuel|iran|price|prices|rally|rally",
-    "norm": 99.7
+  "bank-of-maharashtra-cyber-fraud-entire-rs-92-5-crore-stolen-": {
+    "firstSeen": "2026-12-21T08:46:02.454Z",
+    "signature": "attack|attack|crore|fraud|maharashtra",
+    "norm": 82.2
   },
-  "india-at-historic-juncture-with-women-s-reservation-and-trad": {
-    "firstSeen": "2026-12-21T01:58:51.541Z",
-    "signature": "bjp|deal|economy|minister|modi|modi|prime minister|row",
-    "norm": 86
-  },
-  "-jallianwala-like-massacre-sheikh-hasina-on-crackdown-on-ban": {
-    "firstSeen": "2026-12-21T01:58:51.541Z",
-    "signature": "fire|fire|injured|massacre|protest|protest",
+  "rs-92-crore-gone-in-4-days-why-hackers-are-now-hitting-india": {
+    "firstSeen": "2026-12-21T08:46:02.454Z",
+    "signature": "attack|attack|crore|maharashtra",
     "norm": 77.5
   },
-  "women-s-aid-free-power-jobs-in-congress-s-vows-for-punjab": {
-    "firstSeen": "2026-12-21T01:58:51.541Z",
-    "signature": "aap|congress|election|election|jobs|president",
+  "winter-session-begins-on-stormy-note-amid-opposition-slogane": {
+    "firstSeen": "2026-12-21T08:46:02.454Z",
+    "signature": "lok sabha|opposition|protest|protest|rajya sabha|storm",
+    "norm": 77.2
+  },
+  "clat-2027-counselling-process-on-hold-amid-row-over-final-an": {
+    "firstSeen": "2026-12-21T08:46:02.454Z",
+    "signature": "result|results|results|row|supreme court",
+    "norm": 73.5
+  },
+  "supreme-court-refuses-plea-to-end-32-week-pregnancy-backs-ka": {
+    "firstSeen": "2026-12-21T08:46:02.454Z",
+    "signature": "high court|mp|supreme court|war|warning",
+    "norm": 72
+  },
+  "-no-drill-in-4-years-fire-brigade-reached-after-45-min-resid": {
+    "firstSeen": "2026-12-21T08:46:02.454Z",
+    "signature": "blaze|dead|dead|fire|fire",
     "norm": 71
   },
-  "hezbollah-draws-massive-crowds-in-beirut-warns-of-no-limits-": {
-    "firstSeen": "2026-12-21T01:58:51.541Z",
-    "signature": "crowd|protest|protest|row|war|watch",
-    "norm": 66.4
+  "woman-dies-after-jumping-from-16th-floor-flat-as-fire-engulf": {
+    "firstSeen": "2026-12-21T08:46:02.454Z",
+    "signature": "fire|fire|mp|rescue|rescue",
+    "norm": 70.6
   },
-  "-this-is-a-test-match-ponting-slams-fielder-for-wearing-trai": {
-    "firstSeen": "2026-12-21T01:58:51.541Z",
-    "signature": "match|slam|slams",
-    "norm": 64.5
+  "not-us-china-or-korea-this-stock-market-stole-the-show-in-20": {
+    "firstSeen": "2026-12-21T08:46:02.454Z",
+    "signature": "china|fund|investor|row|stock market",
+    "norm": 70
   },
-  "trial-and-error": {
-    "firstSeen": "2026-12-21T01:58:51.541Z",
-    "signature": "death|died|film",
+  "congress-sp-seat-talks-see-breakthrough-more-discussions-on-": {
+    "firstSeen": "2026-12-21T08:46:02.454Z",
+    "signature": "alliance|congress|deal|election|election",
+    "norm": 70
+  },
+  "parliament-winter-session-live-opposition-protests-in-both-h": {
+    "firstSeen": "2026-12-21T08:46:02.454Z",
+    "signature": "mp|opposition|parliament|protest|protest",
+    "norm": 69
+  },
+  "west-bengal-drops-singur-adds-daribhit-violence-to-school-hi": {
+    "firstSeen": "2026-12-21T08:46:02.454Z",
+    "signature": "mp|protest|protest|slam",
+    "norm": 67.9
+  },
+  "hdfc-icici-amp-other-banks-change-upi-alert-rules-from-janua": {
+    "firstSeen": "2026-12-21T08:46:02.454Z",
+    "signature": "alert|mp|rbi",
+    "norm": 65.6
+  },
+  "from-tejas-mk1-to-mk1a-inside-the-upgrades-making-india-s-fi": {
+    "firstSeen": "2026-12-21T08:46:02.454Z",
+    "signature": "fuel|mp|war",
+    "norm": 65.6
+  },
+  "35-year-old-hanuman-idol-removed-using-bulldozer-in-andhra-r": {
+    "firstSeen": "2026-12-21T08:46:02.454Z",
+    "signature": "opposition|row|video|vote",
+    "norm": 65.3
+  },
+  "hockey-done-football-next-punjab-eyes-a-national-tournament-": {
+    "firstSeen": "2026-12-21T08:46:02.454Z",
+    "signature": "lakh|match|sanction",
+    "norm": 63.9
+  },
+  "opinion-opinion-trump-s-epstein-cover-up-bid-is-fast-blowing": {
+    "firstSeen": "2026-12-21T08:46:02.454Z",
+    "signature": "bill|mp|trump|trump",
+    "norm": 63.5
+  },
+  "bihar-worker-missing-after-being-allegedly-thrown-into-keral": {
+    "firstSeen": "2026-12-21T08:46:02.454Z",
+    "signature": "attack|attack|row",
+    "norm": 62.9
+  },
+  "akhilesh-yadav-s-congress-talks-show-progress-as-up-seat-sha": {
+    "firstSeen": "2026-12-21T08:46:02.454Z",
+    "signature": "alliance|congress|election|election|mp",
+    "norm": 62.9
+  },
+  "murder-mysteries-that-shocked-india-the-most-chilling-crime-": {
+    "firstSeen": "2026-12-21T08:46:02.454Z",
+    "signature": "rbi|shock|shock",
+    "norm": 62.8
+  },
+  "france-orders-next-gen-scalp-missile-that-rattled-pakistan-i": {
+    "firstSeen": "2026-12-21T08:46:02.454Z",
+    "signature": "mp|pakistan|war",
+    "norm": 61.4
+  },
+  "protest-a-democratic-right-but-assembly-vandalism-unacceptab": {
+    "firstSeen": "2026-12-21T08:46:02.454Z",
+    "signature": "mp|protest|protest",
     "norm": 61.1
   },
-  "india-summons-pakistan-diplomat-amid-tussle-over-border-firi": {
-    "firstSeen": "2026-12-21T01:58:51.541Z",
-    "signature": "border|ipl|pakistan",
-    "norm": 59.7
+  "sensex-today-stock-market-live-sensex-drops-400-pts-nifty-be": {
+    "firstSeen": "2026-12-21T08:46:02.454Z",
+    "signature": "adani|nifty|sensex|stock market",
+    "norm": 60
   },
-  "exclusive-isis-took-his-father-his-childhood-and-his-home-he": {
-    "firstSeen": "2026-12-21T01:58:51.541Z",
+  "in-christmas-surprise-china-s-new-stealth-jet-takes-to-the-s": {
+    "firstSeen": "2026-12-21T08:46:02.454Z",
+    "signature": "china|defence|mp|surprise",
+    "norm": 58.6
+  },
+  "four-killed-after-speeding-tipper-hits-autorickshaw-near-ava": {
+    "firstSeen": "2026-12-21T08:46:02.454Z",
+    "signature": "killed|killed",
+    "norm": 57.6
+  },
+  "photojournalist-sebastian-d-souza-who-clicked-26-11-terroris": {
+    "firstSeen": "2026-12-21T08:46:02.454Z",
     "signature": "terror|terror",
     "norm": 57.6
   },
-  "woman-says-hybrid-working-makes-employees-more-productive": {
-    "firstSeen": "2026-12-21T01:58:51.541Z",
-    "signature": "mp|war",
+  "bodies-of-two-missing-fishermen-found-washed-ashore-in-nagap": {
+    "firstSeen": "2026-12-21T08:46:02.454Z",
+    "signature": "row|sudden|suddenly",
     "norm": 57.1
   },
-  "maine-court-clears-hotel-of-liability-after-woman-dies-on-co": {
-    "firstSeen": "2026-12-21T01:58:51.541Z",
-    "signature": "died|war",
+  "mers-virus-alert-in-china-woman-dies-2-others-infected-as-wh": {
+    "firstSeen": "2026-12-21T08:46:02.454Z",
+    "signature": "alert|china",
+    "norm": 57.1
+  },
+  "-8216-have-nothing-to-add-8217-sonia-gandhi-on-fir-against-h": {
+    "firstSeen": "2026-12-21T08:46:02.454Z",
+    "signature": "row|vote",
+    "norm": 55.4
+  },
+  "samajwadi-party-congress-hold-positive-up-seat-sharing-talks": {
+    "firstSeen": "2026-12-21T08:46:02.454Z",
+    "signature": "congress|deal",
+    "norm": 55
+  },
+  "parliament-winter-session-live-rajya-sabha-adjourned-again-s": {
+    "firstSeen": "2026-12-21T08:46:02.454Z",
+    "signature": "lok sabha|opposition|parliament|rajya sabha",
     "norm": 53.9
   },
-  "families-prepare-for-worst-as-india-coal-mine-rescue-enters-": {
-    "firstSeen": "2026-12-21T01:58:51.541Z",
-    "signature": "rescue|rescue",
-    "norm": 52.4
+  "-iss-session-mein-hi-ho-jayega-congress-sp-seat-sharing-deal": {
+    "firstSeen": "2026-12-21T08:46:02.454Z",
+    "signature": "congress|deal",
+    "norm": 53.2
   },
-  "congress-no-evidence-forged-documents-in-sonia-gandhi-compla": {
-    "firstSeen": "2026-12-21T01:58:51.541Z",
-    "signature": "congress|mp",
-    "norm": 50.5
+  "winter-session-of-parliament-dmk-ncp-sp-to-kirti-azad-5-sign": {
+    "firstSeen": "2026-12-21T08:46:02.454Z",
+    "signature": "bill|opposition|parliament",
+    "norm": 52.7
   },
-  "why-has-centre-paused-solar-scheme-pm-surya-ghar-key-reasons": {
-    "firstSeen": "2026-12-21T01:58:51.541Z",
-    "signature": "crore",
+  "-crocodile-tears-kiren-rijiju-takes-on-congress-says-party-k": {
+    "firstSeen": "2026-12-21T08:46:02.454Z",
+    "signature": "congress|lok sabha",
+    "norm": 48.7
+  },
+  "-positive-conversation-akhilesh-yadav-amid-seat-sharing-talk": {
+    "firstSeen": "2026-12-21T08:46:02.454Z",
+    "signature": "congress|president",
+    "norm": 48.7
+  },
+  "hospital-superintendent-among-three-more-arrested-in-visakha": {
+    "firstSeen": "2026-12-21T08:46:02.454Z",
+    "signature": "hospital",
+    "norm": 46.3
+  },
+  "raghav-chadha-raises-subscription-trap-issue-in-parliament-s": {
+    "firstSeen": "2026-12-21T08:46:02.454Z",
+    "signature": "parliament",
     "norm": 45.9
   },
-  "mathematics-sits-between-the-sciences-and-humanities-says-fi": {
-    "firstSeen": "2026-12-21T01:58:51.541Z",
+  "over-500-families-stranded-in-up-villages-for-second-day-aft": {
+    "firstSeen": "2026-12-21T08:46:02.454Z",
     "signature": "mp",
+    "norm": 45.9
+  },
+  "last-ditch-bid-to-save-cong-sp-alliance-kharge-priyanka-meet": {
+    "firstSeen": "2026-12-21T08:46:02.454Z",
+    "signature": "alliance",
     "norm": 44
   },
-  "efforts-initiated-to-strengthen-air-cargo-infrastructure-in-": {
-    "firstSeen": "2026-12-21T01:58:51.541Z",
-    "signature": "mp",
+  "congress-s-role-evident-in-chhattisgarh-assembly-vandalism-s": {
+    "firstSeen": "2026-12-21T08:46:02.454Z",
+    "signature": "congress",
     "norm": 44
   },
-  "in-india-astrology-apps-have-overtaken-dating-apps-with-a-bo": {
-    "firstSeen": "2026-12-21T01:58:51.541Z",
+  "three-prasanthi-express-coaches-detach-in-east-godavari-afte": {
+    "firstSeen": "2026-12-21T08:46:02.454Z",
+    "signature": "",
+    "norm": 36
+  },
+  "speaker-j-c-d-prabhakar-launches-the-hindu-s-coffee-table-bo": {
+    "firstSeen": "2026-12-21T08:46:02.454Z",
+    "signature": "",
+    "norm": 36
+  },
+  "irctc-hotels-case-delhi-court-frames-charges-against-rabri-d": {
+    "firstSeen": "2026-12-21T08:46:02.454Z",
+    "signature": "",
+    "norm": 36
+  },
+  "delhi-police-registers-fir-against-sonia-gandhi-explained": {
+    "firstSeen": "2026-12-21T08:46:02.454Z",
+    "signature": "",
+    "norm": 36
+  },
+  "how-many-good-air-days-did-your-city-get-in-2026-": {
+    "firstSeen": "2026-12-21T08:46:02.454Z",
+    "signature": "",
+    "norm": 33.9
+  },
+  "sebastian-d-souza-the-man-who-clicked-ajmal-kasab-walking-th": {
+    "firstSeen": "2026-12-21T08:46:02.454Z",
+    "signature": "",
+    "norm": 33.9
+  },
+  "how-will-the-ncpcr-s-proposed-guidelines-regulate-children-s": {
+    "firstSeen": "2026-12-21T08:46:02.454Z",
+    "signature": "",
+    "norm": 33.9
+  },
+  "philippines-marcos-nominates-veteran-senator-sotto-to-replac": {
+    "firstSeen": "2026-12-21T08:46:02.454Z",
+    "signature": "",
+    "norm": 33.9
+  },
+  "dri-seizes-4-5kg-cocaine-arrest-two-kenyan-national-at-mumba": {
+    "firstSeen": "2026-12-21T08:46:02.454Z",
+    "signature": "",
+    "norm": 33.9
+  },
+  "from-nancy-guthrie-to-nithari-killings-cases-that-remain-uns": {
+    "firstSeen": "2026-12-21T08:46:02.454Z",
     "signature": "",
     "norm": 33.9
   }
