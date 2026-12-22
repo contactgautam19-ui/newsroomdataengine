@@ -1,41 +1,171 @@
 {
-  "delhi-shocker-8-killed-as-dtc-bus-rams-into-traffic": {
-    "firstSeen": "2026-12-22T01:19:09.105Z",
-    "signature": "crash|crash|killed|killed|shock|shock|shocker",
-    "norm": 85
+  "pm-modi-slams-congress-poverty-alleviation-record-says-it-on": {
+    "firstSeen": "2026-12-22T08:45:24.270Z",
+    "signature": "bjp|congress|crore|modi|modi|record|slam|slams",
+    "norm": 89.4
   },
-  "asansol-mine-blast-rescue-of-trapped-miners-likely-to-take-3": {
-    "firstSeen": "2026-12-22T01:19:09.105Z",
-    "signature": "blast|china|death|rescue|rescue|toll",
-    "norm": 80.2
+  "parliament-winter-session-live-rijiju-says-opposition-trying": {
+    "firstSeen": "2026-12-22T08:45:24.270Z",
+    "signature": "dead|dead|lok sabha|opposition|parliament|protest|protest|rajya sabha",
+    "norm": 84.4
   },
-  "us-moves-to-block-ai-chip-smuggling-to-china-after-nvidia-sm": {
-    "firstSeen": "2026-12-22T01:19:09.105Z",
-    "signature": "china|row",
+  "stampede-at-garments-shop-in-maharashtra-s-jalgaon-district-": {
+    "firstSeen": "2026-12-22T08:45:24.270Z",
+    "signature": "crowd|maharashtra|mp|row|stampede",
+    "norm": 81
+  },
+  "bombay-high-court-commutes-death-sentence-of-two-convicts-in": {
+    "firstSeen": "2026-12-22T08:45:24.270Z",
+    "signature": "bomb|death|high court|outrage|protest|protest",
+    "norm": 78.7
+  },
+  "bangladesh-law-order-under-fire-gopalganj-madaripur-violence": {
+    "firstSeen": "2026-12-22T08:45:24.270Z",
+    "signature": "clash|clash|dead|dead|fire|fire|injured",
+    "norm": 78.3
+  },
+  "-yogi-cried-in-lok-sabha-pm-modi-recalls-cm-s-appeal-on-brai": {
+    "firstSeen": "2026-12-22T08:45:24.270Z",
+    "signature": "hospital|lok sabha|modi|modi|yogi",
+    "norm": 72
+  },
+  "2-killed-lawyer-injured-in-firing-at-ajmer-court-premises-2-": {
+    "firstSeen": "2026-12-22T08:45:24.270Z",
+    "signature": "hospital|injured|killed|killed|shooting",
+    "norm": 66.8
+  },
+  "varanasi-women-gather-ahead-of-pm-modi-s-roadshow-share-hope": {
+    "firstSeen": "2026-12-22T08:45:24.270Z",
+    "signature": "minister|modi|modi|mp|prime minister",
+    "norm": 62.9
+  },
+  "home-ministry-bars-foreigners-ocis-from-taking-part-in-anti-": {
+    "firstSeen": "2026-12-22T08:45:24.270Z",
+    "signature": "mp|protest|protest",
+    "norm": 62.8
+  },
+  "250-kg-silver-700-gram-gold-worth-4-72-crore-stolen-from-jew": {
+    "firstSeen": "2026-12-22T08:45:24.270Z",
+    "signature": "crore|gold|watch",
+    "norm": 61.1
+  },
+  "-everyone-is-watching-vaibhav-sooryavanshi-ready-for-first-t": {
+    "firstSeen": "2026-12-22T08:45:24.270Z",
+    "signature": "match|sooryavanshi|watch",
+    "norm": 59.7
+  },
+  "fisherfolk-protest-eviction-at-mumbai-s-csm-fish-market-over": {
+    "firstSeen": "2026-12-22T08:45:24.270Z",
+    "signature": "outrage|protest|protest",
+    "norm": 59.6
+  },
+  "army-post-hit-by-avalanche-in-kashmir-s-kupwara": {
+    "firstSeen": "2026-12-22T08:45:24.270Z",
+    "signature": "army|war",
     "norm": 55.4
   },
-  "-trust-was-broken-ashwin-lays-bare-the-cost-of-being-sidelin": {
-    "firstSeen": "2026-12-22T01:19:09.105Z",
-    "signature": "war",
+  "5-held-for-killing-telangana-congress-leader-kumaraswamy-pol": {
+    "firstSeen": "2026-12-22T08:45:24.270Z",
+    "signature": "congress|war",
+    "norm": 55.4
+  },
+  "-woh-kaun-se-doodh-ke-dhule-hain-rjd-mp-who-cross-voted-take": {
+    "firstSeen": "2026-12-22T08:45:24.270Z",
+    "signature": "alliance|bill|congress|mp|vote",
+    "norm": 54.4
+  },
+  "dvac-conducts-searches-at-former-dmk-minister-sakkarapani-s-": {
+    "firstSeen": "2026-12-22T08:45:24.270Z",
+    "signature": "crore|minister",
+    "norm": 53.2
+  },
+  "beyond-the-bottom-line-how-ind-as-118-seeks-to-end-corporate": {
+    "firstSeen": "2026-12-22T08:45:24.270Z",
+    "signature": "investor|mp",
+    "norm": 53.2
+  },
+  "2-new-supreme-court-judges-take-oath-strength-rises-to-38": {
+    "firstSeen": "2026-12-22T08:45:24.270Z",
+    "signature": "cji|minister|supreme court",
+    "norm": 50.9
+  },
+  "kallakurichi-tvk-mla-case-dmk-former-mp-moves-madras-high-co": {
+    "firstSeen": "2026-12-22T08:45:24.270Z",
+    "signature": "high court|mla|mp",
+    "norm": 50.9
+  },
+  "supreme-court-gets-two-new-judges-reaches-full-sanctioned-st": {
+    "firstSeen": "2026-12-22T08:45:24.270Z",
+    "signature": "sanction|supreme court",
+    "norm": 50.5
+  },
+  "sonia-gandhi-voter-list-case-delhi-police-submit-fir-copy-co": {
+    "firstSeen": "2026-12-22T08:45:24.270Z",
+    "signature": "mp|vote",
+    "norm": 50.5
+  },
+  "sheikh-hasina-s-return-countdown-2-former-bangladesh-ministe": {
+    "firstSeen": "2026-12-22T08:45:24.270Z",
+    "signature": "minister|prime minister",
+    "norm": 48.7
+  },
+  "what-do-karnataka-s-bills-on-the-state-flag-symbol-and-cultu": {
+    "firstSeen": "2026-12-22T08:45:24.270Z",
+    "signature": "bill|mp",
+    "norm": 48.7
+  },
+  "hasina-s-bangladesh-return-dec-25-27-dates-passport-hurdles-": {
+    "firstSeen": "2026-12-22T08:45:24.270Z",
+    "signature": "minister|prime minister",
+    "norm": 48.7
+  },
+  "sanskrit-varsity-syndicate-calls-for-judicial-probe-into-all": {
+    "firstSeen": "2026-12-22T08:45:24.270Z",
+    "signature": "exam",
     "norm": 46.3
   },
-  "exclusive-deepa-malik-two-decades-in-para-sport-a-medal-that": {
-    "firstSeen": "2026-12-22T01:19:09.105Z",
+  "greenland-pm-reveals-fears-of-maduro-style-capture-by-us-ami": {
+    "firstSeen": "2026-12-22T08:45:24.270Z",
+    "signature": "fear",
+    "norm": 46.3
+  },
+  "nhrc-full-commission-sets-aside-order-on-children-s-particip": {
+    "firstSeen": "2026-12-22T08:45:24.270Z",
     "signature": "mp",
+    "norm": 45.9
+  },
+  "cm-vijay-s-shopping-mall-case-madras-high-court-refuses-to-s": {
+    "firstSeen": "2026-12-22T08:45:24.270Z",
+    "signature": "high court",
+    "norm": 45.9
+  },
+  "cm-rekha-defamation-case-delhi-hc-gives-aap-24-hrs-to-take-d": {
+    "firstSeen": "2026-12-22T08:45:24.270Z",
+    "signature": "aap",
+    "norm": 45.9
+  },
+  "who-added-sonia-gandhi-s-name-to-1980-voter-list-delhi-polic": {
+    "firstSeen": "2026-12-22T08:45:24.270Z",
+    "signature": "vote",
     "norm": 44
   },
-  "couple-showed-0-mortgage-balance-court-upholds-sale-despite-": {
-    "firstSeen": "2026-12-22T01:19:09.105Z",
-    "signature": "record",
-    "norm": 40.7
+  "eci-publishes-final-electoral-roll-in-andhra-pradesh-post-si": {
+    "firstSeen": "2026-12-22T08:45:24.270Z",
+    "signature": "vote",
+    "norm": 44
   },
-  "rajasthan-homemaker-learnt-tailoring-scored-82-in-class-10-n": {
-    "firstSeen": "2026-12-22T01:19:09.105Z",
+  "students-perform-dhimsa-as-rtc-bus-returns-to-anakapalli-tri": {
+    "firstSeen": "2026-12-22T08:45:24.270Z",
     "signature": "",
-    "norm": 33.9
+    "norm": 36
   },
-  "scientists-studying-tool-using-monkeys-see-them-abduct-other": {
-    "firstSeen": "2026-12-22T01:19:09.105Z",
+  "iit-madras-graduate-held-over-magic-mushroom-manufacturing-u": {
+    "firstSeen": "2026-12-22T08:45:24.270Z",
+    "signature": "",
+    "norm": 36
+  },
+  "cpi-m-s-baby-takes-veiled-dig-at-vijayaraghavan-says-party-m": {
+    "firstSeen": "2026-12-22T08:45:24.270Z",
     "signature": "",
     "norm": 33.9
   }
