@@ -1,76 +1,41 @@
 {
-  "how-can-congress-throw-us-out-of-mva-that-pawar-helped-build": {
-    "firstSeen": "2026-12-21T18:52:01.795Z",
-    "signature": "alliance|congress|maharashtra|opposition|row|war",
-    "norm": 78.4
+  "delhi-shocker-8-killed-as-dtc-bus-rams-into-traffic": {
+    "firstSeen": "2026-12-22T01:19:09.105Z",
+    "signature": "crash|crash|killed|killed|shock|shock|shocker",
+    "norm": 85
   },
-  "-baseless-india-rejects-pakistan-s-claims-of-intelligence-ro": {
-    "firstSeen": "2026-12-21T18:52:01.795Z",
-    "signature": "attack|attack|pakistan",
-    "norm": 67.6
+  "asansol-mine-blast-rescue-of-trapped-miners-likely-to-take-3": {
+    "firstSeen": "2026-12-22T01:19:09.105Z",
+    "signature": "blast|china|death|rescue|rescue|toll",
+    "norm": 80.2
   },
-  "assam-nrc-employees-admit-errors-during-updating-exercise": {
-    "firstSeen": "2026-12-21T18:52:01.795Z",
-    "signature": "dead|dead|mp",
-    "norm": 66
-  },
-  "sfi-cueu-oppose-designated-protest-venue-on-calicut-varsity-": {
-    "firstSeen": "2026-12-21T18:52:01.795Z",
-    "signature": "mp|protest|protest",
-    "norm": 62.8
-  },
-  "3-indian-origin-people-sentenced-in-uk-over-5-2-million-vat-": {
-    "firstSeen": "2026-12-21T18:52:01.795Z",
-    "signature": "fraud|mp|sharma",
-    "norm": 62.5
-  },
-  "signal-jumping-wrong-side-driving-to-invite-firs-in-bengalur": {
-    "firstSeen": "2026-12-21T18:52:01.795Z",
-    "signature": "anger|mp",
+  "us-moves-to-block-ai-chip-smuggling-to-china-after-nvidia-sm": {
+    "firstSeen": "2026-12-22T01:19:09.105Z",
+    "signature": "china|row",
     "norm": 55.4
   },
-  "sister-inherited-mother-s-estate-court-rejects-brother-s-bid": {
-    "firstSeen": "2026-12-21T18:52:01.795Z",
-    "signature": "died|mp",
-    "norm": 55.4
+  "-trust-was-broken-ashwin-lays-bare-the-cost-of-being-sidelin": {
+    "firstSeen": "2026-12-22T01:19:09.105Z",
+    "signature": "war",
+    "norm": 46.3
   },
-  "fire-erupts-at-gaming-zone-in-hyderabad-no-casualties-report": {
-    "firstSeen": "2026-12-21T18:52:01.795Z",
-    "signature": "fire|fire",
-    "norm": 54.2
+  "exclusive-deepa-malik-two-decades-in-para-sport-a-medal-that": {
+    "firstSeen": "2026-12-22T01:19:09.105Z",
+    "signature": "mp",
+    "norm": 44
   },
-  "madras-high-court-launches-e-services-through-arattai-mobile": {
-    "firstSeen": "2026-12-21T18:52:01.795Z",
-    "signature": "high court",
-    "norm": 45.9
+  "couple-showed-0-mortgage-balance-court-upholds-sale-despite-": {
+    "firstSeen": "2026-12-22T01:19:09.105Z",
+    "signature": "record",
+    "norm": 40.7
   },
-  "psychology-why-a-sunday-with-no-plans-may-feel-more-stressfu": {
-    "firstSeen": "2026-12-21T18:52:01.795Z",
-    "signature": "surprising",
-    "norm": 42.7
-  },
-  "centre-tightens-norms-for-foreigners-in-india-what-the-new-i": {
-    "firstSeen": "2026-12-21T18:52:01.795Z",
+  "rajasthan-homemaker-learnt-tailoring-scored-82-in-class-10-n": {
+    "firstSeen": "2026-12-22T01:19:09.105Z",
     "signature": "",
-    "norm": 36
+    "norm": 33.9
   },
-  "advocate-commissioner-arrested-for-accepting-bribe-in-idukki": {
-    "firstSeen": "2026-12-21T18:52:01.795Z",
-    "signature": "",
-    "norm": 36
-  },
-  "gmrit-bsnl-ink-pact-to-set-up-innovation-centre": {
-    "firstSeen": "2026-12-21T18:52:01.795Z",
-    "signature": "",
-    "norm": 36
-  },
-  "telangana-cancels-registration-of-six-oasis-art-centres-link": {
-    "firstSeen": "2026-12-21T18:52:01.795Z",
-    "signature": "",
-    "norm": 36
-  },
-  "how-can-a-music-festival-be-called-drugs-party-ktr-asks-cm": {
-    "firstSeen": "2026-12-21T18:52:01.795Z",
+  "scientists-studying-tool-using-monkeys-see-them-abduct-other": {
+    "firstSeen": "2026-12-22T01:19:09.105Z",
     "signature": "",
     "norm": 33.9
   }
