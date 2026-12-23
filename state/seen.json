@@ -1,66 +1,186 @@
 {
-  "three-killed-several-injured-after-multiple-vehicles-crash-i": {
-    "firstSeen": "2026-12-23T02:11:08.675Z",
-    "signature": "crash|crash|injured|ipl|killed|killed|video",
-    "norm": 88
+  "delhi-dtc-bus-crash-driver-faces-termination-prior-accident-": {
+    "firstSeen": "2026-12-23T09:49:46.479Z",
+    "signature": "accident|crash|crash|injured|ipl|killed|killed|record",
+    "norm": 90.6
   },
-  "durgapur-gas-leak-4-workers-dead-2-hospitalised-industrial-s": {
-    "firstSeen": "2026-12-23T02:11:08.675Z",
-    "signature": "accident|actor|dead|dead|gas leak|hospital|tragic",
-    "norm": 79.8
+  "-take-action-or-we-ll-request-tukaram-mundhe-s-deputation-bo": {
+    "firstSeen": "2026-12-23T09:49:46.479Z",
+    "signature": "bomb|high court|mp|war|warning",
+    "norm": 76.5
   },
-  "ip-addresses-used-in-cyberattack-on-bank-of-maharashtra-were": {
-    "firstSeen": "2026-12-23T02:11:08.675Z",
-    "signature": "attack|attack|maharashtra",
-    "norm": 69.6
+  "-criminal-negligence-rahul-gandhi-blames-centre-bengal-govt-": {
+    "firstSeen": "2026-12-23T09:49:46.479Z",
+    "signature": "blast|death|disaster|policy|rahul gandhi",
+    "norm": 76.5
   },
-  "modi-on-the-banner-charan-singh-in-the-heart-noorpur-readies": {
-    "firstSeen": "2026-12-23T02:11:08.675Z",
-    "signature": "cricket|cricketer|modi|modi",
-    "norm": 69.3
+  "rahul-gandhi-stopped-at-bengal-mine-blast-site-police-enforc": {
+    "firstSeen": "2026-12-23T09:49:46.479Z",
+    "signature": "blast|china|congress|lok sabha|mp|opposition|rahul gandhi|tragedy",
+    "norm": 75.3
   },
-  "sprinklers-at-gurugram-society-failed-despite-valid-fire-noc": {
-    "firstSeen": "2026-12-23T02:11:08.675Z",
-    "signature": "died|fire|fire",
-    "norm": 63.2
+  "-driver-seems-responsible-dtc-crash-report-says-bus-driver-l": {
+    "firstSeen": "2026-12-23T09:49:46.479Z",
+    "signature": "accident|crash|crash|mp|record",
+    "norm": 74.3
   },
-  "tackling-the-india-myanmar-drug-trade": {
-    "firstSeen": "2026-12-23T02:11:08.675Z",
-    "signature": "border|mp|result",
+  "man-who-killed-punjab-congress-leader-injured-in-encounter-a": {
+    "firstSeen": "2026-12-23T09:49:46.479Z",
+    "signature": "congress|injured|killed|killed",
+    "norm": 72.6
+  },
+  "pm-modi-s-western-up-push-charan-singh-tribute-bjp-rld-rally": {
+    "firstSeen": "2026-12-23T09:49:46.479Z",
+    "signature": "bjp|minister|modi|modi|prime minister|rally|rally",
+    "norm": 68.9
+  },
+  "four-workers-killed-at-a-private-steel-plant-in-durgapur-aft": {
+    "firstSeen": "2026-12-23T09:49:46.479Z",
+    "signature": "killed|killed|poll",
+    "norm": 67.6
+  },
+  "-get-power-by-any-means-rajbhar-attacks-akhilesh-over-seat-s": {
+    "firstSeen": "2026-12-23T09:49:46.479Z",
+    "signature": "attack|attack|deal",
+    "norm": 67.6
+  },
+  "bid-to-defame-demolished-congress-shares-1982-the-hindu-news": {
+    "firstSeen": "2026-12-23T09:49:46.479Z",
+    "signature": "amit shah|congress|minister|modi|modi|opposition|parliament|prime minister|vote",
+    "norm": 63.9
+  },
+  "-akin-to-murder-rahul-meets-families-of-asansol-victims-amid": {
+    "firstSeen": "2026-12-23T09:49:46.479Z",
+    "signature": "blast|china|mp|rahul gandhi",
+    "norm": 63.5
+  },
+  "parliament-winter-session-2026-live-updates-lok-sabha-adjour": {
+    "firstSeen": "2026-12-23T09:49:46.479Z",
+    "signature": "lok sabha|minister|parliament|row",
+    "norm": 63.5
+  },
+  "lok-sabha-gives-joint-panel-examining-bill-to-remove-jailed-": {
+    "firstSeen": "2026-12-23T09:49:46.479Z",
+    "signature": "bill|bjp|exam|lok sabha|mp|vote",
+    "norm": 63.4
+  },
+  "parliament-winter-session-day-3-live-updates-govt-refutes-un": {
+    "firstSeen": "2026-12-23T09:49:46.479Z",
+    "signature": "bill|gst|lok sabha|parliament|rajya sabha",
+    "norm": 62.5
+  },
+  "karnataka-to-identify-borewell-sites-in-villages-likely-to-f": {
+    "firstSeen": "2026-12-23T09:49:46.479Z",
+    "signature": "khan|minister|war",
+    "norm": 62.5
+  },
+  "review-rural-jobs-funds-under-vb-g-ram-g-every-quarter-parli": {
+    "firstSeen": "2026-12-23T09:49:46.479Z",
+    "signature": "fund|jobs|mp|parliament",
+    "norm": 61.8
+  },
+  "proposal-submitted-for-airport-in-sira-nelamangala-region-sa": {
+    "firstSeen": "2026-12-23T09:49:46.479Z",
+    "signature": "chief minister|minister|mp|war",
+    "norm": 61.8
+  },
+  "us-energy-council-chief-jarrod-agen-is-trump-s-new-communica": {
+    "firstSeen": "2026-12-23T09:49:46.479Z",
+    "signature": "mp|trump|trump",
     "norm": 61.4
   },
-  "colleague-killed-by-elephant-8-000-forest-staff-in-odisha-st": {
-    "firstSeen": "2026-12-23T02:11:08.675Z",
-    "signature": "killed|killed",
+  "udf-govt-has-failed-in-handling-pilgrim-rush-in-sabarimala-c": {
+    "firstSeen": "2026-12-23T09:49:46.479Z",
+    "signature": "bjp|deal|minister",
     "norm": 57.6
   },
-  "andhra-woman-gets-rs-1-lakh-after-dry-cleaner-fails-to-repla": {
-    "firstSeen": "2026-12-23T02:11:08.675Z",
-    "signature": "lakh|mp",
-    "norm": 55
+  "-correcting-few-answers-will-not-fix-this-cjp-calls-for-re-e": {
+    "firstSeen": "2026-12-23T09:49:46.479Z",
+    "signature": "exam|row",
+    "norm": 57.6
   },
-  "the-long-march-for-women-s-quota-in-parliament-and-state-ass": {
-    "firstSeen": "2026-12-23T02:11:08.675Z",
-    "signature": "lok sabha|mp|parliament",
-    "norm": 50.9
+  "ls-panel-gets-more-time-to-examine-bill-on-removing-pm-cms-j": {
+    "firstSeen": "2026-12-23T09:49:46.479Z",
+    "signature": "bill|exam",
+    "norm": 55.4
   },
-  "gauhati-high-court-sets-aside-order-declaring-assam-man-a-fo": {
-    "firstSeen": "2026-12-23T02:11:08.675Z",
-    "signature": "high court|ruling",
+  "stock-market-live-updates-sensex-today-sensex-nifty-trade-fl": {
+    "firstSeen": "2026-12-23T09:49:46.479Z",
+    "signature": "nifty|price|prices|sensex|stock market",
+    "norm": 54.4
+  },
+  "deposit-100-crore-or-no-hearing-supreme-court-to-ozone-group": {
+    "firstSeen": "2026-12-23T09:49:46.479Z",
+    "signature": "crore|supreme court",
+    "norm": 53.2
+  },
+  "northeast-mps-unite-to-demand-urgent-action-against-brahmapu": {
+    "firstSeen": "2026-12-23T09:49:46.479Z",
+    "signature": "bjp|congress|mp",
+    "norm": 52.7
+  },
+  "odisha-to-finalise-pesa-rules-soon-draft-to-go-before-state-": {
+    "firstSeen": "2026-12-23T09:49:46.479Z",
+    "signature": "cabinet|mp",
+    "norm": 50.5
+  },
+  "keralam-cabinet-reinstates-m-r-ajith-kumar-but-probe-into-in": {
+    "firstSeen": "2026-12-23T09:49:46.479Z",
+    "signature": "cabinet|congress",
+    "norm": 50.5
+  },
+  "axar-patel-creates-unwanted-t20i-record-becomes-first-bowler": {
+    "firstSeen": "2026-12-23T09:49:46.479Z",
+    "signature": "record|sharma",
     "norm": 48.7
   },
-  "h-1b-hirings-may-cost-us-firms-rs-50-lakh-why-indian-profess": {
-    "firstSeen": "2026-12-23T02:11:08.675Z",
-    "signature": "lakh",
+  "36-foot-hanuman-statue-removed-in-andhra-chandrababu-naidu-o": {
+    "firstSeen": "2026-12-23T09:49:46.479Z",
+    "signature": "controversy",
+    "norm": 46.3
+  },
+  "vishwanathan-anand-meets-cm-vijay-to-discuss-hosting-global-": {
+    "firstSeen": "2026-12-23T09:49:46.479Z",
+    "signature": "mp",
     "norm": 45.9
   },
-  "mandhana-shafali-shine-with-centuries-as-india-sweep-south-a": {
-    "firstSeen": "2026-12-23T02:11:08.675Z",
+  "sheikh-hasina-in-india-didn-t-try-to-cross-bangladesh-border": {
+    "firstSeen": "2026-12-23T09:49:46.479Z",
+    "signature": "border",
+    "norm": 45.9
+  },
+  "rs-60-000-salary-rs-30-000-side-income-why-young-indians-are": {
+    "firstSeen": "2026-12-23T09:49:46.479Z",
     "signature": "mp",
+    "norm": 45.9
+  },
+  "brother-of-main-shooter-arrested-in-balaji-telefilms-firing-": {
+    "firstSeen": "2026-12-23T09:49:46.479Z",
+    "signature": "film",
+    "norm": 44.3
+  },
+  "udhayanidhi-stalin-expresses-regret-over-double-entendre-rem": {
+    "firstSeen": "2026-12-23T09:49:46.479Z",
+    "signature": "mla",
     "norm": 44
   },
-  "the-madras-in-baroda": {
-    "firstSeen": "2026-12-23T02:11:08.675Z",
+  "how-can-bar-licenses-be-denied-to-5-star-hotels-asks-keralam": {
+    "firstSeen": "2026-12-23T09:49:46.479Z",
+    "signature": "star",
+    "norm": 42.4
+  },
+  "three-undertrials-flee-haryana-jail-amid-dense-fog-police-te": {
+    "firstSeen": "2026-12-23T09:49:46.479Z",
+    "signature": "",
+    "norm": 36
+  },
+  "man-kills-former-partner-before-dying-by-suicide-in-lucknow-": {
+    "firstSeen": "2026-12-23T09:49:46.479Z",
+    "signature": "",
+    "norm": 36
+  },
+  "upa-lokayukta-pulls-up-bidar-hostels-bhalki-municipality-ove": {
+    "firstSeen": "2026-12-23T09:49:46.479Z",
     "signature": "",
     "norm": 33.9
   }
