@@ -1,51 +1,66 @@
 {
-  "kharge-mounts-unprecedented-attack-on-rajya-sabha-chair-draw": {
-    "firstSeen": "2026-12-22T21:53:27.423Z",
-    "signature": "attack|attack|fire|fire|rajya sabha|unprecedented",
-    "norm": 81.4
+  "three-killed-several-injured-after-multiple-vehicles-crash-i": {
+    "firstSeen": "2026-12-23T02:11:08.675Z",
+    "signature": "crash|crash|injured|ipl|killed|killed|video",
+    "norm": 88
   },
-  "couple-ignored-order-to-fix-500-gutter-now-face-60k-in-fines": {
-    "firstSeen": "2026-12-22T21:53:27.423Z",
-    "signature": "dead|dead|flood|flood|mp",
-    "norm": 77.8
+  "durgapur-gas-leak-4-workers-dead-2-hospitalised-industrial-s": {
+    "firstSeen": "2026-12-23T02:11:08.675Z",
+    "signature": "accident|actor|dead|dead|gas leak|hospital|tragic",
+    "norm": 79.8
   },
-  "india-on-the-move-why-millions-are-leaving-home-for-jobs-bet": {
-    "firstSeen": "2026-12-22T21:53:27.423Z",
-    "signature": "jobs|mp|row",
-    "norm": 65.6
+  "ip-addresses-used-in-cyberattack-on-bank-of-maharashtra-were": {
+    "firstSeen": "2026-12-23T02:11:08.675Z",
+    "signature": "attack|attack|maharashtra",
+    "norm": 69.6
   },
-  "nadda-demands-apology-from-sp-mp-for-anti-modi-slogans": {
-    "firstSeen": "2026-12-22T21:53:27.423Z",
-    "signature": "modi|modi|mp",
+  "modi-on-the-banner-charan-singh-in-the-heart-noorpur-readies": {
+    "firstSeen": "2026-12-23T02:11:08.675Z",
+    "signature": "cricket|cricketer|modi|modi",
+    "norm": 69.3
+  },
+  "sprinklers-at-gurugram-society-failed-despite-valid-fire-noc": {
+    "firstSeen": "2026-12-23T02:11:08.675Z",
+    "signature": "died|fire|fire",
+    "norm": 63.2
+  },
+  "tackling-the-india-myanmar-drug-trade": {
+    "firstSeen": "2026-12-23T02:11:08.675Z",
+    "signature": "border|mp|result",
     "norm": 61.4
   },
-  "andhra-pradesh-puts-total-voter-count-at-3-78-crore-after-si": {
-    "firstSeen": "2026-12-22T21:53:27.423Z",
-    "signature": "crore|vote",
-    "norm": 53.2
+  "colleague-killed-by-elephant-8-000-forest-staff-in-odisha-st": {
+    "firstSeen": "2026-12-23T02:11:08.675Z",
+    "signature": "killed|killed",
+    "norm": 57.6
   },
-  "spacex-makes-rocket-history-with-first-ever-double-catch-of-": {
-    "firstSeen": "2026-12-22T21:53:27.423Z",
-    "signature": "first-ever|star",
+  "andhra-woman-gets-rs-1-lakh-after-dry-cleaner-fails-to-repla": {
+    "firstSeen": "2026-12-23T02:11:08.675Z",
+    "signature": "lakh|mp",
+    "norm": 55
+  },
+  "the-long-march-for-women-s-quota-in-parliament-and-state-ass": {
+    "firstSeen": "2026-12-23T02:11:08.675Z",
+    "signature": "lok sabha|mp|parliament",
+    "norm": 50.9
+  },
+  "gauhati-high-court-sets-aside-order-declaring-assam-man-a-fo": {
+    "firstSeen": "2026-12-23T02:11:08.675Z",
+    "signature": "high court|ruling",
     "norm": 48.7
   },
-  "woman-81-blocked-from-path-used-for-59-years-council-ordered": {
-    "firstSeen": "2026-12-22T21:53:27.423Z",
-    "signature": "war",
-    "norm": 48.2
-  },
-  "calcutta-high-court-seeks-affidavit-from-west-bengal-governm": {
-    "firstSeen": "2026-12-22T21:53:27.423Z",
-    "signature": "high court",
+  "h-1b-hirings-may-cost-us-firms-rs-50-lakh-why-indian-profess": {
+    "firstSeen": "2026-12-23T02:11:08.675Z",
+    "signature": "lakh",
     "norm": 45.9
   },
-  "woman-saw-bananas-go-to-waste-her-business-reports-over-rs-4": {
-    "firstSeen": "2026-12-22T21:53:27.423Z",
-    "signature": "lakh",
+  "mandhana-shafali-shine-with-centuries-as-india-sweep-south-a": {
+    "firstSeen": "2026-12-23T02:11:08.675Z",
+    "signature": "mp",
     "norm": 44
   },
-  "how-bats-catch-insects-in-flight-using-their-wings-tails-and": {
-    "firstSeen": "2026-12-22T21:53:27.423Z",
+  "the-madras-in-baroda": {
+    "firstSeen": "2026-12-23T02:11:08.675Z",
     "signature": "",
     "norm": 33.9
   }
