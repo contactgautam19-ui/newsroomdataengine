@@ -1,231 +1,116 @@
 {
-  "bus-rams-through-vehicles-drags-people-along-new-cctv-footag": {
-    "firstSeen": "2026-12-24T11:22:49.638Z",
-    "signature": "accident|cctv|crash|crash|footage|horrific|ipl",
-    "norm": 89.6
+  "probe-points-to-presence-of-pak-based-handlers-in-sangrur-bj": {
+    "firstSeen": "2026-12-24T18:39:53.626Z",
+    "signature": "attack|attack|bjp|bomb|gst|pakistan|petrol|petrol",
+    "norm": 96.8
   },
-  "27-killed-34-injured-in-suicide-bomb-blast-during-funeral-in": {
-    "firstSeen": "2026-12-24T11:22:49.638Z",
-    "signature": "attack|attack|blast|bomb|grief|injured|killed|killed|minister|pakistan|row",
-    "norm": 87.4
+  "-reveals-your-mindset-anupam-kher-on-congress-protest-over-h": {
+    "firstSeen": "2026-12-24T18:39:53.626Z",
+    "signature": "congress|protest|protest|rahul gandhi",
+    "norm": 66.9
   },
-  "-suicide-attack-at-funeral-in-pakistan-s-khyber-at-least-27-": {
-    "firstSeen": "2026-12-24T11:22:49.638Z",
-    "signature": "attack|attack|dead|dead|injured|pakistan",
-    "norm": 79.9
-  },
-  "winter-session-of-parliament-day-4-live-updates-lok-sabha-pa": {
-    "firstSeen": "2026-12-24T11:22:49.638Z",
-    "signature": "bill|gst|lok sabha|opposition|parliament|protest|protest|rahul gandhi",
-    "norm": 78.3
-  },
-  "-swatimurdercase-coimbatore-murder-4-police-teams-probe-case": {
-    "firstSeen": "2026-12-24T11:22:49.638Z",
-    "signature": "dead|dead|row|shock|shock|shocking",
-    "norm": 73.7
-  },
-  "rama-returned-as-a-god-due-to-adivasis-blessings-says-modi": {
-    "firstSeen": "2026-12-24T11:22:49.638Z",
-    "signature": "minister|modi|modi|opposition|parliament|prime minister|storm",
-    "norm": 73.5
-  },
-  "congress-calls-decision-to-refer-banking-bill-to-house-panel": {
-    "firstSeen": "2026-12-24T11:22:49.638Z",
-    "signature": "anger|bill|congress|modi|modi|mp|opposition",
-    "norm": 73.5
-  },
-  "dtc-bus-crash-accused-driver-sanjay-kumar-sent-to-14-day-jud": {
-    "firstSeen": "2026-12-24T11:22:49.638Z",
-    "signature": "crash|crash|killed|killed",
-    "norm": 72.6
-  },
-  "illinois-court-upholds-4-54-million-judgment-in-trucking-fat": {
-    "firstSeen": "2026-12-24T11:22:49.638Z",
-    "signature": "accident|injured|mp|war",
-    "norm": 71
-  },
-  "mns-workers-attack-mumbai-bjp-chief-s-office-amid-row-over-r": {
-    "firstSeen": "2026-12-24T11:22:49.638Z",
-    "signature": "attack|attack|bjp|row",
-    "norm": 71
-  },
-  "pm-modi-speaks-to-nepal-pm-balendra-shah-reviews-progress-on": {
-    "firstSeen": "2026-12-24T11:22:49.638Z",
-    "signature": "crore|modi|modi|rupee",
-    "norm": 69.6
-  },
-  "ladakh-centre-talks-unlikely-till-reconstitution-of-mha-s-co": {
-    "firstSeen": "2026-12-24T11:22:49.638Z",
-    "signature": "election|election|mp|result|results|results",
-    "norm": 68.8
-  },
-  "-had-a-warm-conversation-pm-modi-speaks-to-nepal-s-balen-sha": {
-    "firstSeen": "2026-12-24T11:22:49.638Z",
-    "signature": "modi|modi|war",
+  "venomous-sea-snake-washes-up-on-california-beach-amid-el-nin": {
+    "firstSeen": "2026-12-24T18:39:53.626Z",
+    "signature": "mp|war|warning",
     "norm": 66
   },
-  "parliament-winter-session-live-lok-sabha-clears-goods-servic": {
-    "firstSeen": "2026-12-24T11:22:49.638Z",
-    "signature": "bill|gst|lok sabha|parliament|tax",
-    "norm": 65.6
-  },
-  "-taking-cooperation-to-new-heights-pm-modi-holds-talks-with-": {
-    "firstSeen": "2026-12-24T11:22:49.638Z",
-    "signature": "minister|modi|modi|mp|prime minister",
-    "norm": 62.9
-  },
-  "govt-starts-online-safety-consultations-flags-threats-from-r": {
-    "firstSeen": "2026-12-24T11:22:49.638Z",
-    "signature": "minister|star|threat",
-    "norm": 62.5
-  },
-  "2-43-lakh-houses-completed-under-pmay-u-scheme-in-telangana": {
-    "firstSeen": "2026-12-24T11:22:49.638Z",
-    "signature": "crore|lakh|mp|sanction",
-    "norm": 61.8
-  },
-  "over-1-500-tripura-students-enrol-on-centre-s-exam-prep-karo": {
-    "firstSeen": "2026-12-24T11:22:49.638Z",
-    "signature": "exam|mp|neet",
+  "sugarcane-growers-warned-against-diverting-cane-meant-for-cr": {
+    "firstSeen": "2026-12-24T18:39:53.626Z",
+    "signature": "mp|row|war",
     "norm": 60.8
   },
-  "cji-surya-kant-s-tirupati-visit-private-no-religious-leader-": {
-    "firstSeen": "2026-12-24T11:22:49.638Z",
-    "signature": "chief minister|cji|minister|mp|record|supreme court",
-    "norm": 60.2
+  "gurugram-high-rise-fire-case-builder-arrested-two-officials-": {
+    "firstSeen": "2026-12-24T18:39:53.626Z",
+    "signature": "fire|fire",
+    "norm": 52.4
   },
-  "centre-clears-10-287-crore-project-to-widen-hyderabad-vijaya": {
-    "firstSeen": "2026-12-24T11:22:49.638Z",
-    "signature": "crore|minister|mp",
-    "norm": 57.6
-  },
-  "victim-protection-plan-can-t-remain-on-paper-sc-warns-states": {
-    "firstSeen": "2026-12-24T11:22:49.638Z",
-    "signature": "mp|war",
-    "norm": 57.1
-  },
-  "bomb-kills-at-least-18-people-at-funeral-ceremony-in-northwe": {
-    "firstSeen": "2026-12-24T11:22:49.638Z",
-    "signature": "bomb|pakistan",
-    "norm": 55.4
-  },
-  "sangam-vihar-bus-driver-did-not-apply-brakes-or-press-emerge": {
-    "firstSeen": "2026-12-24T11:22:49.638Z",
-    "signature": "crash|crash",
-    "norm": 55.4
-  },
-  "-uriyadi-vijay-kumar-on-choosing-angry-young-man-stories-i-a": {
-    "firstSeen": "2026-12-24T11:22:49.638Z",
-    "signature": "actor|film|mp",
-    "norm": 55.4
-  },
-  "gst-law-amendment-to-validate-bunched-scns-will-remove-ambig": {
-    "firstSeen": "2026-12-24T11:22:49.638Z",
-    "signature": "gst|ruling",
-    "norm": 55
-  },
-  "shoffr-shuts-premium-cab-services-in-delhi-bengaluru-amid-ca": {
-    "firstSeen": "2026-12-24T11:22:49.638Z",
-    "signature": "derail|star",
-    "norm": 53.9
-  },
-  "government-intensifies-efforts-to-identify-new-sources-of-re": {
-    "firstSeen": "2026-12-24T11:22:49.638Z",
-    "signature": "budget|mp",
-    "norm": 53.2
-  },
-  "stock-market-today-live-december-24-sensex-drops-786-points-": {
-    "firstSeen": "2026-12-24T11:22:49.638Z",
-    "signature": "nifty|sensex|stock market",
-    "norm": 52.7
-  },
-  "ls-passes-gst-law-amendments-to-scrap-arrest-powers-of-tax-o": {
-    "firstSeen": "2026-12-24T11:22:49.638Z",
-    "signature": "gst|tax",
-    "norm": 50.5
-  },
-  "minister-vanni-arasu-backs-demand-for-separate-flag-for-tami": {
-    "firstSeen": "2026-12-24T11:22:49.638Z",
-    "signature": "minister|president",
+  "harsimrat-badal-pitches-a-digital-army-of-women-against-punj": {
+    "firstSeen": "2026-12-24T18:39:53.626Z",
+    "signature": "army|mp",
     "norm": 48.7
   },
-  "dsc-examinations-in-kurnool-from-december-26-at-nine-centres": {
-    "firstSeen": "2026-12-24T11:22:49.638Z",
-    "signature": "exam",
+  "haryana-cong-mps-introduce-bill-seeking-legal-guarantee-for-": {
+    "firstSeen": "2026-12-24T18:39:53.626Z",
+    "signature": "bill|mp",
+    "norm": 48.7
+  },
+  "cabinet-clears-railways-act-changes-to-pave-way-for-bullet-t": {
+    "firstSeen": "2026-12-24T18:39:53.626Z",
+    "signature": "cabinet|mp",
+    "norm": 48.7
+  },
+  "naidu-urges-new-aees-to-boost-a-p-s-power-sector-efficiency": {
+    "firstSeen": "2026-12-24T18:39:53.626Z",
+    "signature": "chief minister|minister",
+    "norm": 48.7
+  },
+  "assam-court-sentences-76-year-old-man-to-10-year-jail-for-ra": {
+    "firstSeen": "2026-12-24T18:39:53.626Z",
+    "signature": "war",
     "norm": 48.2
   },
-  "the-hindu-s-live-updates-on-winter-session-of-parliament-on-": {
-    "firstSeen": "2026-12-24T11:22:49.638Z",
-    "signature": "parliament",
-    "norm": 45.9
+  "ahom-general-lachit-s-statue-to-be-unveiled-at-crpf-centre-i": {
+    "firstSeen": "2026-12-24T18:39:53.626Z",
+    "signature": "row",
+    "norm": 46.3
   },
-  "headless-body-of-woman-it-employee-found-in-coimbatore-day-a": {
-    "firstSeen": "2026-12-24T11:22:49.638Z",
+  "manipur-s-displaced-families-face-another-muted-christmas-in": {
+    "firstSeen": "2026-12-24T18:39:53.626Z",
     "signature": "mp",
     "norm": 45.9
   },
-  "-grateful-for-the-support-i-got-flydubai-hero-captain-smit-m": {
-    "firstSeen": "2026-12-24T11:22:49.638Z",
-    "signature": "captain",
-    "norm": 44.3
-  },
-  "the-lancet-report-calls-for-life-course-multisectoral-approa": {
-    "firstSeen": "2026-12-24T11:22:49.638Z",
+  "ukraine-s-zelenskyy-calls-for-truce-extension-as-russia-repo": {
+    "firstSeen": "2026-12-24T18:39:53.626Z",
     "signature": "mp",
     "norm": 44
   },
-  "air-india-expands-mumbai-international-operations-to-offset-": {
-    "firstSeen": "2026-12-24T11:22:49.638Z",
-    "signature": "pakistan",
+  "it-ministry-puts-out-ai-regulation-consultation-paper": {
+    "firstSeen": "2026-12-24T18:39:53.626Z",
+    "signature": "minister",
     "norm": 44
   },
-  "education-ministry-seeks-iit-details-after-accenture-withdra": {
-    "firstSeen": "2026-12-24T11:22:49.638Z",
+  "book-on-sri-thyagarajaswami-temple-in-tiruvarur-released": {
+    "firstSeen": "2026-12-24T18:39:53.626Z",
     "signature": "mp",
     "norm": 44
   },
-  "tvk-allies-to-file-breach-of-privilege-notice-with-speaker-a": {
-    "firstSeen": "2026-12-24T11:22:49.638Z",
-    "signature": "mla",
-    "norm": 44
+  "king-review-shah-rukh-khan-as-funny-charming-as-ever-in-glor": {
+    "firstSeen": "2026-12-24T18:39:53.626Z",
+    "signature": "khan",
+    "norm": 42.4
   },
-  "rebalancing-hubs-air-india-eyes-more-westbound-flights-from-": {
-    "firstSeen": "2026-12-24T11:22:49.638Z",
+  "absurdist-archival-and-retrospective-three-art-exhibitions-t": {
+    "firstSeen": "2026-12-24T18:39:53.626Z",
     "signature": "",
     "norm": 36
   },
-  "udhayanidhi-flays-tamil-nadu-govt-over-deteriorating-law-and": {
-    "firstSeen": "2026-12-24T11:22:49.638Z",
+  "paris-viswanadhan-passes-away": {
+    "firstSeen": "2026-12-24T18:39:53.626Z",
     "signature": "",
     "norm": 36
   },
-  "will-travel-to-madurai-on-tn-cm-vijay-s-invitation-cm-shivak": {
-    "firstSeen": "2026-12-24T11:22:49.638Z",
+  "hours-before-she-was-beheaded-coimbatore-techie-seen-with-su": {
+    "firstSeen": "2026-12-24T18:39:53.626Z",
     "signature": "",
     "norm": 36
   },
-  "-20-kids-falling-victim-centre-flags-online-abuse-of-childre": {
-    "firstSeen": "2026-12-24T11:22:49.638Z",
+  "-bizarre-vishwa-hindu-parishad-after-human-rights-panel-scra": {
+    "firstSeen": "2026-12-24T18:39:53.626Z",
     "signature": "",
     "norm": 33.9
   },
-  "after-four-years-of-liturgical-strife-christmas-mass-returns": {
-    "firstSeen": "2026-12-24T11:22:49.638Z",
+  "spicejet-crisis-deepens-airports-authority-asks-it-to-vacate": {
+    "firstSeen": "2026-12-24T18:39:53.626Z",
     "signature": "",
     "norm": 33.9
   },
-  "mohan-parasaran-former-solicitor-general-of-india-dies-in-de": {
-    "firstSeen": "2026-12-24T11:22:49.638Z",
+  "food-street-at-puducherry-s-gandhi-thidal-to-be-modernised-a": {
+    "firstSeen": "2026-12-24T18:39:53.626Z",
     "signature": "",
     "norm": 33.9
   },
-  "govt-flags-revenge-porn-doxing-online-addiction-amid-consult": {
-    "firstSeen": "2026-12-24T11:22:49.638Z",
-    "signature": "",
-    "norm": 33.9
-  },
-  "tamil-nadu-s-transgender-sports-event-to-be-postponed-commun": {
-    "firstSeen": "2026-12-24T11:22:49.638Z",
+  "women-s-organisations-condemn-removal-of-womens-commission-c": {
+    "firstSeen": "2026-12-24T18:39:53.626Z",
     "signature": "",
     "norm": 33.9
   }
