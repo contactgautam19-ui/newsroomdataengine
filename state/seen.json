@@ -1,26 +1,206 @@
 {
-  "us-china-agree-to-extend-their-trade-truce-for-6-months": {
-    "firstSeen": "2026-12-23T22:50:24.689Z",
-    "signature": "china|mp|trump|trump|war",
-    "norm": 72
+  "balaji-telefilms-case-accused-attacks-cop-during-crime-scene": {
+    "firstSeen": "2026-12-24T03:10:35.913Z",
+    "signature": "attack|attack|film|fire|fire|hospital|injured",
+    "norm": 78.6
   },
-  "dawood-ibrahim-s-former-mumbai-home-set-for-demolition-as-bo": {
-    "firstSeen": "2026-12-23T22:50:24.689Z",
-    "signature": "bomb|high court|supreme court",
+  "balaji-telefilms-firing-case-accused-tushar-injured-in-polic": {
+    "firstSeen": "2026-12-24T03:10:35.913Z",
+    "signature": "attack|attack|film|fire|fire|injured",
+    "norm": 77.4
+  },
+  "-external-forces-behind-december-15-storming-of-the-assembly": {
+    "firstSeen": "2026-12-24T03:10:35.913Z",
+    "signature": "minister|protest|protest|storm",
+    "norm": 71.4
+  },
+  "flight-disruptions-as-dense-fog-covers-north-india-imd-issue": {
+    "firstSeen": "2026-12-24T03:10:35.913Z",
+    "signature": "alert|mp|red alert|war",
+    "norm": 71
+  },
+  "-150-exam-leaks-in-12-yrs-khera-slams-govt-in-rs": {
+    "firstSeen": "2026-12-24T03:10:35.913Z",
+    "signature": "congress|exam|slam|slams",
+    "norm": 71
+  },
+  "us-stocks-rally-wall-street-rallies-on-china-deal-nvidia-reb": {
+    "firstSeen": "2026-12-24T03:10:35.913Z",
+    "signature": "china|deal|inflation|rally|rally|stock market|stocks",
+    "norm": 70.4
+  },
+  "accused-arrested-for-firing-outside-ekta-kapoor-s-office-inj": {
+    "firstSeen": "2026-12-24T03:10:35.913Z",
+    "signature": "attack|attack|film|injured",
+    "norm": 69.7
+  },
+  "balaji-telefilms-firing-case-accused-injured-in-encounter-af": {
+    "firstSeen": "2026-12-24T03:10:35.913Z",
+    "signature": "attack|attack|film|injured",
+    "norm": 69.7
+  },
+  "how-did-nearly-50-crore-indians-move-out-of-poverty-what-cen": {
+    "firstSeen": "2026-12-24T03:10:35.913Z",
+    "signature": "crore|minister|modi|modi",
+    "norm": 68
+  },
+  "parl-panel-pulls-up-centre-over-air-pollution-safeguards-rei": {
+    "firstSeen": "2026-12-24T03:10:35.913Z",
+    "signature": "gst|hospital|parliament|poll",
+    "norm": 68
+  },
+  "amid-talks-of-her-return-a-look-back-at-sheikh-hasina-s-firs": {
+    "firstSeen": "2026-12-24T03:10:35.913Z",
+    "signature": "killed|killed|president",
+    "norm": 67.6
+  },
+  "-i-don-t-know-where-psl-money-is-coming-from-nasser-hussain-": {
+    "firstSeen": "2026-12-24T03:10:35.913Z",
+    "signature": "captain|cricket|mp|star",
+    "norm": 67.6
+  },
+  "331-sanitation-workers-died-during-sewer-septic-tank-cleanin": {
+    "firstSeen": "2026-12-24T03:10:35.913Z",
+    "signature": "death|died|minister|mp",
+    "norm": 65
+  },
+  "dense-fog-blankets-delhi-orange-alert-issued-flight-operatio": {
+    "firstSeen": "2026-12-24T03:10:35.913Z",
+    "signature": "alert|war|warning",
+    "norm": 64.5
+  },
+  "govt-rejects-pac-suggestion-on-highway-toll-refunds": {
+    "firstSeen": "2026-12-24T03:10:35.913Z",
+    "signature": "fund|mp|toll",
+    "norm": 63.9
+  },
+  "a-year-when-andhra-pradesh-battled-drought-and-flooding-in-t": {
+    "firstSeen": "2026-12-24T03:10:35.913Z",
+    "signature": "flood|flood|result",
+    "norm": 63.2
+  },
+  "dense-fog-engulfs-delhi-ncr-over-60-trains-delayed-flights-d": {
+    "firstSeen": "2026-12-24T03:10:35.913Z",
+    "signature": "alert|ipl|red alert",
+    "norm": 62.9
+  },
+  "normalcy-back-in-both-houses-oppn-shifts-stir-to-makar-dwar": {
+    "firstSeen": "2026-12-24T03:10:35.913Z",
+    "signature": "bill|opposition|parliament|war",
+    "norm": 61.8
+  },
+  "delhi-assembly-passes-tourism-bill-5-acre-sanatan-saurya-vee": {
+    "firstSeen": "2026-12-24T03:10:35.913Z",
+    "signature": "bill|minister|war",
     "norm": 61.4
   },
-  "chinakuri-blast-puts-spotlight-on-safety-gaps-in-coal-mines": {
-    "firstSeen": "2026-12-23T22:50:24.689Z",
-    "signature": "blast|china",
-    "norm": 55.4
+  "rescued-chimpanzee-escapes-sanctuary-fences-crosses-highway-": {
+    "firstSeen": "2026-12-24T03:10:35.913Z",
+    "signature": "mp|rescue|rescue",
+    "norm": 61.1
   },
-  "congress-leader-kamal-kishore-sharma-s-murder-a-case-of-mist": {
-    "firstSeen": "2026-12-23T22:50:24.689Z",
-    "signature": "congress|sharma",
-    "norm": 51.7
+  "karnataka-co-op-society-told-to-pay-widow-rs-6-73-lakh-over-": {
+    "firstSeen": "2026-12-24T03:10:35.913Z",
+    "signature": "death|fund|lakh",
+    "norm": 59.7
   },
-  "lakshadweep-cargo-crisis-priyanka-asks-centre-to-intervene": {
-    "firstSeen": "2026-12-23T22:50:24.689Z",
+  "ladakh-s-nubra-valley-flanked-by-pakistan-china-gets-1-5-acr": {
+    "firstSeen": "2026-12-24T03:10:35.913Z",
+    "signature": "china|defence|lakh|pakistan",
+    "norm": 59.7
+  },
+  "ukraine-used-starlink-for-drone-warfare-spacex-on-starshield": {
+    "firstSeen": "2026-12-24T03:10:35.913Z",
+    "signature": "drone|star|war",
+    "norm": 59.7
+  },
+  "the-deepfake-threat-how-artificial-intelligence-changed-the-": {
+    "firstSeen": "2026-12-24T03:10:35.913Z",
+    "signature": "mp|threat",
+    "norm": 57.1
+  },
+  "bengaluru-couple-quit-rs-30-lpa-jobs-build-rs-200-crore-samo": {
+    "firstSeen": "2026-12-24T03:10:35.913Z",
+    "signature": "crore|fund|jobs|lakh",
+    "norm": 52.1
+  },
+  "banking-bill-to-be-referred-to-house-panel-for-review-rijiju": {
+    "firstSeen": "2026-12-24T03:10:35.913Z",
+    "signature": "bill|minister|parliament",
+    "norm": 50.9
+  },
+  "nimhans-a-bengaluru-state-of-mind": {
+    "firstSeen": "2026-12-24T03:10:35.913Z",
+    "signature": "rally|rally",
+    "norm": 50.2
+  },
+  "rlys-planning-to-launch-18-high-speed-trains-vaishnaw-tells-": {
+    "firstSeen": "2026-12-24T03:10:35.913Z",
+    "signature": "mp|parliament",
+    "norm": 48.7
+  },
+  "tamil-nadu-junked-12k-forest-rights-claims-in-5-yrs-centre-t": {
+    "firstSeen": "2026-12-24T03:10:35.913Z",
+    "signature": "mp|parliament",
+    "norm": 48.7
+  },
+  "king-movie-review-and-release-live-mumbai-to-hyderabad-srk-f": {
+    "firstSeen": "2026-12-24T03:10:35.913Z",
+    "signature": "fan|movie",
+    "norm": 48.2
+  },
+  "chennai-is-no-stranger-to-water-scarcity-and-harsh-summer": {
+    "firstSeen": "2026-12-24T03:10:35.913Z",
+    "signature": "anger",
+    "norm": 48.2
+  },
+  "delhi-court-jails-man-for-rest-of-his-life-for-kidnapping-se": {
+    "firstSeen": "2026-12-24T03:10:35.913Z",
+    "signature": "war",
+    "norm": 48.2
+  },
+  "sc-gives-up-police-one-week-to-find-child-missing-since-2024": {
+    "firstSeen": "2026-12-24T03:10:35.913Z",
+    "signature": "hospital",
+    "norm": 46.3
+  },
+  "no-upi-sms-alert-below-rs-500-why-small-transactions-could-c": {
+    "firstSeen": "2026-12-24T03:10:35.913Z",
+    "signature": "alert",
+    "norm": 46.3
+  },
+  "can-states-have-their-own-flags-what-the-constitution-says-a": {
+    "firstSeen": "2026-12-24T03:10:35.913Z",
+    "signature": "bill",
+    "norm": 45.9
+  },
+  "parl-sittings-may-wrap-up-early-on-christmas-eve": {
+    "firstSeen": "2026-12-24T03:10:35.913Z",
+    "signature": "opposition",
+    "norm": 44
+  },
+  "no-central-data-on-cases-pending-before-juvenile-justice-boa": {
+    "firstSeen": "2026-12-24T03:10:35.913Z",
+    "signature": "rajya sabha",
+    "norm": 44
+  },
+  "google-shares-its-most-helpful-gemini-chrome-maps-and-photos": {
+    "firstSeen": "2026-12-24T03:10:35.913Z",
+    "signature": "photos",
+    "norm": 40.7
+  },
+  "indian-bus-driver-injures-21-in-singapore-shot-by-police": {
+    "firstSeen": "2026-12-24T03:10:35.913Z",
+    "signature": "",
+    "norm": 36
+  },
+  "skip-leh-s-long-drive-ladakh-s-2nd-airport-plan-for-nubra-va": {
+    "firstSeen": "2026-12-24T03:10:35.913Z",
+    "signature": "",
+    "norm": 33.9
+  },
+  "hindus-sikhs-in-canada-face-more-discrimination-than-muslims": {
+    "firstSeen": "2026-12-24T03:10:35.913Z",
     "signature": "",
     "norm": 33.9
   }
