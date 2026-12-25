@@ -1,166 +1,171 @@
 {
-  "trump-s-christmas-warning-for-iran-if-they-don-t-behave-they": {
-    "firstSeen": "2026-12-25T05:48:08.055Z",
-    "signature": "iran|mp|trump|trump|war|warning",
-    "norm": 84.5
+  "dk-shivakumar-s-warning-to-anganwadi-workers-call-off-strike": {
+    "firstSeen": "2026-12-25T13:33:41.512Z",
+    "signature": "chief minister|minister|protest|protest|war|warning",
+    "norm": 81.6
   },
-  "-gaddar-e-azam-youth-congress-targets-owaisi-stalin-in-attac": {
-    "firstSeen": "2026-12-25T05:48:08.055Z",
-    "signature": "attack|attack|bill|congress|opposition|parliament|row|vote",
-    "norm": 78.4
+  "bengal-mine-blast-all-36-bodies-recovered-from-chinakuri-min": {
+    "firstSeen": "2026-12-25T13:33:41.512Z",
+    "signature": "blast|china|explosion|explosion|fear",
+    "norm": 77.8
   },
-  "banking-cyberattacks-mount-as-boi-csb-bank-report-security-b": {
-    "firstSeen": "2026-12-25T05:48:08.055Z",
-    "signature": "attack|attack|fund|mp",
-    "norm": 74
+  "-why-are-you-silent-rahul-targets-pm-modi-after-bjp-leader-s": {
+    "firstSeen": "2026-12-25T13:33:41.512Z",
+    "signature": "bjp|modi|modi|war",
+    "norm": 70
   },
-  "trump-s-offshoring-review-rings-alarm-bells-for-india-s-100-": {
-    "firstSeen": "2026-12-25T05:48:08.055Z",
-    "signature": "bill|billion|jobs|mp|trump|trump",
-    "norm": 74
+  "odisha-consumer-panel-slaps-rs-1-3-lakh-liability-on-swiggy-": {
+    "firstSeen": "2026-12-25T13:33:41.512Z",
+    "signature": "fund|lakh|mp|war",
+    "norm": 69.6
   },
-  "watch-violent-anti-govt-protests-rock-israel-99-minors-among": {
-    "firstSeen": "2026-12-25T05:48:08.055Z",
-    "signature": "israel|protest|protest|watch",
-    "norm": 67.6
+  "pac-asks-govt-to-submit-review-report-on-toll-framework-for-": {
+    "firstSeen": "2026-12-25T13:33:41.512Z",
+    "signature": "fund|mp|toll",
+    "norm": 65.6
   },
-  "tiger-mauls-82-year-old-coffee-grower-to-death-in-kodagu-in-": {
-    "firstSeen": "2026-12-25T05:48:08.055Z",
-    "signature": "attack|attack|death|row",
-    "norm": 67.1
+  "global-realty-players-explore-2-billion-investments-for-200-": {
+    "firstSeen": "2026-12-25T13:33:41.512Z",
+    "signature": "bill|billion|hospital",
+    "norm": 65.6
   },
-  "-very-difficult-48-to-72-hrs-ex-diplomat-flags-border-tensio": {
-    "firstSeen": "2026-12-25T05:48:08.055Z",
-    "signature": "border|ipl|war",
-    "norm": 66
+  "several-feared-trapped-in-illegal-rat-hole-coal-mine-in-megh": {
+    "firstSeen": "2026-12-25T13:33:41.512Z",
+    "signature": "explosion|explosion|fear",
+    "norm": 64.9
   },
-  "gst-law-amendment-to-validate-bunched-scns-will-remove-ambig": {
-    "firstSeen": "2026-12-25T05:48:08.055Z",
-    "signature": "gst|high court|ruling|tax",
-    "norm": 61.8
+  "drdo-successfully-completes-deep-dive-trials-of-indigenous-a": {
+    "firstSeen": "2026-12-25T13:33:41.512Z",
+    "signature": "defence|ipl|mp",
+    "norm": 61.4
   },
-  "cops-crpf-drones-dog-squads-search-for-telangana-boy-missing": {
-    "firstSeen": "2026-12-25T05:48:08.055Z",
-    "signature": "alert|border|drone",
+  "an-assembly-siege-what-triggered-the-protest-by-tribal-group": {
+    "firstSeen": "2026-12-25T13:33:41.512Z",
+    "signature": "mp|protest|protest",
     "norm": 61.1
   },
-  "president-murmu-pm-modi-pay-floral-tributes-to-vajpayee-on-1": {
-    "firstSeen": "2026-12-25T05:48:08.055Z",
-    "signature": "modi|modi|president",
-    "norm": 59.7
+  "south-carolina-family-tracks-down-mystery-christmas-gift-giv": {
+    "firstSeen": "2026-12-25T13:33:41.512Z",
+    "signature": "anger|grief|mystery|war",
+    "norm": 60.6
   },
-  "canada-warns-oci-cardholders-against-anti-government-protest": {
-    "firstSeen": "2026-12-25T05:48:08.055Z",
-    "signature": "protest|protest|war",
-    "norm": 57.9
+  "several-feared-trapped-after-blast-at-illegal-rat-hole-coal-": {
+    "firstSeen": "2026-12-25T13:33:41.512Z",
+    "signature": "blast|fear",
+    "norm": 59.3
   },
-  "cabinet-okays-2-projects-worth-rs-11-220-crore-for-new-odish": {
-    "firstSeen": "2026-12-25T05:48:08.055Z",
-    "signature": "cabinet|crore|mp",
-    "norm": 57.6
+  "search-for-missing-boy-continues-across-telangana-chhattisga": {
+    "firstSeen": "2026-12-25T13:33:41.512Z",
+    "signature": "mp|row",
+    "norm": 57.1
   },
-  "-mindset-of-four-decades-ago-bombay-hc-refuses-to-condone-1-": {
-    "firstSeen": "2026-12-25T05:48:08.055Z",
-    "signature": "bomb|maharashtra",
-    "norm": 57.6
+  "24-heroin-consignments-2-cops-and-a-pakistan-linked-drug-syn": {
+    "firstSeen": "2026-12-25T13:33:41.512Z",
+    "signature": "border|drone|pakistan",
+    "norm": 56.4
   },
-  "eight-injured-as-bat-scare-triggers-bus-accident-in-annamayy": {
-    "firstSeen": "2026-12-25T05:48:08.055Z",
-    "signature": "accident|injured",
-    "norm": 53.9
+  "a-lakh-tourists-flock-to-manali-to-celebrate-white-christmas": {
+    "firstSeen": "2026-12-25T13:33:41.512Z",
+    "signature": "lakh|mp",
+    "norm": 55
   },
-  "from-electoral-integrity-to-children-s-internet-access-supre": {
-    "firstSeen": "2026-12-25T05:48:08.055Z",
-    "signature": "ruling|supreme court|verdict",
-    "norm": 50.9
+  "spicejet-employees-write-to-centre-accuse-chairman-of-financ": {
+    "firstSeen": "2026-12-25T13:33:41.512Z",
+    "signature": "crore|mp",
+    "norm": 55
   },
-  "proud-to-be-considered-impure-by-bjp-rss-says-rahul-on-purif": {
-    "firstSeen": "2026-12-25T05:48:08.055Z",
-    "signature": "bjp|mp",
+  "tncc-to-protest-in-thanjavur-against-mekedatu-project-on-dec": {
+    "firstSeen": "2026-12-25T13:33:41.512Z",
+    "signature": "protest|protest",
+    "norm": 54.2
+  },
+  "no-fresh-enumeration-for-panchayat-polls-in-karnataka-sec-to": {
+    "firstSeen": "2026-12-25T13:33:41.512Z",
+    "signature": "poll|vote",
     "norm": 50.5
   },
-  "23-year-old-man-stabbed-to-death-in-delhi-s-nabi-karim-over-": {
-    "firstSeen": "2026-12-25T05:48:08.055Z",
-    "signature": "death",
-    "norm": 46.3
+  "mohammed-shami-fills-form-8-to-register-as-voter-in-amroha-a": {
+    "firstSeen": "2026-12-25T13:33:41.512Z",
+    "signature": "poll|vote",
+    "norm": 48.7
   },
-  "high-court-orders-demarcation-of-arunachal-nit-land-within-a": {
-    "firstSeen": "2026-12-25T05:48:08.055Z",
-    "signature": "high court",
-    "norm": 45.9
-  },
-  "repeat-offenders-risk-licence-suspension-under-proposed-poin": {
-    "firstSeen": "2026-12-25T05:48:08.055Z",
-    "signature": "cabinet",
-    "norm": 45.9
-  },
-  "christmas-rush-traffic-curbs-in-central-delhi-diversions-aro": {
-    "firstSeen": "2026-12-25T05:48:08.055Z",
-    "signature": "actor",
-    "norm": 44.3
-  },
-  "tourism-india-to-host-wttc-global-summit-in-2027-after-22-yr": {
-    "firstSeen": "2026-12-25T05:48:08.055Z",
-    "signature": "summit",
-    "norm": 44
-  },
-  "scooter-seized-with-90-pending-traffic-challans-worth-rs-7-9": {
-    "firstSeen": "2026-12-25T05:48:08.055Z",
-    "signature": "lakh",
-    "norm": 44
-  },
-  "operation-narco-glaze-how-dri-uncovered-615-kg-drug-precurso": {
-    "firstSeen": "2026-12-25T05:48:08.055Z",
+  "43-92-of-jawahar-lift-irrigation-scheme-completed-deputy-cm-": {
+    "firstSeen": "2026-12-25T13:33:41.512Z",
     "signature": "mp",
-    "norm": 44
+    "norm": 45.9
   },
-  "over-1-84-lakh-gave-up-indian-citizenship-in-2025-centre": {
-    "firstSeen": "2026-12-25T05:48:08.055Z",
+  "man-held-for-sexually-assaulting-student-after-coming-to-vie": {
+    "firstSeen": "2026-12-25T13:33:41.512Z",
+    "signature": "mp",
+    "norm": 45.9
+  },
+  "bhumi-puja-performed-for-redevelopment-of-mrityunjayakunta-t": {
+    "firstSeen": "2026-12-25T13:33:41.512Z",
+    "signature": "mp",
+    "norm": 45.9
+  },
+  "man-enters-woman-s-bengaluru-home-to-ask-about-rent-then-att": {
+    "firstSeen": "2026-12-25T13:33:41.512Z",
+    "signature": "mp",
+    "norm": 45.9
+  },
+  "bengaluru-man-held-for-spreading-fake-news-of-pakistani-flag": {
+    "firstSeen": "2026-12-25T13:33:41.512Z",
+    "signature": "pakistan",
+    "norm": 45.9
+  },
+  "interstate-marijuana-transporter-held-with-9-6-kg-consignmen": {
+    "firstSeen": "2026-12-25T13:33:41.512Z",
     "signature": "lakh",
+    "norm": 45.9
+  },
+  "anbumani-flays-t-n-govt-over-private-firm-shifting-52-474-cr": {
+    "firstSeen": "2026-12-25T13:33:41.512Z",
+    "signature": "crore",
     "norm": 44
   },
-  "world-rings-in-christmas-2026-in-pictures": {
-    "firstSeen": "2026-12-25T05:48:08.055Z",
-    "signature": "pictures",
-    "norm": 42.7
+  "all-36-bodies-recovered-from-chinakuri-mine-identified-hande": {
+    "firstSeen": "2026-12-25T13:33:41.512Z",
+    "signature": "china",
+    "norm": 44
   },
-  "mahadev-app-betting-case-cbi-brings-back-key-accused-anil-ag": {
-    "firstSeen": "2026-12-25T05:48:08.055Z",
+  "up-bride-cancels-wedding-after-being-denied-permission-to-we": {
+    "firstSeen": "2026-12-25T13:33:41.512Z",
+    "signature": "wedding",
+    "norm": 42.4
+  },
+  "san-diego-man-walking-dog-spots-county-s-first-confirmed-sea": {
+    "firstSeen": "2026-12-25T13:33:41.512Z",
+    "signature": "record",
+    "norm": 40.7
+  },
+  "hyderabad-students-communication-satellite-anantha-com-sat-l": {
+    "firstSeen": "2026-12-25T13:33:41.512Z",
     "signature": "",
     "norm": 36
   },
-  "mahadev-app-betting-case-cbi-brings-key-accused-anil-agrawal": {
-    "firstSeen": "2026-12-25T05:48:08.055Z",
+  "buildings-of-up-to-100-floors-will-be-permitted-in-bihar-cm-": {
+    "firstSeen": "2026-12-25T13:33:41.512Z",
     "signature": "",
     "norm": 36
   },
-  "from-lush-lawns-to-historical-installations-delhi-s-new-atal": {
-    "firstSeen": "2026-12-25T05:48:08.055Z",
-    "signature": "",
-    "norm": 36
-  },
-  "us-cable-giant-with-over-1-million-users-faces-bankruptcy-as": {
-    "firstSeen": "2026-12-25T05:48:08.055Z",
+  "father-stole-daughter-hid-family-s-jewellery-heist-busted-in": {
+    "firstSeen": "2026-12-25T13:33:41.512Z",
     "signature": "",
     "norm": 33.9
   },
-  "go-for-kitchen-gardening-avoid-buying-vegetables-from-unknow": {
-    "firstSeen": "2026-12-25T05:48:08.055Z",
+  "sheikh-hasina-to-reach-kolkata-via-indigo-on-dec-26-ahead-of": {
+    "firstSeen": "2026-12-25T13:33:41.512Z",
     "signature": "",
     "norm": 33.9
   },
-  "-ai-smarter-than-people-sam-altman-urges-tougher-government-": {
-    "firstSeen": "2026-12-25T05:48:08.055Z",
+  "macaulay-culkin-s-home-alone-beanie-sells-for-96-000-at-soth": {
+    "firstSeen": "2026-12-25T13:33:41.512Z",
     "signature": "",
     "norm": 33.9
   },
-  "-thought-of-killing-self-retiring-delhi-hc-judge-justice-kat": {
-    "firstSeen": "2026-12-25T05:48:08.055Z",
-    "signature": "",
-    "norm": 33.9
-  },
-  "cbi-brings-back-anil-agrawal-key-accused-in-mahadev-app-bett": {
-    "firstSeen": "2026-12-25T05:48:08.055Z",
+  "tennessee-shopper-finds-girl-s-name-in-8-peter-pan-book-trac": {
+    "firstSeen": "2026-12-25T13:33:41.512Z",
     "signature": "",
     "norm": 33.9
   }
