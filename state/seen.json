@@ -1,171 +1,91 @@
 {
-  "dk-shivakumar-s-warning-to-anganwadi-workers-call-off-strike": {
-    "firstSeen": "2026-12-25T13:33:41.512Z",
-    "signature": "chief minister|minister|protest|protest|war|warning",
-    "norm": 81.6
+  "red-alert-issued-for-heavy-snowfall-in-himachal-s-lahaul-spi": {
+    "firstSeen": "2026-12-25T19:44:46.034Z",
+    "signature": "alert|red alert|war|warning|weather",
+    "norm": 77
   },
-  "bengal-mine-blast-all-36-bodies-recovered-from-chinakuri-min": {
-    "firstSeen": "2026-12-25T13:33:41.512Z",
-    "signature": "blast|china|explosion|explosion|fear",
-    "norm": 77.8
-  },
-  "-why-are-you-silent-rahul-targets-pm-modi-after-bjp-leader-s": {
-    "firstSeen": "2026-12-25T13:33:41.512Z",
-    "signature": "bjp|modi|modi|war",
+  "four-car-occupants-burnt-to-death-after-rajasthan-roadways-b": {
+    "firstSeen": "2026-12-25T19:44:46.034Z",
+    "signature": "death|died|fire|fire",
     "norm": 70
   },
-  "odisha-consumer-panel-slaps-rs-1-3-lakh-liability-on-swiggy-": {
-    "firstSeen": "2026-12-25T13:33:41.512Z",
-    "signature": "fund|lakh|mp|war",
-    "norm": 69.6
+  "-dangerous-escalation-kuwait-condemns-drone-attack-from-iraq": {
+    "firstSeen": "2026-12-25T19:44:46.034Z",
+    "signature": "anger|attack|attack|drone",
+    "norm": 68.4
   },
-  "pac-asks-govt-to-submit-review-report-on-toll-framework-for-": {
-    "firstSeen": "2026-12-25T13:33:41.512Z",
-    "signature": "fund|mp|toll",
-    "norm": 65.6
+  "after-bengal-mine-blast-chinakuri-workers-stare-at-another-e": {
+    "firstSeen": "2026-12-25T19:44:46.034Z",
+    "signature": "blast|china|mp|star",
+    "norm": 66.7
   },
-  "global-realty-players-explore-2-billion-investments-for-200-": {
-    "firstSeen": "2026-12-25T13:33:41.512Z",
-    "signature": "bill|billion|hospital",
-    "norm": 65.6
+  "officials-from-various-districts-in-karnataka-camping-in-ben": {
+    "firstSeen": "2026-12-25T19:44:46.034Z",
+    "signature": "ipl|mp|war",
+    "norm": 66
   },
-  "several-feared-trapped-in-illegal-rat-hole-coal-mine-in-megh": {
-    "firstSeen": "2026-12-25T13:33:41.512Z",
-    "signature": "explosion|explosion|fear",
-    "norm": 64.9
+  "-sickos-trump-targets-illegal-immigrants-in-christmas-messag": {
+    "firstSeen": "2026-12-25T19:44:46.034Z",
+    "signature": "mp|trump|trump",
+    "norm": 59.7
   },
-  "drdo-successfully-completes-deep-dive-trials-of-indigenous-a": {
-    "firstSeen": "2026-12-25T13:33:41.512Z",
-    "signature": "defence|ipl|mp",
-    "norm": 61.4
-  },
-  "an-assembly-siege-what-triggered-the-protest-by-tribal-group": {
-    "firstSeen": "2026-12-25T13:33:41.512Z",
-    "signature": "mp|protest|protest",
-    "norm": 61.1
-  },
-  "south-carolina-family-tracks-down-mystery-christmas-gift-giv": {
-    "firstSeen": "2026-12-25T13:33:41.512Z",
-    "signature": "anger|grief|mystery|war",
-    "norm": 60.6
-  },
-  "several-feared-trapped-after-blast-at-illegal-rat-hole-coal-": {
-    "firstSeen": "2026-12-25T13:33:41.512Z",
-    "signature": "blast|fear",
-    "norm": 59.3
-  },
-  "search-for-missing-boy-continues-across-telangana-chhattisga": {
-    "firstSeen": "2026-12-25T13:33:41.512Z",
-    "signature": "mp|row",
+  "ap-dsc-2026-exams-to-be-held-at-103-centres-in-five-states-f": {
+    "firstSeen": "2026-12-25T19:44:46.034Z",
+    "signature": "exam|lakh",
     "norm": 57.1
   },
-  "24-heroin-consignments-2-cops-and-a-pakistan-linked-drug-syn": {
-    "firstSeen": "2026-12-25T13:33:41.512Z",
-    "signature": "border|drone|pakistan",
-    "norm": 56.4
-  },
-  "a-lakh-tourists-flock-to-manali-to-celebrate-white-christmas": {
-    "firstSeen": "2026-12-25T13:33:41.512Z",
-    "signature": "lakh|mp",
+  "energy-efficiency-services-limited-apepdcl-explore-two-batte": {
+    "firstSeen": "2026-12-25T19:44:46.034Z",
+    "signature": "diesel|mp",
     "norm": 55
   },
-  "spicejet-employees-write-to-centre-accuse-chairman-of-financ": {
-    "firstSeen": "2026-12-25T13:33:41.512Z",
-    "signature": "crore|mp",
-    "norm": 55
+  "4-burnt-to-death-as-rajasthan-roadways-bus-drags-car-hits-tr": {
+    "firstSeen": "2026-12-25T19:44:46.034Z",
+    "signature": "death|died",
+    "norm": 52.1
   },
-  "tncc-to-protest-in-thanjavur-against-mekedatu-project-on-dec": {
-    "firstSeen": "2026-12-25T13:33:41.512Z",
-    "signature": "protest|protest",
-    "norm": 54.2
-  },
-  "no-fresh-enumeration-for-panchayat-polls-in-karnataka-sec-to": {
-    "firstSeen": "2026-12-25T13:33:41.512Z",
-    "signature": "poll|vote",
+  "devotee-surge-at-tirumala-stretches-waiting-time-for-darshan": {
+    "firstSeen": "2026-12-25T19:44:46.034Z",
+    "signature": "mp|vote",
     "norm": 50.5
   },
-  "mohammed-shami-fills-form-8-to-register-as-voter-in-amroha-a": {
-    "firstSeen": "2026-12-25T13:33:41.512Z",
-    "signature": "poll|vote",
+  "union-minister-j-p-nadda-recalls-former-prime-minister-atal-": {
+    "firstSeen": "2026-12-25T19:44:46.034Z",
+    "signature": "minister|prime minister",
     "norm": 48.7
   },
-  "43-92-of-jawahar-lift-irrigation-scheme-completed-deputy-cm-": {
-    "firstSeen": "2026-12-25T13:33:41.512Z",
+  "jd-s-leader-h-d-kumaraswamy-accepts-karnataka-chief-minister": {
+    "firstSeen": "2026-12-25T19:44:46.034Z",
+    "signature": "chief minister|minister",
+    "norm": 48.7
+  },
+  "entrepreneurs-innovators-key-to-india-s-transformation-says-": {
+    "firstSeen": "2026-12-25T19:44:46.034Z",
+    "signature": "mp|president",
+    "norm": 48.7
+  },
+  "elon-musk-s-love-hate-relationship-with-nvidia-boss-jensen-h": {
+    "firstSeen": "2026-12-25T19:44:46.034Z",
+    "signature": "threat",
+    "norm": 46.3
+  },
+  "police-ci-among-seven-arrested-in-dacoity-case-in-vijayawada": {
+    "firstSeen": "2026-12-25T19:44:46.034Z",
     "signature": "mp",
-    "norm": 45.9
-  },
-  "man-held-for-sexually-assaulting-student-after-coming-to-vie": {
-    "firstSeen": "2026-12-25T13:33:41.512Z",
-    "signature": "mp",
-    "norm": 45.9
-  },
-  "bhumi-puja-performed-for-redevelopment-of-mrityunjayakunta-t": {
-    "firstSeen": "2026-12-25T13:33:41.512Z",
-    "signature": "mp",
-    "norm": 45.9
-  },
-  "man-enters-woman-s-bengaluru-home-to-ask-about-rent-then-att": {
-    "firstSeen": "2026-12-25T13:33:41.512Z",
-    "signature": "mp",
-    "norm": 45.9
-  },
-  "bengaluru-man-held-for-spreading-fake-news-of-pakistani-flag": {
-    "firstSeen": "2026-12-25T13:33:41.512Z",
-    "signature": "pakistan",
-    "norm": 45.9
-  },
-  "interstate-marijuana-transporter-held-with-9-6-kg-consignmen": {
-    "firstSeen": "2026-12-25T13:33:41.512Z",
-    "signature": "lakh",
-    "norm": 45.9
-  },
-  "anbumani-flays-t-n-govt-over-private-firm-shifting-52-474-cr": {
-    "firstSeen": "2026-12-25T13:33:41.512Z",
-    "signature": "crore",
     "norm": 44
   },
-  "all-36-bodies-recovered-from-chinakuri-mine-identified-hande": {
-    "firstSeen": "2026-12-25T13:33:41.512Z",
-    "signature": "china",
-    "norm": 44
-  },
-  "up-bride-cancels-wedding-after-being-denied-permission-to-we": {
-    "firstSeen": "2026-12-25T13:33:41.512Z",
-    "signature": "wedding",
-    "norm": 42.4
-  },
-  "san-diego-man-walking-dog-spots-county-s-first-confirmed-sea": {
-    "firstSeen": "2026-12-25T13:33:41.512Z",
-    "signature": "record",
-    "norm": 40.7
-  },
-  "hyderabad-students-communication-satellite-anantha-com-sat-l": {
-    "firstSeen": "2026-12-25T13:33:41.512Z",
-    "signature": "",
-    "norm": 36
-  },
-  "buildings-of-up-to-100-floors-will-be-permitted-in-bihar-cm-": {
-    "firstSeen": "2026-12-25T13:33:41.512Z",
-    "signature": "",
-    "norm": 36
-  },
-  "father-stole-daughter-hid-family-s-jewellery-heist-busted-in": {
-    "firstSeen": "2026-12-25T13:33:41.512Z",
+  "vtu-and-tata-technologies-sign-mou-to-establish-skill-centre": {
+    "firstSeen": "2026-12-25T19:44:46.034Z",
     "signature": "",
     "norm": 33.9
   },
-  "sheikh-hasina-to-reach-kolkata-via-indigo-on-dec-26-ahead-of": {
-    "firstSeen": "2026-12-25T13:33:41.512Z",
+  "cleaner-drags-woman-into-toilet-sexually-assaults-her-on-unc": {
+    "firstSeen": "2026-12-25T19:44:46.034Z",
     "signature": "",
     "norm": 33.9
   },
-  "macaulay-culkin-s-home-alone-beanie-sells-for-96-000-at-soth": {
-    "firstSeen": "2026-12-25T13:33:41.512Z",
-    "signature": "",
-    "norm": 33.9
-  },
-  "tennessee-shopper-finds-girl-s-name-in-8-peter-pan-book-trac": {
-    "firstSeen": "2026-12-25T13:33:41.512Z",
+  "india-seeks-bangladesh-nod-to-move-8-stranded-freight-trains": {
+    "firstSeen": "2026-12-25T19:44:46.034Z",
     "signature": "",
     "norm": 33.9
   }
