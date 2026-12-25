@@ -1,91 +1,41 @@
 {
-  "red-alert-issued-for-heavy-snowfall-in-himachal-s-lahaul-spi": {
-    "firstSeen": "2026-12-25T19:44:46.034Z",
-    "signature": "alert|red alert|war|warning|weather",
-    "norm": 77
+  "man-shot-dead-in-patna-probe-underway": {
+    "firstSeen": "2026-12-25T23:53:20.580Z",
+    "signature": "attack|attack|dead|dead",
+    "norm": 68
   },
-  "four-car-occupants-burnt-to-death-after-rajasthan-roadways-b": {
-    "firstSeen": "2026-12-25T19:44:46.034Z",
-    "signature": "death|died|fire|fire",
-    "norm": 70
+  "russian-missiles-target-kyiv-after-christmas-truce-ends": {
+    "firstSeen": "2026-12-25T23:53:20.580Z",
+    "signature": "explosion|explosion",
+    "norm": 52.4
   },
-  "-dangerous-escalation-kuwait-condemns-drone-attack-from-iraq": {
-    "firstSeen": "2026-12-25T19:44:46.034Z",
-    "signature": "anger|attack|attack|drone",
-    "norm": 68.4
+  "5-5-magnitude-earthquake-strikes-indonesia": {
+    "firstSeen": "2026-12-25T23:53:20.580Z",
+    "signature": "earthquake|earthquake",
+    "norm": 52.4
   },
-  "after-bengal-mine-blast-chinakuri-workers-stare-at-another-e": {
-    "firstSeen": "2026-12-25T19:44:46.034Z",
-    "signature": "blast|china|mp|star",
-    "norm": 66.7
-  },
-  "officials-from-various-districts-in-karnataka-camping-in-ben": {
-    "firstSeen": "2026-12-25T19:44:46.034Z",
-    "signature": "ipl|mp|war",
-    "norm": 66
-  },
-  "-sickos-trump-targets-illegal-immigrants-in-christmas-messag": {
-    "firstSeen": "2026-12-25T19:44:46.034Z",
-    "signature": "mp|trump|trump",
-    "norm": 59.7
-  },
-  "ap-dsc-2026-exams-to-be-held-at-103-centres-in-five-states-f": {
-    "firstSeen": "2026-12-25T19:44:46.034Z",
-    "signature": "exam|lakh",
-    "norm": 57.1
-  },
-  "energy-efficiency-services-limited-apepdcl-explore-two-batte": {
-    "firstSeen": "2026-12-25T19:44:46.034Z",
-    "signature": "diesel|mp",
-    "norm": 55
-  },
-  "4-burnt-to-death-as-rajasthan-roadways-bus-drags-car-hits-tr": {
-    "firstSeen": "2026-12-25T19:44:46.034Z",
-    "signature": "death|died",
-    "norm": 52.1
-  },
-  "devotee-surge-at-tirumala-stretches-waiting-time-for-darshan": {
-    "firstSeen": "2026-12-25T19:44:46.034Z",
-    "signature": "mp|vote",
-    "norm": 50.5
-  },
-  "union-minister-j-p-nadda-recalls-former-prime-minister-atal-": {
-    "firstSeen": "2026-12-25T19:44:46.034Z",
-    "signature": "minister|prime minister",
-    "norm": 48.7
-  },
-  "jd-s-leader-h-d-kumaraswamy-accepts-karnataka-chief-minister": {
-    "firstSeen": "2026-12-25T19:44:46.034Z",
-    "signature": "chief minister|minister",
-    "norm": 48.7
-  },
-  "entrepreneurs-innovators-key-to-india-s-transformation-says-": {
-    "firstSeen": "2026-12-25T19:44:46.034Z",
-    "signature": "mp|president",
-    "norm": 48.7
-  },
-  "elon-musk-s-love-hate-relationship-with-nvidia-boss-jensen-h": {
-    "firstSeen": "2026-12-25T19:44:46.034Z",
-    "signature": "threat",
+  "sheikh-hasina-set-to-return-on-dec-28-bangladesh-on-high-ale": {
+    "firstSeen": "2026-12-25T23:53:20.580Z",
+    "signature": "alert",
     "norm": 46.3
   },
-  "police-ci-among-seven-arrested-in-dacoity-case-in-vijayawada": {
-    "firstSeen": "2026-12-25T19:44:46.034Z",
-    "signature": "mp",
+  "amid-chinakuri-din-house-panel-flags-shortage-in-mine-safety": {
+    "firstSeen": "2026-12-25T23:53:20.580Z",
+    "signature": "china",
     "norm": 44
   },
-  "vtu-and-tata-technologies-sign-mou-to-establish-skill-centre": {
-    "firstSeen": "2026-12-25T19:44:46.034Z",
+  "new-jersey-woman-used-mother-s-180k-to-buy-home-court-uphold": {
+    "firstSeen": "2026-12-25T23:53:20.580Z",
+    "signature": "",
+    "norm": 36
+  },
+  "a-third-of-stubble-management-machines-defunct-centre-s-audi": {
+    "firstSeen": "2026-12-25T23:53:20.580Z",
     "signature": "",
     "norm": 33.9
   },
-  "cleaner-drags-woman-into-toilet-sexually-assaults-her-on-unc": {
-    "firstSeen": "2026-12-25T19:44:46.034Z",
-    "signature": "",
-    "norm": 33.9
-  },
-  "india-seeks-bangladesh-nod-to-move-8-stranded-freight-trains": {
-    "firstSeen": "2026-12-25T19:44:46.034Z",
+  "-no-offence-delhi-court-dismisses-plea-seeking-fir-against-n": {
+    "firstSeen": "2026-12-25T23:53:20.580Z",
     "signature": "",
     "norm": 33.9
   }
