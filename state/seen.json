@@ -1,66 +1,171 @@
 {
-  "tea-outing-turns-deadly-3-women-among-4-students-killed-as-f": {
-    "firstSeen": "2026-12-26T05:41:40.168Z",
-    "signature": "crash|crash|dead|dead|died|hospital|injured|killed|killed",
-    "norm": 84
+  "shah-rukh-khan-s-the-king-faces-protests-in-mp-over-fight-sc": {
+    "firstSeen": "2026-12-26T12:51:31.320Z",
+    "signature": "controversy|film|khan|mp|protest|protest",
+    "norm": 77.8
   },
-  "congress-slams-govt-over-lpg-cylinder-costs-asks-what-kind-o": {
-    "firstSeen": "2026-12-26T05:41:40.168Z",
-    "signature": "congress|inflation|slam|slams",
-    "norm": 70.6
+  "akhilesh-yadav-s-reservation-warning-sparks-up-showdown-rese": {
+    "firstSeen": "2026-12-26T12:51:31.320Z",
+    "signature": "bjp|controversy|mp|row|war|warning",
+    "norm": 77.4
   },
-  "3-killed-minor-girl-missing-as-avalanche-hits-j-k-s-bandipor": {
-    "firstSeen": "2026-12-26T05:41:40.168Z",
-    "signature": "ipo|killed|killed",
-    "norm": 66
+  "pm-modi-hails-bjp-shiromani-akali-dal-alliance-victory-in-ch": {
+    "firstSeen": "2026-12-26T12:51:31.320Z",
+    "signature": "alliance|bjp|election|election|minister|modi|modi|poll|prime minister|result|results|results",
+    "norm": 73.3
   },
-  "an-assembly-siege-what-triggered-the-protest-by-tribal-group": {
-    "firstSeen": "2026-12-26T05:41:40.168Z",
-    "signature": "mp|protest|protest",
-    "norm": 61.1
+  "-unfair-to-demand-psl-team-owner-says-pak-players-cannot-exp": {
+    "firstSeen": "2026-12-26T12:51:31.320Z",
+    "signature": "ipl|mp|pakistan|row",
+    "norm": 70
   },
-  "rain-likely-in-delhi-this-weekend-temperature-to-drop-by-7-d": {
-    "firstSeen": "2026-12-26T05:41:40.168Z",
-    "signature": "mp|war",
-    "norm": 55.4
+  "lockbit-3-0-ransomware-attack-cripples-bescom-s-solar-roofto": {
+    "firstSeen": "2026-12-26T12:51:31.320Z",
+    "signature": "attack|attack|cry|war",
+    "norm": 65.5
   },
-  "-don-t-provoke-us-owaisi-s-aimim-warns-congress-after-gaddar": {
-    "firstSeen": "2026-12-26T05:41:40.168Z",
-    "signature": "congress|war",
-    "norm": 55.4
+  "-punjab-is-now-loading-what-bjp-sad-alliance-s-chandigarh-ci": {
+    "firstSeen": "2026-12-26T12:51:31.320Z",
+    "signature": "aap|alliance|bjp|election|election|poll",
+    "norm": 65.1
   },
-  "rajasthan-govt-websites-remain-down-amid-suspected-ransomwar": {
-    "firstSeen": "2026-12-26T05:41:40.168Z",
-    "signature": "threat|war",
+  "-confident-govt-doesn-t-fear-political-competition-hasina-s-": {
+    "firstSeen": "2026-12-26T12:51:31.320Z",
+    "signature": "fear|minister|mp|prime minister",
+    "norm": 63.5
+  },
+  "kashmir-snowfall-live-portion-of-4th-tawi-bridge-caves-in-ja": {
+    "firstSeen": "2026-12-26T12:51:31.320Z",
+    "signature": "dead|dead",
+    "norm": 59.3
+  },
+  "shivamogga-woman-s-death-in-manipal-hospital-suspected-to-be": {
+    "firstSeen": "2026-12-26T12:51:31.320Z",
+    "signature": "death|hospital",
+    "norm": 57.6
+  },
+  "ipa-opposes-data-exclusivity-warns-of-delays-in-affordable-g": {
+    "firstSeen": "2026-12-26T12:51:31.320Z",
+    "signature": "alliance|war",
+    "norm": 57.1
+  },
+  "kashmir-teacher-helps-nomadic-children-stay-in-school-wins-n": {
+    "firstSeen": "2026-12-26T12:51:31.320Z",
+    "signature": "minister|war",
+    "norm": 57.1
+  },
+  "raj-thackeray-targeted-bhagwat-to-get-anti-hindu-certificate": {
+    "firstSeen": "2026-12-26T12:51:31.320Z",
+    "signature": "bjp|congress|fan",
+    "norm": 56.1
+  },
+  "naveen-patnaik-accuses-bjp-of-compromising-odisha-s-interest": {
+    "firstSeen": "2026-12-26T12:51:31.320Z",
+    "signature": "bjp|chief minister|minister|mp",
+    "norm": 53.9
+  },
+  "spicejet-employees-write-to-centre-accuse-chairman-of-financ": {
+    "firstSeen": "2026-12-26T12:51:31.320Z",
+    "signature": "crore|mp",
+    "norm": 53.2
+  },
+  "manusmriti-burnt-at-bidar-protest-speakers-call-for-action-a": {
+    "firstSeen": "2026-12-26T12:51:31.320Z",
+    "signature": "protest|protest",
+    "norm": 52.4
+  },
+  "-death-warrant-doesn-t-frighten-me-sheikh-hasina-on-banglade": {
+    "firstSeen": "2026-12-26T12:51:31.320Z",
+    "signature": "death|war",
     "norm": 52.1
   },
-  "snowfall-disrupts-air-traffic-at-srinagar-airport-for-second": {
-    "firstSeen": "2026-12-26T05:41:40.168Z",
-    "signature": "weather",
+  "-no-intention-of-leaving-country-spicejet-defends-its-chairm": {
+    "firstSeen": "2026-12-26T12:51:31.320Z",
+    "signature": "crore|fund",
+    "norm": 50.5
+  },
+  "keralam-govt-extends-darshan-hours-in-sabarimala-announces-s": {
+    "firstSeen": "2026-12-26T12:51:31.320Z",
+    "signature": "minister|vote",
+    "norm": 48.7
+  },
+  "don-t-dismantle-kerala-infrastructure-investment-fund-board-": {
+    "firstSeen": "2026-12-26T12:51:31.320Z",
+    "signature": "budget|fund",
+    "norm": 48.7
+  },
+  "vijay-in-2026-from-superstar-to-cm-is-the-vijay-wave-losing-": {
+    "firstSeen": "2026-12-26T12:51:31.320Z",
+    "signature": "actor|star|superstar",
+    "norm": 48.3
+  },
+  "from-seven-islands-to-skyscrapers-the-shrinking-world-of-kol": {
+    "firstSeen": "2026-12-26T12:51:31.320Z",
+    "signature": "threat",
     "norm": 48.2
   },
-  "skyroot-aerospace-plans-its-largest-campus-in-tirupati-to-bo": {
-    "firstSeen": "2026-12-26T05:41:40.168Z",
+  "us-dad-gave-boy-a-christmas-gift-after-losing-son-they-reuni": {
+    "firstSeen": "2026-12-26T12:51:31.320Z",
+    "signature": "war",
+    "norm": 48.2
+  },
+  "meghalaya-sends-teams-to-assam-to-verify-reports-of-bodies-a": {
+    "firstSeen": "2026-12-26T12:51:31.320Z",
+    "signature": "blast",
+    "norm": 48.2
+  },
+  "coimbatore-murder-case-severed-head-of-it-employee-retrieved": {
+    "firstSeen": "2026-12-26T12:51:31.320Z",
     "signature": "mp",
     "norm": 45.9
   },
-  "twenty-three-juvenile-inmates-escape-from-observation-home-i": {
-    "firstSeen": "2026-12-26T05:41:40.168Z",
+  "tirupati-model-system-required-in-sabarimala-says-k-c-venugo": {
+    "firstSeen": "2026-12-26T12:51:31.320Z",
+    "signature": "mp",
+    "norm": 45.9
+  },
+  "andhra-pradesh-to-provide-20-000-aid-to-poor-families-under-": {
+    "firstSeen": "2026-12-26T12:51:31.320Z",
+    "signature": "mp",
+    "norm": 44
+  },
+  "severed-head-of-24-year-old-techie-found-in-coimbatore-lake-": {
+    "firstSeen": "2026-12-26T12:51:31.320Z",
+    "signature": "mp",
+    "norm": 44
+  },
+  "churchill-s-half-smoked-cigar-found-in-shoebox-in-twickenham": {
+    "firstSeen": "2026-12-26T12:51:31.320Z",
+    "signature": "smoke",
+    "norm": 42.7
+  },
+  "day-after-coimbatore-techie-beheading-accused-boyfriend-arre": {
+    "firstSeen": "2026-12-26T12:51:31.320Z",
     "signature": "",
     "norm": 36
   },
-  "aft-denies-bail-to-iaf-officer-accused-of-feigning-headache-": {
-    "firstSeen": "2026-12-26T05:41:40.168Z",
+  "3-days-after-coimbatore-techie-s-beheading-her-head-found-in": {
+    "firstSeen": "2026-12-26T12:51:31.320Z",
     "signature": "",
     "norm": 36
   },
-  "fda-opens-inquiry-into-officer-after-petition-says-he-ate-at": {
-    "firstSeen": "2026-12-26T05:41:40.168Z",
+  "double-murder-in-bailhongal-two-history-sheeters-taken-into-": {
+    "firstSeen": "2026-12-26T12:51:31.320Z",
+    "signature": "",
+    "norm": 36
+  },
+  "mother-s-call-boyfriend-s-chilling-confession-severed-head-c": {
+    "firstSeen": "2026-12-26T12:51:31.320Z",
+    "signature": "",
+    "norm": 36
+  },
+  "special-court-in-raipur-grants-cbi-10-day-custody-of-accused": {
+    "firstSeen": "2026-12-26T12:51:31.320Z",
     "signature": "",
     "norm": 33.9
   },
-  "woman-alleges-rape-by-bus-conductor-on-delhi-hardoi-journey-": {
-    "firstSeen": "2026-12-26T05:41:40.168Z",
+  "andhra-pradesh-constitutes-panels-to-strengthen-critical-min": {
+    "firstSeen": "2026-12-26T12:51:31.320Z",
     "signature": "",
     "norm": 33.9
   }
