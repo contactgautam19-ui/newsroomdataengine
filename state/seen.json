@@ -1,41 +1,66 @@
 {
-  "man-shot-dead-in-patna-probe-underway": {
-    "firstSeen": "2026-12-25T23:53:20.580Z",
-    "signature": "attack|attack|dead|dead",
-    "norm": 68
+  "tea-outing-turns-deadly-3-women-among-4-students-killed-as-f": {
+    "firstSeen": "2026-12-26T05:41:40.168Z",
+    "signature": "crash|crash|dead|dead|died|hospital|injured|killed|killed",
+    "norm": 84
   },
-  "russian-missiles-target-kyiv-after-christmas-truce-ends": {
-    "firstSeen": "2026-12-25T23:53:20.580Z",
-    "signature": "explosion|explosion",
-    "norm": 52.4
+  "congress-slams-govt-over-lpg-cylinder-costs-asks-what-kind-o": {
+    "firstSeen": "2026-12-26T05:41:40.168Z",
+    "signature": "congress|inflation|slam|slams",
+    "norm": 70.6
   },
-  "5-5-magnitude-earthquake-strikes-indonesia": {
-    "firstSeen": "2026-12-25T23:53:20.580Z",
-    "signature": "earthquake|earthquake",
-    "norm": 52.4
+  "3-killed-minor-girl-missing-as-avalanche-hits-j-k-s-bandipor": {
+    "firstSeen": "2026-12-26T05:41:40.168Z",
+    "signature": "ipo|killed|killed",
+    "norm": 66
   },
-  "sheikh-hasina-set-to-return-on-dec-28-bangladesh-on-high-ale": {
-    "firstSeen": "2026-12-25T23:53:20.580Z",
-    "signature": "alert",
-    "norm": 46.3
+  "an-assembly-siege-what-triggered-the-protest-by-tribal-group": {
+    "firstSeen": "2026-12-26T05:41:40.168Z",
+    "signature": "mp|protest|protest",
+    "norm": 61.1
   },
-  "amid-chinakuri-din-house-panel-flags-shortage-in-mine-safety": {
-    "firstSeen": "2026-12-25T23:53:20.580Z",
-    "signature": "china",
-    "norm": 44
+  "rain-likely-in-delhi-this-weekend-temperature-to-drop-by-7-d": {
+    "firstSeen": "2026-12-26T05:41:40.168Z",
+    "signature": "mp|war",
+    "norm": 55.4
   },
-  "new-jersey-woman-used-mother-s-180k-to-buy-home-court-uphold": {
-    "firstSeen": "2026-12-25T23:53:20.580Z",
+  "-don-t-provoke-us-owaisi-s-aimim-warns-congress-after-gaddar": {
+    "firstSeen": "2026-12-26T05:41:40.168Z",
+    "signature": "congress|war",
+    "norm": 55.4
+  },
+  "rajasthan-govt-websites-remain-down-amid-suspected-ransomwar": {
+    "firstSeen": "2026-12-26T05:41:40.168Z",
+    "signature": "threat|war",
+    "norm": 52.1
+  },
+  "snowfall-disrupts-air-traffic-at-srinagar-airport-for-second": {
+    "firstSeen": "2026-12-26T05:41:40.168Z",
+    "signature": "weather",
+    "norm": 48.2
+  },
+  "skyroot-aerospace-plans-its-largest-campus-in-tirupati-to-bo": {
+    "firstSeen": "2026-12-26T05:41:40.168Z",
+    "signature": "mp",
+    "norm": 45.9
+  },
+  "twenty-three-juvenile-inmates-escape-from-observation-home-i": {
+    "firstSeen": "2026-12-26T05:41:40.168Z",
     "signature": "",
     "norm": 36
   },
-  "a-third-of-stubble-management-machines-defunct-centre-s-audi": {
-    "firstSeen": "2026-12-25T23:53:20.580Z",
+  "aft-denies-bail-to-iaf-officer-accused-of-feigning-headache-": {
+    "firstSeen": "2026-12-26T05:41:40.168Z",
+    "signature": "",
+    "norm": 36
+  },
+  "fda-opens-inquiry-into-officer-after-petition-says-he-ate-at": {
+    "firstSeen": "2026-12-26T05:41:40.168Z",
     "signature": "",
     "norm": 33.9
   },
-  "-no-offence-delhi-court-dismisses-plea-seeking-fir-against-n": {
-    "firstSeen": "2026-12-25T23:53:20.580Z",
+  "woman-alleges-rape-by-bus-conductor-on-delhi-hardoi-journey-": {
+    "firstSeen": "2026-12-26T05:41:40.168Z",
     "signature": "",
     "norm": 33.9
   }
