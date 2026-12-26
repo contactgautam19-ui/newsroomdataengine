@@ -2,96 +2,301 @@
   "1-lakh-killed-on-roads-3-220-lost-to-weather-in-2026-how-ind": {
     "firstSeen": "2026-12-26T18:00:05.669Z",
     "signature": "dead|dead|disaster|killed|killed|lakh|weather",
-    "norm": 89.2
+    "norm": 79.5
   },
-  "pennsylvania-family-gives-250k-to-help-47-hospital-staff-rep": {
-    "firstSeen": "2026-12-26T18:00:05.669Z",
-    "signature": "bill|fan|hospital|trauma",
-    "norm": 74.2
+  "chandigarh-done-punjab-next-what-bjp-s-win-in-capital-says-a": {
+    "firstSeen": "2026-12-26T21:41:25.293Z",
+    "signature": "aap|bjp|crash|crash|poll|vote|war",
+    "norm": 75.8
   },
-  "karnataka-anganwadi-workers-call-off-protest-after-govt-agre": {
-    "firstSeen": "2026-12-26T18:00:05.669Z",
-    "signature": "budget|chief minister|minister|protest|protest",
-    "norm": 73.3
+  "avalanches-landslides-ravage-j-amp-k-4-tourists-among-9-dead": {
+    "firstSeen": "2026-12-26T21:41:25.293Z",
+    "signature": "dead|dead|landslide|mp",
+    "norm": 71
   },
-  "up-elections-2027-the-women-voter-factor-can-welfare-schemes": {
-    "firstSeen": "2026-12-26T18:00:05.669Z",
-    "signature": "actor|bjp|chief minister|election|election|minister|vote|yogi",
-    "norm": 70.4
+  "2-women-killed-by-missile-debris-in-saudi-arabia-amid-houthi": {
+    "firstSeen": "2026-12-26T21:41:25.293Z",
+    "signature": "attack|attack|dead|dead|killed|killed",
+    "norm": 64.1
+  },
+  "driver-rubel-sheikh-s-death-in-police-encounter-in-bengal-sp": {
+    "firstSeen": "2026-12-26T21:41:25.293Z",
+    "signature": "accident|backlash|death|protest|protest|row",
+    "norm": 63.2
   },
   "eight-killed-in-avalanches-rockfall-in-kashmir-ladakh": {
     "firstSeen": "2026-12-26T18:00:05.669Z",
     "signature": "ipl|killed|killed",
-    "norm": 69.6
+    "norm": 58.9
   },
   "kothari-scripts-history-becomes-only-2nd-indian-to-complete-": {
     "firstSeen": "2026-12-26T18:00:05.669Z",
     "signature": "bill|death|mp|row|slam",
-    "norm": 67.5
+    "norm": 58.3
+  },
+  "man-daughter-drown-in-wayanad-river": {
+    "firstSeen": "2026-12-26T21:41:25.293Z",
+    "signature": "drown|row",
+    "norm": 57.6
+  },
+  "over-120-rajasthan-government-websites-shut-over-cyberattack": {
+    "firstSeen": "2026-12-26T21:41:25.293Z",
+    "signature": "attack|attack|threat|war",
+    "norm": 56.2
+  },
+  "american-couple-held-in-jaipur-for-shooting-sexually-explici": {
+    "firstSeen": "2026-12-26T21:41:25.293Z",
+    "signature": "mp|shooting|video",
+    "norm": 55.5
+  },
+  "us-man-escapes-from-police-van-in-tamil-nadu-caught-after-dr": {
+    "firstSeen": "2026-12-26T21:41:25.293Z",
+    "signature": "drone|petrol|petrol",
+    "norm": 55.5
   },
   "3-university-students-among-4-killed-in-bhopal-after-suv-hit": {
     "firstSeen": "2026-12-26T18:00:05.669Z",
     "signature": "khan|killed|killed",
-    "norm": 66.3
+    "norm": 55.3
+  },
+  "several-rajasthan-govt-websites-remain-inoperative-for-third": {
+    "firstSeen": "2026-12-26T21:41:25.293Z",
+    "signature": "mp|threat|war",
+    "norm": 55.2
+  },
+  "-killed-my-family-florida-man-s-chilling-confession-after-st": {
+    "firstSeen": "2026-12-26T21:41:25.293Z",
+    "signature": "killed|killed",
+    "norm": 55
+  },
+  "meeseva-records-over-2-69-crore-transactions-in-state-in-202": {
+    "firstSeen": "2026-12-26T21:41:25.293Z",
+    "signature": "crore|minister|mp|record",
+    "norm": 53.8
+  },
+  "samajwadi-party-announces-3-candidates-for-up-legislative-co": {
+    "firstSeen": "2026-12-26T21:41:25.293Z",
+    "signature": "bjp|coalition|election|election|poll",
+    "norm": 53.4
+  },
+  "naidu-asks-officials-to-remain-alert-as-pilgrim-footfalls-ri": {
+    "firstSeen": "2026-12-26T21:41:25.293Z",
+    "signature": "alert|chief minister|minister|mp|vote",
+    "norm": 53.4
   },
   "goa-assembly-elections-2027-congress-releases-first-list-of-": {
     "firstSeen": "2026-12-26T18:00:05.669Z",
     "signature": "congress|election|election|mla|poll",
-    "norm": 62.9
+    "norm": 53.4
   },
-  "tribal-department-s-name-to-be-unchanged-reservation-to-cont": {
-    "firstSeen": "2026-12-26T18:00:05.669Z",
-    "signature": "minister|protest|protest",
-    "norm": 61.1
+  "bjp-reads-chandigarh-verdict-as-precursor-to-punjab-poll-win": {
+    "firstSeen": "2026-12-26T21:41:25.293Z",
+    "signature": "bjp|poll|verdict",
+    "norm": 52.7
+  },
+  "mexico-seizes-1-200-kg-of-cocaine-floating-in-bundles-in-pac": {
+    "firstSeen": "2026-12-26T21:41:25.293Z",
+    "signature": "mp|president|trump|trump",
+    "norm": 52.3
+  },
+  "indian-banks-hit-by-fresh-cyberattacks-here-s-how-to-protect": {
+    "firstSeen": "2026-12-26T21:41:25.293Z",
+    "signature": "attack|attack",
+    "norm": 51.8
+  },
+  "newborn-among-22-stranded-persons-rescued-in-j-k-s-udhampur": {
+    "firstSeen": "2026-12-26T21:41:25.293Z",
+    "signature": "mp|rescue|rescue",
+    "norm": 51.5
+  },
+  "kanpur-bride-walks-out-of-mass-wedding-after-row-over-wearin": {
+    "firstSeen": "2026-12-26T21:41:25.293Z",
+    "signature": "controversy|row|wedding",
+    "norm": 49.7
+  },
+  "baseball-player-borrowed-babe-ruth-s-cap-in-1934-it-now-sell": {
+    "firstSeen": "2026-12-26T21:41:25.293Z",
+    "signature": "death|row",
+    "norm": 49.4
   },
   "indian-origin-teen-found-dead-in-new-york-after-relationship": {
     "firstSeen": "2026-12-26T18:00:05.669Z",
     "signature": "dead|dead",
-    "norm": 57.6
+    "norm": 47.7
+  },
+  "snow-heavy-rain-disrupt-travel-in-srinagar-40-flights-16-tra": {
+    "firstSeen": "2026-12-26T21:41:25.293Z",
+    "signature": "heavy rain|weather",
+    "norm": 47.7
+  },
+  "bengal-village-erupts-in-protest-over-driver-s-encounter-kil": {
+    "firstSeen": "2026-12-26T21:41:25.293Z",
+    "signature": "protest|protest",
+    "norm": 46.5
+  },
+  "assam-police-arrest-key-suspect-in-kolkata-in-rs-2-500-crore": {
+    "firstSeen": "2026-12-26T21:41:25.293Z",
+    "signature": "crore|fraud",
+    "norm": 45.4
+  },
+  "srkrec-team-bags-four-awards-at-national-go-kart-championshi": {
+    "firstSeen": "2026-12-26T21:41:25.293Z",
+    "signature": "mp|war",
+    "norm": 45.4
+  },
+  "customs-seize-gold-worth-65-59-lakh-from-two-passengers-at-t": {
+    "firstSeen": "2026-12-26T21:41:25.293Z",
+    "signature": "gold|lakh",
+    "norm": 45.4
+  },
+  "ranga-reddy-district-wins-gold-at-state-senior-baseball-cham": {
+    "firstSeen": "2026-12-26T21:41:25.293Z",
+    "signature": "gold|mp",
+    "norm": 45.4
+  },
+  "karnataka-united-on-all-irrigation-projects-including-mekeda": {
+    "firstSeen": "2026-12-26T21:41:25.293Z",
+    "signature": "chief minister|minister|mp",
+    "norm": 44.9
+  },
+  "ukraine-zelenskyy-warns-of-large-russian-strikes-before-new-": {
+    "firstSeen": "2026-12-26T21:41:25.293Z",
+    "signature": "war",
+    "norm": 43.5
+  },
+  "ht-interview-congress-poll-promises-will-have-legal-backing-": {
+    "firstSeen": "2026-12-26T21:41:25.293Z",
+    "signature": "aap|alliance|bjp|congress|poll|ruling",
+    "norm": 42.7
   },
   "lalu-prasad-did-not-send-notice-to-rjd-mps-for-cross-voting-": {
     "firstSeen": "2026-12-26T18:00:05.669Z",
     "signature": "alliance|congress|mp|president",
-    "norm": 53.9
+    "norm": 41.8
+  },
+  "uk-woman-sexually-harassed-in-kerala-s-kollam-2-men-charged": {
+    "firstSeen": "2026-12-26T21:41:25.293Z",
+    "signature": "instagram|mp",
+    "norm": 41.4
+  },
+  "no-bail-for-air-force-officer-jailed-for-disobeying-orders-d": {
+    "firstSeen": "2026-12-26T21:41:25.293Z",
+    "signature": "air force",
+    "norm": 41
+  },
+  "zelensky-warns-of-possible-massive-russian-strikes-before-ne": {
+    "firstSeen": "2026-12-26T21:41:25.293Z",
+    "signature": "war",
+    "norm": 40.1
+  },
+  "motherhood-inspired-woman-29-to-quit-corporate-job-and-open-": {
+    "firstSeen": "2026-12-26T21:41:25.293Z",
+    "signature": "star",
+    "norm": 39.4
+  },
+  "margi-madhu-s-60th-birthday-celebrated-with-day-long-cultura": {
+    "firstSeen": "2026-12-26T21:41:25.293Z",
+    "signature": "film",
+    "norm": 39.4
+  },
+  "veteran-congress-leader-v-s-vijayaraghavan-passes-away": {
+    "firstSeen": "2026-12-26T21:41:25.293Z",
+    "signature": "congress|lok sabha",
+    "norm": 38
   },
   "congress-says-decision-on-rjd-alliance-will-be-taken-at-indi": {
     "firstSeen": "2026-12-26T18:00:05.669Z",
     "signature": "alliance|congress",
-    "norm": 48.7
-  },
-  "congress-announces-first-list-of-11-candidates-for-2027-goa-": {
-    "firstSeen": "2026-12-26T18:00:05.669Z",
-    "signature": "congress|poll",
-    "norm": 48.7
-  },
-  "centre-proposes-separate-regulatory-framework-safety-oversig": {
-    "firstSeen": "2026-12-26T18:00:05.669Z",
-    "signature": "bill|mp",
-    "norm": 48.7
+    "norm": 38
   },
   "amritsar-court-allows-jailed-mp-amritpal-to-attend-parliamen": {
     "firstSeen": "2026-12-26T18:00:05.669Z",
     "signature": "mp|parliament",
-    "norm": 48.7
+    "norm": 38
+  },
+  "tvk-s-new-office-bearers-list-features-deceased-leader-and-a": {
+    "firstSeen": "2026-12-26T21:41:25.293Z",
+    "signature": "mla",
+    "norm": 37.5
   },
   "jarange-hints-at-mumbai-agitation-says-his-fight-is-for-mara": {
     "firstSeen": "2026-12-26T18:00:05.669Z",
     "signature": "maharashtra",
-    "norm": 48.2
+    "norm": 35.5
+  },
+  "fresh-avalanche-hits-j-k-s-gurez-several-feared-trapped": {
+    "firstSeen": "2026-12-26T21:41:25.293Z",
+    "signature": "fear",
+    "norm": 35.5
+  },
+  "gippy-grewal-investment-case-aus-link-unearthed-during-punja": {
+    "firstSeen": "2026-12-26T21:41:25.293Z",
+    "signature": "",
+    "norm": 33.9
   },
   "rs-3-000-monthly-hike-for-j-k-spos-27-666-personnel-benefit-": {
     "firstSeen": "2026-12-26T18:00:05.669Z",
     "signature": "amit shah",
-    "norm": 44
+    "norm": 32.8
   },
-  "rats-taught-to-drive-tiny-cars-reveal-how-surroundings-can-s": {
-    "firstSeen": "2026-12-26T18:00:05.669Z",
+  "biker-gropes-woman-during-morning-walk-in-bengaluru": {
+    "firstSeen": "2026-12-26T21:41:25.293Z",
+    "signature": "cctv|footage",
+    "norm": 32.8
+  },
+  "american-ginseng-leaves-shrank-35-over-195-years-harvesting-": {
+    "firstSeen": "2026-12-26T21:41:25.293Z",
     "signature": "",
-    "norm": 33.9
+    "norm": 30.7
+  },
+  "rare-newspaper-archives-to-go-online-by-ugadi": {
+    "firstSeen": "2026-12-26T21:41:25.293Z",
+    "signature": "",
+    "norm": 30.7
+  },
+  "delhi-hc-backs-nhai-ban-on-roadway-solutions-over-false-work": {
+    "firstSeen": "2026-12-26T21:41:25.293Z",
+    "signature": "",
+    "norm": 30.7
+  },
+  "thambi-durai-proposes-a-dam-at-hogenakkal-instead-of-mekedat": {
+    "firstSeen": "2026-12-26T21:41:25.293Z",
+    "signature": "",
+    "norm": 26.7
+  },
+  "-will-you-kill-me-coimbatore-techie-s-last-text-before-boyfr": {
+    "firstSeen": "2026-12-26T21:41:25.293Z",
+    "signature": "",
+    "norm": 21.2
+  },
+  "gurugram-cabbie-steals-rs-4-000-from-foreign-woman-s-purse-a": {
+    "firstSeen": "2026-12-26T21:41:25.293Z",
+    "signature": "",
+    "norm": 21.2
+  },
+  "14-member-gang-arrested-400-kg-ganja-seized-in-polavaram-dis": {
+    "firstSeen": "2026-12-26T21:41:25.293Z",
+    "signature": "",
+    "norm": 21.2
+  },
+  "missile-debris-kills-two-women-in-riyadh-as-yemen-fighting-i": {
+    "firstSeen": "2026-12-26T21:41:25.293Z",
+    "signature": "",
+    "norm": 21.2
+  },
+  "us-couple-in-jaipur-ran-child-porn-racket-lured-victims-with": {
+    "firstSeen": "2026-12-26T21:41:25.293Z",
+    "signature": "",
+    "norm": 21.2
   },
   "will-stalin-hold-aloft-constitution-copy-like-rahul-asks-thi": {
     "firstSeen": "2026-12-26T18:00:05.669Z",
     "signature": "",
-    "norm": 33.9
+    "norm": 21.2
+  },
+  "india-japan-agreed-on-indigenous-bullet-trains-open-signalli": {
+    "firstSeen": "2026-12-26T21:41:25.293Z",
+    "signature": "",
+    "norm": 21.2
   }
 }
