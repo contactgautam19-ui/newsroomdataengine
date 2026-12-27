@@ -1,52 +1,122 @@
 {
-  "bihar-farmer-tried-growing-strawberries-now-reports-rs-10-la": {
-    "firstSeen": "2026-12-27T01:24:58.907Z",
-    "signature": "lakh|maharashtra|row|star",
-    "norm": 72.7
+  "5-km-chase-repeated-ramming-crash-cctv-reveals-how-delhi-man": {
+    "firstSeen": "2026-12-27T08:41:59.208Z",
+    "signature": "cctv|crash|crash|footage|killed|killed|mp|sharma|war",
+    "norm": 98.3
   },
-  "us-iran-war-live-updates-srael-s-latest-anti-government-prot": {
-    "firstSeen": "2026-12-27T01:24:58.907Z",
-    "signature": "iran|protest|protest|war",
+  "-one-voter-multiple-elections-congress-slams-bjp-eci-collusi": {
+    "firstSeen": "2026-12-27T08:41:59.208Z",
+    "signature": "bjp|congress|election|election|ipl|mp|opposition|slam|slams|vote",
+    "norm": 84.8
+  },
+  "parliamentary-panel-warns-about-dgms-staff-shortage-two-week": {
+    "firstSeen": "2026-12-27T08:41:59.208Z",
+    "signature": "blast|china|killed|killed|parliament|war",
+    "norm": 79.8
+  },
+  "weather-alert-thunderstorms-likely-in-punjab-dense-fog-warni": {
+    "firstSeen": "2026-12-27T08:41:59.208Z",
+    "signature": "alert|storm|war|warning|weather",
+    "norm": 75.4
+  },
+  "mohammed-shami-s-political-innings-cricketer-meets-jayant-ch": {
+    "firstSeen": "2026-12-27T08:41:59.208Z",
+    "signature": "cricket|cricketer|minister|row",
+    "norm": 74.2
+  },
+  "meghalaya-cm-directs-officials-to-identify-those-behind-coal": {
+    "firstSeen": "2026-12-27T08:41:59.208Z",
+    "signature": "blast|death|disaster|rescue|rescue|toll",
+    "norm": 73.7
+  },
+  "virat-kohli-speaks-out-after-fans-crowd-family-car-calls-for": {
+    "firstSeen": "2026-12-27T08:41:59.208Z",
+    "signature": "crowd|fan|kohli|rbi|row|sharma",
+    "norm": 73
+  },
+  "nine-dead-as-relentless-snowfall-and-heavy-rains-batter-jamm": {
+    "firstSeen": "2026-12-27T08:41:59.208Z",
+    "signature": "dead|dead|heavy rain|weather",
+    "norm": 73
+  },
+  "pune-pub-firing-suspect-held-within-4-hours-after-exchange-o": {
+    "firstSeen": "2026-12-27T08:41:59.208Z",
+    "signature": "fear|fire|fire|shooting",
     "norm": 70
   },
-  "-ancient-india-knew-about-global-warming-education-minister-": {
-    "firstSeen": "2026-12-27T01:24:58.907Z",
-    "signature": "minister|policy|war",
-    "norm": 61.4
+  "three-vehicles-in-uma-bharti-s-convoy-collide-in-m-p-s-raise": {
+    "firstSeen": "2026-12-27T08:41:59.208Z",
+    "signature": "bjp|injured|maharashtra",
+    "norm": 67.6
   },
-  "shafali-verma-shines-as-india-defeat-south-africa-by-five-wi": {
-    "firstSeen": "2026-12-27T01:24:58.907Z",
-    "signature": "collapse|collapse|collapse",
-    "norm": 60
+  "stock-market-outlook-crude-oil-fii-flows-iip-data-among-key-": {
+    "firstSeen": "2026-12-27T08:41:59.208Z",
+    "signature": "fund|investor|price|prices|row|rupee|stock market",
+    "norm": 65.3
   },
-  "easy-loans-endless-debt-for-odisha-women": {
-    "firstSeen": "2026-12-27T01:24:58.907Z",
-    "signature": "ipl|row",
-    "norm": 59.3
+  "-crosses-a-line-kohli-slams-fans-for-mobbing-car-with-childr": {
+    "firstSeen": "2026-12-27T08:41:59.208Z",
+    "signature": "captain|fan|kohli|slam|slams",
+    "norm": 64.6
   },
-  "bus-carrying-51-students-from-telangana-overturns-in-a-p-s-e": {
-    "firstSeen": "2026-12-27T01:24:58.907Z",
-    "signature": "hospital|injured",
-    "norm": 53.9
+  "-economy-has-performed-exceedingly-well-top-quotes-from-pm-m": {
+    "firstSeen": "2026-12-27T08:41:59.208Z",
+    "signature": "economy|modi|modi",
+    "norm": 63.9
   },
-  "-talks-moving-in-right-direction-up-congress-in-charge-says-": {
-    "firstSeen": "2026-12-27T01:24:58.907Z",
-    "signature": "congress",
-    "norm": 45.9
+  "king-box-office-collection-day-3-live-updates-shah-rukh-khan": {
+    "firstSeen": "2026-12-27T08:41:59.208Z",
+    "signature": "box office|crore|fan|film|khan",
+    "norm": 59.8
   },
-  "bsf-tightens-security-at-petrapole-border-amid-sheikh-hasina": {
-    "firstSeen": "2026-12-27T01:24:58.907Z",
-    "signature": "border",
-    "norm": 45.9
+  "vaishno-devi-yatra-suspended-for-third-day-due-to-inclement-": {
+    "firstSeen": "2026-12-27T08:41:59.208Z",
+    "signature": "mp|vote|weather",
+    "norm": 59.7
   },
-  "indian-origin-virginia-teen-builds-ai-volunteering-tool-wins": {
-    "firstSeen": "2026-12-27T01:24:58.907Z",
-    "signature": "congress",
+  "chhattisgarh-panel-discusses-tribal-demands-assures-pesa-com": {
+    "firstSeen": "2026-12-27T08:41:59.208Z",
+    "signature": "acquisition|minister|mp",
+    "norm": 57.6
+  },
+  "why-is-india-s-gukesh-not-playing-at-world-rapid-and-blitz-c": {
+    "firstSeen": "2026-12-27T08:41:59.208Z",
+    "signature": "mp|toll",
+    "norm": 55.4
+  },
+  "-buy-1-voter-use-them-in-2-states-rahul-alleges-bjp-s-new-vo": {
+    "firstSeen": "2026-12-27T08:41:59.208Z",
+    "signature": "bjp|vote",
+    "norm": 50.5
+  },
+  "-would-have-provided-security-dk-shivakumar-says-virat-kohli": {
+    "firstSeen": "2026-12-27T08:41:59.208Z",
+    "signature": "fan|kohli",
+    "norm": 48.2
+  },
+  "shah-rukh-khan-s-king-removes-maa-durga-puja-fight-scene-aft": {
+    "firstSeen": "2026-12-27T08:41:59.208Z",
+    "signature": "film|khan",
+    "norm": 48.2
+  },
+  "beirut-airport-to-suspend-flights-as-hezbollah-stages-longes": {
+    "firstSeen": "2026-12-27T08:41:59.208Z",
+    "signature": "mp",
     "norm": 44
   },
-  "psychology-why-you-rehearse-conversations-in-your-head-befor": {
-    "firstSeen": "2026-12-27T01:24:58.907Z",
-    "signature": "",
-    "norm": 33.9
+  "police-personnel-manning-hoysala-unit-booked-for-allegedly-e": {
+    "firstSeen": "2026-12-27T08:41:59.208Z",
+    "signature": "mp",
+    "norm": 44
+  },
+  "sheikh-hasina-to-arrive-in-kolkata-on-december-27-day-ahead-": {
+    "firstSeen": "2026-12-27T08:41:59.208Z",
+    "signature": "border",
+    "norm": 44
+  },
+  "making-every-effort-to-pull-people-out-of-snowfall-crisis-j-": {
+    "firstSeen": "2026-12-27T08:41:59.208Z",
+    "signature": "video",
+    "norm": 42.7
   }
 }
