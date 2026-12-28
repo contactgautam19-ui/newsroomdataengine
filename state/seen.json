@@ -1,202 +1,162 @@
 {
-  "banks-hit-by-cyberattacks-why-countries-want-people-to-stock": {
-    "firstSeen": "2026-12-28T07:58:39.920Z",
-    "signature": "attack|attack|mp|row|war|warning",
-    "norm": 78.3
+  "u-s-strikes-cuba-live-updates-trump-warns-cuba-of-crippling-": {
+    "firstSeen": "2026-12-28T18:54:57.138Z",
+    "signature": "attack|attack|devastat|mp|trump|trump|war",
+    "norm": 88.3
   },
-  "mp-cops-denied-transit-warrant-for-viral-kumbh-woman-s-partn": {
-    "firstSeen": "2026-12-28T07:58:39.920Z",
-    "signature": "mp|viral|viral|viral|war",
-    "norm": 77.8
+  "us-cuba-tensions-live-updates-trump-warns-cuba-with-cripplin": {
+    "firstSeen": "2026-12-28T18:54:57.138Z",
+    "signature": "attack|attack|mp|trump|trump|war",
+    "norm": 86
   },
-  "trump-called-iran-war-success-but-secret-us-report-reveals-m": {
-    "firstSeen": "2026-12-28T07:58:39.920Z",
-    "signature": "air force|iran|mp|trump|trump|war",
-    "norm": 76.9
+  "4-soldiers-killed-as-avalanche-hits-army-post-in-j-k-s-kupwa": {
+    "firstSeen": "2026-12-28T18:54:57.138Z",
+    "signature": "army|disaster|killed|killed|war|weather",
+    "norm": 85.4
   },
-  "police-evacuate-family-of-six-after-landslip-restore-road-co": {
-    "firstSeen": "2026-12-28T07:58:39.920Z",
-    "signature": "evacuat|threat|weather",
+  "winter-session-of-parliament-day-5-live-rahul-gandhi-accuses": {
+    "firstSeen": "2026-12-28T18:54:57.138Z",
+    "signature": "attack|attack|bill|lok sabha|modi|modi|parliament|rahul gandhi|rajya sabha",
+    "norm": 83.3
+  },
+  "this-influencer-befriended-men-on-instagram-then-exorted-the": {
+    "firstSeen": "2026-12-28T18:54:57.138Z",
+    "signature": "footage|instagram|mp|record|threat|video",
+    "norm": 77.5
+  },
+  "lok-sabha-debate-on-tribal-issues-turns-into-war-of-words-be": {
+    "firstSeen": "2026-12-28T18:54:57.138Z",
+    "signature": "congress|lok sabha|minister|mp|opposition|parliament|protest|protest|war",
+    "norm": 74.1
+  },
+  "all-73-residents-from-village-in-j-k-s-kishtwar-evacuated-am": {
+    "firstSeen": "2026-12-28T18:54:57.138Z",
+    "signature": "evacuat|mp|threat|war",
+    "norm": 72.6
+  },
+  "govt-asks-public-sector-banks-to-step-up-cybersecurity-amid-": {
+    "firstSeen": "2026-12-28T18:54:57.138Z",
+    "signature": "attack|attack|maharashtra",
     "norm": 69.6
   },
-  "company-gifts-1-700g-gold-on-diwali-faces-tax-on-rs-15-82-la": {
-    "firstSeen": "2026-12-28T07:58:39.920Z",
-    "signature": "gold|lakh|mp|tax",
-    "norm": 69.6
+  "keralam-government-appoints-adgp-ajith-kumar-as-head-of-psc-": {
+    "firstSeen": "2026-12-28T18:54:57.138Z",
+    "signature": "dead|dead|mp",
+    "norm": 67.6
   },
-  "youth-congress-dyfi-file-complaints-against-bjp-leader-over-": {
-    "firstSeen": "2026-12-28T07:58:39.920Z",
-    "signature": "bjp|congress|controversy|death|mp",
-    "norm": 68.6
+  "look-in-mirror-mohammed-shami-after-azam-khan-s-attack-over-": {
+    "firstSeen": "2026-12-28T18:54:57.138Z",
+    "signature": "attack|attack|khan",
+    "norm": 66.3
   },
-  "supreme-court-in-2026-on-finding-finality-in-questions-of-ur": {
-    "firstSeen": "2026-12-28T07:58:39.920Z",
-    "signature": "mp|protest|protest|supreme court|vote",
-    "norm": 67.3
+  "pm-modi-joins-nirmala-sitharaman-at-gathering-of-women-mps-a": {
+    "firstSeen": "2026-12-28T18:54:57.138Z",
+    "signature": "minister|modi|modi|mp|parliament|prime minister",
+    "norm": 65.1
   },
-  "winter-session-of-parliament-day-5-live-bjp-accuses-oppositi": {
-    "firstSeen": "2026-12-28T07:58:39.920Z",
-    "signature": "bill|bjp|congress|modi|modi|opposition|parliament",
-    "norm": 65.3
+  "61-new-polymarket-accounts-bet-on-us-striking-cuba-before-at": {
+    "firstSeen": "2026-12-28T18:54:57.138Z",
+    "signature": "attack|attack",
+    "norm": 59.3
   },
-  "rajya-sabha-clears-appropriation-bill-finance-minister-defen": {
-    "firstSeen": "2026-12-28T07:58:39.920Z",
-    "signature": "bill|crore|minister|parliament|rajya sabha|tax",
-    "norm": 65
+  "2-arrested-in-punjab-cop-murder-case-isi-linked-terror-modul": {
+    "firstSeen": "2026-12-28T18:54:57.138Z",
+    "signature": "terror|terror",
+    "norm": 57.6
   },
-  "king-box-office-collection-day-4-live-updates-shah-rukh-khan": {
-    "firstSeen": "2026-12-28T07:58:39.920Z",
-    "signature": "box office|crore|fan|film|khan|lakh",
-    "norm": 64
+  "ahaan-panday-s-cousin-ronit-kanuga-passes-away-aryan-khan-an": {
+    "firstSeen": "2026-12-28T18:54:57.138Z",
+    "signature": "death|film|khan",
+    "norm": 57.6
   },
-  "cpi-m-blames-keralam-govt-for-tdb-president-s-death-congress": {
-    "firstSeen": "2026-12-28T07:58:39.920Z",
-    "signature": "congress|death|minister|mp|president",
-    "norm": 62.9
+  "can-t-withdraw-criminal-cases-merely-on-government-s-instruc": {
+    "firstSeen": "2026-12-28T18:54:57.138Z",
+    "signature": "rally|rally|supreme court",
+    "norm": 56.4
   },
-  "-locked-and-loaded-trump-announces-us-strike-on-cuba-militar": {
-    "firstSeen": "2026-12-28T07:58:39.920Z",
-    "signature": "mp|trump|trump",
-    "norm": 59.7
+  "parliament-winter-session-2026-highlights-adivasis-are-origi": {
+    "firstSeen": "2026-12-28T18:54:57.138Z",
+    "signature": "chief minister|congress|lok sabha|minister|mp|opposition|parliament|rahul gandhi",
+    "norm": 54.9
   },
-  "kerala-lottery-result-today-live-bhagyathara-bt-86-winning-n": {
-    "firstSeen": "2026-12-28T07:58:39.920Z",
-    "signature": "crore|result",
-    "norm": 57.1
-  },
-  "mata-vaishno-devi-pilgrimage-resumes-after-remaining-suspend": {
-    "firstSeen": "2026-12-28T07:58:39.920Z",
-    "signature": "vote|weather",
-    "norm": 57.1
-  },
-  "conversions-and-reservation-explained": {
-    "firstSeen": "2026-12-28T07:58:39.920Z",
-    "signature": "high court|war",
-    "norm": 55.4
-  },
-  "back-to-back-earthquakes-hit-parts-of-assam-and-arunachal-pr": {
-    "firstSeen": "2026-12-28T07:58:39.920Z",
-    "signature": "earthquake|earthquake|record",
-    "norm": 55.4
-  },
-  "spicejet-ceo-ajay-singh-assures-staff-airline-won-t-shut-dow": {
-    "firstSeen": "2026-12-28T07:58:39.920Z",
-    "signature": "investor|mp",
-    "norm": 53.2
-  },
-  "opinion-opinion-ai-el-nino-china-4-risks-that-could-rattle-i": {
-    "firstSeen": "2026-12-28T07:58:39.920Z",
-    "signature": "china|stocks",
-    "norm": 53.2
-  },
-  "sheikh-hasina-denied-entry-into-bangladesh-as-she-attempts-t": {
-    "firstSeen": "2026-12-28T07:58:39.920Z",
-    "signature": "minister|mp|prime minister",
-    "norm": 52.7
-  },
-  "nadda-accuses-opposition-of-holding-rajya-sabha-to-ransom-af": {
-    "firstSeen": "2026-12-28T07:58:39.920Z",
-    "signature": "congress|mp|opposition|rajya sabha",
-    "norm": 52.1
-  },
-  "ready-to-talk-to-tamil-nadu-leaders-on-mekedatu-karnataka-cm": {
-    "firstSeen": "2026-12-28T07:58:39.920Z",
-    "signature": "chief minister|minister",
+  "congress-flags-madras-hc-judge-s-remarks-on-reservation-seek": {
+    "firstSeen": "2026-12-28T18:54:57.138Z",
+    "signature": "cji|congress",
     "norm": 50.5
   },
-  "winter-session-of-parliament-day-5-live-discussion-on-tribal": {
-    "firstSeen": "2026-12-28T07:58:39.920Z",
-    "signature": "lok sabha|parliament",
+  "government-school-student-felicitated-for-securing-third-pla": {
+    "firstSeen": "2026-12-28T18:54:57.138Z",
+    "signature": "bill|mp",
     "norm": 50.5
   },
-  "delhi-court-frames-charges-against-ex-congress-mp-bhadana-in": {
-    "firstSeen": "2026-12-28T07:58:39.920Z",
-    "signature": "congress|mp",
+  "tvk-congress-mlas-submit-petition-to-speaker-against-udhayan": {
+    "firstSeen": "2026-12-28T18:54:57.138Z",
+    "signature": "congress|mla",
     "norm": 50.5
   },
-  "tamil-nadu-all-party-meeting-on-mekedatu-gets-under-way-in-c": {
-    "firstSeen": "2026-12-28T07:58:39.920Z",
-    "signature": "chief minister|minister",
-    "norm": 48.7
+  "airline-body-seeks-government-reforms-amid-spicejet-financia": {
+    "firstSeen": "2026-12-28T18:54:57.138Z",
+    "signature": "minister|mp",
+    "norm": 50.5
   },
-  "indian-man-left-with-3-50-washed-dishes-his-medical-school-h": {
-    "firstSeen": "2026-12-28T07:58:39.920Z",
-    "signature": "died",
+  "maharashtra-boy-13-invents-smart-grain-storage-device-wins-b": {
+    "firstSeen": "2026-12-28T18:54:57.138Z",
+    "signature": "maharashtra",
     "norm": 48.2
   },
-  "three-arrested-in-connection-with-meghalaya-coal-mine-blast-": {
-    "firstSeen": "2026-12-28T07:58:39.920Z",
-    "signature": "blast",
+  "eight-anganwadi-students-hospitalised-after-consuming-milk-i": {
+    "firstSeen": "2026-12-28T18:54:57.138Z",
+    "signature": "hospital",
     "norm": 46.3
   },
-  "3-arrested-in-meghalaya-illegal-coal-mine-blast-case-accused": {
-    "firstSeen": "2026-12-28T07:58:39.920Z",
-    "signature": "blast",
-    "norm": 46.3
-  },
-  "india-bloc-to-collectively-decide-ncp-sp-s-future-in-allianc": {
-    "firstSeen": "2026-12-28T07:58:39.920Z",
-    "signature": "alliance",
-    "norm": 45.9
-  },
-  "german-man-cleaned-portugal-s-coast-for-7-years-picked-up-1-": {
-    "firstSeen": "2026-12-28T07:58:39.920Z",
-    "signature": "mp",
-    "norm": 45.9
-  },
-  "parliamentary-panel-calls-for-shorter-sentences-for-tamil-na": {
-    "firstSeen": "2026-12-28T07:58:39.920Z",
-    "signature": "parliament",
-    "norm": 44
-  },
-  "2026-the-year-west-bengal-turned-saffron-and-mamata-s-truste": {
-    "firstSeen": "2026-12-28T07:58:39.920Z",
-    "signature": "mamata",
-    "norm": 44
-  },
-  "sheikh-hasina-goes-home-finally-but-why-": {
-    "firstSeen": "2026-12-28T07:58:39.920Z",
-    "signature": "mp",
-    "norm": 44
-  },
-  "vizianagaram-to-spend-200-crore-on-irrigation-works-under-ja": {
-    "firstSeen": "2026-12-28T07:58:39.920Z",
+  "iit-madras-gets-50-crore-as-donation-from-1986-batch-alumni": {
+    "firstSeen": "2026-12-28T18:54:57.138Z",
     "signature": "crore",
+    "norm": 45.9
+  },
+  "adivasis-are-angry-throughout-the-country-say-jmm-and-bharat": {
+    "firstSeen": "2026-12-28T18:54:57.138Z",
+    "signature": "lok sabha",
     "norm": 44
   },
-  "openai-planning-retail-stores-to-sell-its-mystery-ai-device-": {
-    "firstSeen": "2026-12-28T07:58:39.920Z",
-    "signature": "mystery",
-    "norm": 40.7
+  "nine-polluted-river-stretches-identified-in-tamil-nadu-adyar": {
+    "firstSeen": "2026-12-28T18:54:57.138Z",
+    "signature": "poll",
+    "norm": 44
   },
-  "michigan-cottage-built-in-1856-moved-across-the-road-in-just": {
-    "firstSeen": "2026-12-28T07:58:39.920Z",
+  "hyderabad-s-numaish-2027-to-begin-on-january-1-run-for-46-da": {
+    "firstSeen": "2026-12-28T18:54:57.138Z",
+    "signature": "mp",
+    "norm": 44
+  },
+  "brs-utilised-268-tmc-of-krishna-water-annually-against-congr": {
+    "firstSeen": "2026-12-28T18:54:57.138Z",
+    "signature": "congress",
+    "norm": 44
+  },
+  "toofan-play-to-combat-drug-abuse": {
+    "firstSeen": "2026-12-28T18:54:57.138Z",
+    "signature": "fan",
+    "norm": 42.4
+  },
+  "amaravati-quantum-valley-to-host-online-meet-on-testbed-for-": {
+    "firstSeen": "2026-12-28T18:54:57.138Z",
+    "signature": "star",
+    "norm": 42.4
+  },
+  "side-wheel-scooters-to-give-persons-with-disabilities-greate": {
+    "firstSeen": "2026-12-28T18:54:57.138Z",
     "signature": "",
     "norm": 36
   },
-  "sheikh-hasina-return-live-updates-will-again-try-to-go-back-": {
-    "firstSeen": "2026-12-28T07:58:39.920Z",
+  "arizona-couple-s-prenup-ruled-out-alimony-court-cancels-6-75": {
+    "firstSeen": "2026-12-28T18:54:57.138Z",
     "signature": "",
     "norm": 36
   },
-  "-will-try-again-next-month-sheikh-hasina-after-failed-bid-to": {
-    "firstSeen": "2026-12-28T07:58:39.920Z",
+  "psychology-why-siblings-may-feel-they-do-more-to-care-for-ag": {
+    "firstSeen": "2026-12-28T18:54:57.138Z",
     "signature": "",
-    "norm": 33.9
-  },
-  "karnataka-2026-a-year-in-review": {
-    "firstSeen": "2026-12-28T07:58:39.920Z",
-    "signature": "",
-    "norm": 33.9
-  },
-  "saraswat-bank-s-digital-banking-services-likely-to-be-restor": {
-    "firstSeen": "2026-12-28T07:58:39.920Z",
-    "signature": "",
-    "norm": 33.9
-  },
-  "mea-issues-advisory-for-indian-nationals-in-bangladesh-amid-": {
-    "firstSeen": "2026-12-28T07:58:39.920Z",
-    "signature": "",
-    "norm": 33.9
+    "norm": 36
   }
 }
