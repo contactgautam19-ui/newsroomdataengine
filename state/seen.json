@@ -1,162 +1,62 @@
 {
-  "u-s-strikes-cuba-live-updates-trump-warns-cuba-of-crippling-": {
-    "firstSeen": "2026-12-28T18:54:57.138Z",
-    "signature": "attack|attack|devastat|mp|trump|trump|war",
-    "norm": 88.3
+  "rajasthan-boy-14-who-saved-five-children-from-river-wins-bal": {
+    "firstSeen": "2026-12-29T02:19:48.632Z",
+    "signature": "cry|rescue|rescue|war",
+    "norm": 68.4
   },
-  "us-cuba-tensions-live-updates-trump-warns-cuba-with-cripplin": {
-    "firstSeen": "2026-12-28T18:54:57.138Z",
-    "signature": "attack|attack|mp|trump|trump|war",
-    "norm": 86
+  "pm-modi-may-discuss-trade-deals-with-ministers-on-dec-30": {
+    "firstSeen": "2026-12-29T02:19:48.632Z",
+    "signature": "deal|minister|modi|modi",
+    "norm": 68
   },
-  "4-soldiers-killed-as-avalanche-hits-army-post-in-j-k-s-kupwa": {
-    "firstSeen": "2026-12-28T18:54:57.138Z",
-    "signature": "army|disaster|killed|killed|war|weather",
-    "norm": 85.4
+  "centre-opposition-trade-charges-on-tribal-issues-in-parliame": {
+    "firstSeen": "2026-12-29T02:19:48.632Z",
+    "signature": "opposition|parliament|protest|protest",
+    "norm": 65.3
   },
-  "winter-session-of-parliament-day-5-live-rahul-gandhi-accuses": {
-    "firstSeen": "2026-12-28T18:54:57.138Z",
-    "signature": "attack|attack|bill|lok sabha|modi|modi|parliament|rahul gandhi|rajya sabha",
-    "norm": 83.3
+  "8th-pay-commission-to-consider-pension-issues-of-central-gov": {
+    "firstSeen": "2026-12-29T02:19:48.632Z",
+    "signature": "exam|lok sabha|mp",
+    "norm": 59.7
   },
-  "this-influencer-befriended-men-on-instagram-then-exorted-the": {
-    "firstSeen": "2026-12-28T18:54:57.138Z",
-    "signature": "footage|instagram|mp|record|threat|video",
-    "norm": 77.5
+  "uttarakhand-congress-targets-bjp-seeks-faster-cbi-probe-in-a": {
+    "firstSeen": "2026-12-29T02:19:48.632Z",
+    "signature": "bjp|congress|khan",
+    "norm": 56.1
   },
-  "lok-sabha-debate-on-tribal-issues-turns-into-war-of-words-be": {
-    "firstSeen": "2026-12-28T18:54:57.138Z",
-    "signature": "congress|lok sabha|minister|mp|opposition|parliament|protest|protest|war",
-    "norm": 74.1
+  "from-kolkata-to-petrapole-and-back-sheikh-hasina-s-arrival-d": {
+    "firstSeen": "2026-12-29T02:19:48.632Z",
+    "signature": "mystery|war",
+    "norm": 54.2
   },
-  "all-73-residents-from-village-in-j-k-s-kishtwar-evacuated-am": {
-    "firstSeen": "2026-12-28T18:54:57.138Z",
-    "signature": "evacuat|mp|threat|war",
-    "norm": 72.6
+  "the-year-in-courts-supreme-court-cases-that-shaped-2026-and-": {
+    "firstSeen": "2026-12-29T02:19:48.632Z",
+    "signature": "fund|supreme court",
+    "norm": 53.2
   },
-  "govt-asks-public-sector-banks-to-step-up-cybersecurity-amid-": {
-    "firstSeen": "2026-12-28T18:54:57.138Z",
-    "signature": "attack|attack|maharashtra",
-    "norm": 69.6
-  },
-  "keralam-government-appoints-adgp-ajith-kumar-as-head-of-psc-": {
-    "firstSeen": "2026-12-28T18:54:57.138Z",
-    "signature": "dead|dead|mp",
-    "norm": 67.6
-  },
-  "look-in-mirror-mohammed-shami-after-azam-khan-s-attack-over-": {
-    "firstSeen": "2026-12-28T18:54:57.138Z",
-    "signature": "attack|attack|khan",
-    "norm": 66.3
-  },
-  "pm-modi-joins-nirmala-sitharaman-at-gathering-of-women-mps-a": {
-    "firstSeen": "2026-12-28T18:54:57.138Z",
-    "signature": "minister|modi|modi|mp|parliament|prime minister",
-    "norm": 65.1
-  },
-  "61-new-polymarket-accounts-bet-on-us-striking-cuba-before-at": {
-    "firstSeen": "2026-12-28T18:54:57.138Z",
-    "signature": "attack|attack",
-    "norm": 59.3
-  },
-  "2-arrested-in-punjab-cop-murder-case-isi-linked-terror-modul": {
-    "firstSeen": "2026-12-28T18:54:57.138Z",
-    "signature": "terror|terror",
-    "norm": 57.6
-  },
-  "ahaan-panday-s-cousin-ronit-kanuga-passes-away-aryan-khan-an": {
-    "firstSeen": "2026-12-28T18:54:57.138Z",
-    "signature": "death|film|khan",
-    "norm": 57.6
-  },
-  "can-t-withdraw-criminal-cases-merely-on-government-s-instruc": {
-    "firstSeen": "2026-12-28T18:54:57.138Z",
-    "signature": "rally|rally|supreme court",
-    "norm": 56.4
-  },
-  "parliament-winter-session-2026-highlights-adivasis-are-origi": {
-    "firstSeen": "2026-12-28T18:54:57.138Z",
-    "signature": "chief minister|congress|lok sabha|minister|mp|opposition|parliament|rahul gandhi",
-    "norm": 54.9
-  },
-  "congress-flags-madras-hc-judge-s-remarks-on-reservation-seek": {
-    "firstSeen": "2026-12-28T18:54:57.138Z",
-    "signature": "cji|congress",
-    "norm": 50.5
-  },
-  "government-school-student-felicitated-for-securing-third-pla": {
-    "firstSeen": "2026-12-28T18:54:57.138Z",
-    "signature": "bill|mp",
-    "norm": 50.5
-  },
-  "tvk-congress-mlas-submit-petition-to-speaker-against-udhayan": {
-    "firstSeen": "2026-12-28T18:54:57.138Z",
-    "signature": "congress|mla",
-    "norm": 50.5
-  },
-  "airline-body-seeks-government-reforms-amid-spicejet-financia": {
-    "firstSeen": "2026-12-28T18:54:57.138Z",
-    "signature": "minister|mp",
-    "norm": 50.5
-  },
-  "maharashtra-boy-13-invents-smart-grain-storage-device-wins-b": {
-    "firstSeen": "2026-12-28T18:54:57.138Z",
-    "signature": "maharashtra",
-    "norm": 48.2
-  },
-  "eight-anganwadi-students-hospitalised-after-consuming-milk-i": {
-    "firstSeen": "2026-12-28T18:54:57.138Z",
-    "signature": "hospital",
+  "putin-confirms-russian-missile-crossed-into-finland-last-wee": {
+    "firstSeen": "2026-12-29T02:19:48.632Z",
+    "signature": "fear",
     "norm": 46.3
   },
-  "iit-madras-gets-50-crore-as-donation-from-1986-batch-alumni": {
-    "firstSeen": "2026-12-28T18:54:57.138Z",
-    "signature": "crore",
-    "norm": 45.9
-  },
-  "adivasis-are-angry-throughout-the-country-say-jmm-and-bharat": {
-    "firstSeen": "2026-12-28T18:54:57.138Z",
-    "signature": "lok sabha",
-    "norm": 44
-  },
-  "nine-polluted-river-stretches-identified-in-tamil-nadu-adyar": {
-    "firstSeen": "2026-12-28T18:54:57.138Z",
-    "signature": "poll",
-    "norm": 44
-  },
-  "hyderabad-s-numaish-2027-to-begin-on-january-1-run-for-46-da": {
-    "firstSeen": "2026-12-28T18:54:57.138Z",
+  "vande-bharat-sleeper-trains-to-be-made-in-large-numbers-for-": {
+    "firstSeen": "2026-12-29T02:19:48.632Z",
     "signature": "mp",
     "norm": 44
   },
-  "brs-utilised-268-tmc-of-krishna-water-annually-against-congr": {
-    "firstSeen": "2026-12-28T18:54:57.138Z",
-    "signature": "congress",
-    "norm": 44
+  "-i-was-collateral-damage-bhogle-on-gambhir-s-never-ever-held": {
+    "firstSeen": "2026-12-29T02:19:48.632Z",
+    "signature": "surprise",
+    "norm": 40.7
   },
-  "toofan-play-to-combat-drug-abuse": {
-    "firstSeen": "2026-12-28T18:54:57.138Z",
-    "signature": "fan",
-    "norm": 42.4
-  },
-  "amaravati-quantum-valley-to-host-online-meet-on-testbed-for-": {
-    "firstSeen": "2026-12-28T18:54:57.138Z",
-    "signature": "star",
-    "norm": 42.4
-  },
-  "side-wheel-scooters-to-give-persons-with-disabilities-greate": {
-    "firstSeen": "2026-12-28T18:54:57.138Z",
+  "why-two-australia-players-stood-away-during-wicket-celebrati": {
+    "firstSeen": "2026-12-29T02:19:48.632Z",
     "signature": "",
-    "norm": 36
+    "norm": 33.9
   },
-  "arizona-couple-s-prenup-ruled-out-alimony-court-cancels-6-75": {
-    "firstSeen": "2026-12-28T18:54:57.138Z",
+  "putin-issues-rare-apology-after-russian-missile-enters-finni": {
+    "firstSeen": "2026-12-29T02:19:48.632Z",
     "signature": "",
-    "norm": 36
-  },
-  "psychology-why-siblings-may-feel-they-do-more-to-care-for-ag": {
-    "firstSeen": "2026-12-28T18:54:57.138Z",
-    "signature": "",
-    "norm": 36
+    "norm": 33.9
   }
 }
