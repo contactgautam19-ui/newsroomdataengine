@@ -1,61 +1,201 @@
 {
-  "rajasthan-boy-14-who-saved-five-children-from-river-wins-bal": {
-    "firstSeen": "2026-12-29T02:19:48.632Z",
-    "signature": "cry|rescue|rescue|war",
-    "norm": 68.4
+  "bjp-uttarakhand-kranti-dal-workers-clash-in-chamoli-ahead-of": {
+    "firstSeen": "2026-12-29T10:46:10.556Z",
+    "signature": "attack|attack|bjp|clash|clash|injured|khan|war",
+    "norm": 89.5
   },
-  "pm-modi-may-discuss-trade-deals-with-ministers-on-dec-30": {
-    "firstSeen": "2026-12-29T02:19:48.632Z",
-    "signature": "deal|minister|modi|modi",
-    "norm": 68
+  "modi-kanimozhi-bonhomie-triggers-political-storm-congress-pu": {
+    "firstSeen": "2026-12-29T10:46:10.556Z",
+    "signature": "congress|controversy|minister|modi|modi|mp|parliament|prime minister|storm",
+    "norm": 84.8
   },
-  "centre-opposition-trade-charges-on-tribal-issues-in-parliame": {
-    "firstSeen": "2026-12-29T02:19:48.632Z",
-    "signature": "opposition|parliament|protest|protest",
-    "norm": 65.3
+  "19-dead-as-avalanches-ravage-j-amp-k-7-yr-old-s-body-recover": {
+    "firstSeen": "2026-12-29T10:46:10.556Z",
+    "signature": "dead|dead|killed|killed|mp|rescue|rescue",
+    "norm": 83.4
   },
-  "8th-pay-commission-to-consider-pension-issues-of-central-gov": {
-    "firstSeen": "2026-12-29T02:19:48.632Z",
-    "signature": "exam|lok sabha|mp",
-    "norm": 59.7
+  "winter-session-of-parliament-day-6-live-updates-calling-trib": {
+    "firstSeen": "2026-12-29T10:46:10.556Z",
+    "signature": "death|disaster|minister|mp|parliament|war|warning",
+    "norm": 83.2
   },
-  "uttarakhand-congress-targets-bjp-seeks-faster-cbi-probe-in-a": {
-    "firstSeen": "2026-12-29T02:19:48.632Z",
-    "signature": "bjp|congress|khan",
-    "norm": 56.1
+  "couple-killed-2-injured-as-suv-plunges-into-gorge-on-snow-co": {
+    "firstSeen": "2026-12-29T10:46:10.556Z",
+    "signature": "crash|crash|died|injured|killed|killed|war",
+    "norm": 80.7
   },
-  "from-kolkata-to-petrapole-and-back-sheikh-hasina-s-arrival-d": {
-    "firstSeen": "2026-12-29T02:19:48.632Z",
-    "signature": "mystery|war",
+  "manipur-ambush-7-nagas-killed-near-myanmar-border": {
+    "firstSeen": "2026-12-29T10:46:10.556Z",
+    "signature": "attack|attack|border|injured|killed|killed",
+    "norm": 78.3
+  },
+  "bangladesh-steps-up-arms-purchases-with-six-turkish-t129-att": {
+    "firstSeen": "2026-12-29T10:46:10.556Z",
+    "signature": "attack|attack|bill|billion|deal",
+    "norm": 77.9
+  },
+  "weathering-the-2026-storm-gold-and-silver-s-contrasting-jour": {
+    "firstSeen": "2026-12-29T10:46:10.556Z",
+    "signature": "gold|rally|rally|storm|weather",
+    "norm": 76.3
+  },
+  "ai-cyberattack-alert-nine-indian-banks-targeted-intelligence": {
+    "firstSeen": "2026-12-29T10:46:10.556Z",
+    "signature": "alert|attack|attack|threat|war",
+    "norm": 70.5
+  },
+  "left-parties-student-groups-protest-alleged-u-s-attack-on-cu": {
+    "firstSeen": "2026-12-29T10:46:10.556Z",
+    "signature": "attack|attack|protest|protest",
+    "norm": 70
+  },
+  "-a-new-world-champion-pm-modi-congratulates-pranav-v-after-w": {
+    "firstSeen": "2026-12-29T10:46:10.556Z",
+    "signature": "modi|modi|mp|riot",
+    "norm": 70
+  },
+  "government-ensured-adequate-fertiliser-supply-despite-covid-": {
+    "firstSeen": "2026-12-29T10:46:10.556Z",
+    "signature": "minister|price|prices|war",
+    "norm": 69.6
+  },
+  "is-rahul-gandhi-following-modi-s-2014-playbook-the-hindu-ana": {
+    "firstSeen": "2026-12-29T10:46:10.556Z",
+    "signature": "bjp|congress|election|election|lok sabha|modi|modi|rahul gandhi",
+    "norm": 68.8
+  },
+  "bjp-rss-philosophy-has-ruined-adivasis-kharge": {
+    "firstSeen": "2026-12-29T10:46:10.556Z",
+    "signature": "bjp|opposition|rajya sabha|threat",
+    "norm": 63.5
+  },
+  "dipke-asks-villagers-in-maharashtra-s-dharashiv-to-protest-o": {
+    "firstSeen": "2026-12-29T10:46:10.556Z",
+    "signature": "maharashtra|protest|protest",
+    "norm": 63.2
+  },
+  "cong-invokes-brij-bhushan-row-seeks-safeguards-for-anti-dopi": {
+    "firstSeen": "2026-12-29T10:46:10.556Z",
+    "signature": "bill|rajya sabha|row",
+    "norm": 61.4
+  },
+  "-if-fate-permits-parameshwara-will-become-cm-karnataka-minis": {
+    "firstSeen": "2026-12-29T10:46:10.556Z",
+    "signature": "minister|row|war",
+    "norm": 60.8
+  },
+  "medical-education-expanding-mbbs-seats-rise-from-51-000-to-1": {
+    "firstSeen": "2026-12-29T10:46:10.556Z",
+    "signature": "lakh|minister|rajya sabha",
+    "norm": 59.3
+  },
+  "census-2027-first-phase-completed-except-in-manipur-second-p": {
+    "firstSeen": "2026-12-29T10:46:10.556Z",
+    "signature": "budget|crore|mp",
+    "norm": 57.6
+  },
+  "msmes-lifeline-of-indian-economy-karnataka-governor-sudha-ya": {
+    "firstSeen": "2026-12-29T10:46:10.556Z",
+    "signature": "economy|governor|mp",
+    "norm": 57.6
+  },
+  "anthropic-was-running-spyware-on-claude-users-computers-and-": {
+    "firstSeen": "2026-12-29T10:46:10.556Z",
+    "signature": "mp|war",
+    "norm": 55.4
+  },
+  "-alliance-on-track-akhilesh-yadav-fuels-nishad-sp-tie-up-buz": {
+    "firstSeen": "2026-12-29T10:46:10.556Z",
+    "signature": "alliance|fuel",
+    "norm": 55
+  },
+  "eknath-shinde-steps-in-to-help-rescue-14-mumbai-thane-touris": {
+    "firstSeen": "2026-12-29T10:46:10.556Z",
+    "signature": "rescue|rescue",
     "norm": 54.2
   },
-  "the-year-in-courts-supreme-court-cases-that-shaped-2026-and-": {
-    "firstSeen": "2026-12-29T02:19:48.632Z",
-    "signature": "fund|supreme court",
-    "norm": 53.2
+  "congress-leader-p-mohan-raj-named-tdb-president-after-k-jaya": {
+    "firstSeen": "2026-12-29T10:46:10.556Z",
+    "signature": "chief minister|congress|minister|president",
+    "norm": 53.9
   },
-  "putin-confirms-russian-missile-crossed-into-finland-last-wee": {
-    "firstSeen": "2026-12-29T02:19:48.632Z",
-    "signature": "fear",
+  "jaipur-child-exploitation-case-us-couple-arrested-police-rec": {
+    "firstSeen": "2026-12-29T10:46:10.556Z",
+    "signature": "rbi|record",
+    "norm": 52
+  },
+  "-those-making-statements-don-t-want-alliance-akhilesh-yadav-": {
+    "firstSeen": "2026-12-29T10:46:10.556Z",
+    "signature": "alliance|congress|poll",
+    "norm": 50.9
+  },
+  "-jaldi-bolo-gorakhpur-jaana-hai-ravi-kishan-mocks-rahul-gand": {
+    "firstSeen": "2026-12-29T10:46:10.556Z",
+    "signature": "lok sabha|rahul gandhi",
+    "norm": 50.5
+  },
+  "sabarimala-to-marital-rape-cec-law-to-online-gaming-9-suprem": {
+    "firstSeen": "2026-12-29T10:46:10.556Z",
+    "signature": "supreme court|watch",
+    "norm": 50.2
+  },
+  "actor-swasika-my-priority-has-been-doing-performance-oriente": {
+    "firstSeen": "2026-12-29T10:46:10.556Z",
+    "signature": "actor|film|movie",
+    "norm": 48.3
+  },
+  "summoned-or-served-breakfast-dhaka-s-mixed-signals-to-indian": {
+    "firstSeen": "2026-12-29T10:46:10.556Z",
+    "signature": "row",
     "norm": 46.3
   },
-  "vande-bharat-sleeper-trains-to-be-made-in-large-numbers-for-": {
-    "firstSeen": "2026-12-29T02:19:48.632Z",
+  "adivasi-versus-vanvasi-the-semantic-battle-over-tribal-ident": {
+    "firstSeen": "2026-12-29T10:46:10.556Z",
+    "signature": "mp",
+    "norm": 45.9
+  },
+  "parl-panel-wants-health-ministry-to-lead-medical-travel-flag": {
+    "firstSeen": "2026-12-29T10:46:10.556Z",
+    "signature": "budget",
+    "norm": 45.9
+  },
+  "akhilesh-says-sp-cong-alliance-on-track-targets-leaders-repe": {
+    "firstSeen": "2026-12-29T10:46:10.556Z",
+    "signature": "alliance",
+    "norm": 45.9
+  },
+  "-close-enough-a-father-s-portrayal-through-a-daughter-s-lens": {
+    "firstSeen": "2026-12-29T10:46:10.556Z",
+    "signature": "film",
+    "norm": 44.3
+  },
+  "census-2027-first-phase-completed-across-india-except-manipu": {
+    "firstSeen": "2026-12-29T10:46:10.556Z",
     "signature": "mp",
     "norm": 44
   },
-  "-i-was-collateral-damage-bhogle-on-gambhir-s-never-ever-held": {
-    "firstSeen": "2026-12-29T02:19:48.632Z",
-    "signature": "surprise",
-    "norm": 40.7
+  "rupee-hits-over-one-month-low-recovers-to-end-little-changed": {
+    "firstSeen": "2026-12-29T10:46:10.556Z",
+    "signature": "rupee",
+    "norm": 44
   },
-  "why-two-australia-players-stood-away-during-wicket-celebrati": {
-    "firstSeen": "2026-12-29T02:19:48.632Z",
+  "why-tamil-nadu-s-farmers-are-rolling-their-toor-dal-in-red-m": {
+    "firstSeen": "2026-12-29T10:46:10.556Z",
+    "signature": "mp",
+    "norm": 44
+  },
+  "at-least-9-banks-report-cyber-incidents-in-december-6-tempor": {
+    "firstSeen": "2026-12-29T10:46:10.556Z",
+    "signature": "mp",
+    "norm": 44
+  },
+  "madurai-corporation-council-condemns-tvk-led-govt-over-three": {
+    "firstSeen": "2026-12-29T10:46:10.556Z",
     "signature": "",
     "norm": 33.9
   },
-  "putin-issues-rare-apology-after-russian-missile-enters-finni": {
-    "firstSeen": "2026-12-29T02:19:48.632Z",
+  "2026-year-in-photographs": {
+    "firstSeen": "2026-12-29T10:46:10.556Z",
     "signature": "",
     "norm": 33.9
   }
