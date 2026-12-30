@@ -1,176 +1,51 @@
 {
-  "firing-outside-chandigarh-club-ahead-of-prem-dhillon-s-perfo": {
-    "firstSeen": "2026-12-30T16:26:13.366Z",
-    "signature": "fire|fire|shooting|threat|war",
-    "norm": 73.3
+  "new-year-ceasefire-between-russia-and-ukraine-begins": {
+    "firstSeen": "2026-12-30T21:59:45.700Z",
+    "signature": "drone|fire|fire|president|war|warning",
+    "norm": 80.3
   },
-  "punjab-elections-2027-89-909-arrests-1-293-gangster-modules-": {
-    "firstSeen": "2026-12-30T16:26:13.366Z",
-    "signature": "aap|election|election|gst|poll",
-    "norm": 70
+  "calcutta-hc-calls-post-mortem-report-of-truck-driver-killed-": {
+    "firstSeen": "2026-12-30T21:59:45.700Z",
+    "signature": "exam|high court|killed|killed",
+    "norm": 75.9
   },
-  "-students-asking-questions-met-with-batons-rahul-gandhi-slam": {
-    "firstSeen": "2026-12-30T16:26:13.366Z",
-    "signature": "protest|protest|rahul gandhi|slam|slams",
-    "norm": 68.9
-  },
-  "russia-and-ukraine-begin-prisoner-swap-escalate-attacks-befo": {
-    "firstSeen": "2026-12-30T16:26:13.366Z",
-    "signature": "attack|attack|fire|fire",
-    "norm": 68.4
-  },
-  "beyond-rallies-and-speeches-how-politicians-used-instagram-t": {
-    "firstSeen": "2026-12-30T16:26:13.366Z",
-    "signature": "instagram|modi|modi|rahul gandhi",
-    "norm": 68.3
-  },
-  "bengal-mine-explosion-coal-mine-accidents-went-up-as-safety-": {
-    "firstSeen": "2026-12-30T16:26:13.366Z",
-    "signature": "accident|china|explosion|explosion",
-    "norm": 67.9
-  },
-  "madurai-central-prison-riot-prisoners-leave-three-jail-staff": {
-    "firstSeen": "2026-12-30T16:26:13.366Z",
-    "signature": "hospital|injured|riot",
-    "norm": 64.5
-  },
-  "tribal-students-walk-out-of-jharkhand-hostel-allege-harassme": {
-    "firstSeen": "2026-12-30T16:26:13.366Z",
-    "signature": "khan|mp|war",
-    "norm": 62.5
-  },
-  "with-90-tap-coverage-maharashtra-turns-focus-to-reliable-wat": {
-    "firstSeen": "2026-12-30T16:26:13.366Z",
-    "signature": "chief minister|maharashtra|minister",
-    "norm": 59.7
-  },
-  "lawrence-bishnoi-gang-claims-responsibility-for-chandigarh-f": {
-    "firstSeen": "2026-12-30T16:26:13.366Z",
-    "signature": "crore|threat",
+  "icy-weather-conditions-grip-kashmir-govt-issues-advisories-o": {
+    "firstSeen": "2026-12-30T21:59:45.700Z",
+    "signature": "mp|weather",
     "norm": 57.1
   },
-  "sc-extends-enhanced-accident-compensation-to-older-cases-wit": {
-    "firstSeen": "2026-12-30T16:26:13.366Z",
-    "signature": "accident|mp",
-    "norm": 55.4
+  "sanitary-pad-dispenser-outside-washroom-at-delhi-airport-spa": {
+    "firstSeen": "2026-12-30T21:59:45.700Z",
+    "signature": "mp|video",
+    "norm": 50.2
   },
-  "nitin-gadkari-barrier-free-fastag-tolls-on-all-national-high": {
-    "firstSeen": "2026-12-30T16:26:13.366Z",
-    "signature": "crore|toll",
-    "norm": 55.4
-  },
-  "new-york-buyer-s-lender-pulled-out-court-orders-18k-deposit-": {
-    "firstSeen": "2026-12-30T16:26:13.366Z",
-    "signature": "fund|row",
-    "norm": 55.4
-  },
-  "georgia-father-of-7-mentored-120-000-through-chess-wins-25k-": {
-    "firstSeen": "2026-12-30T16:26:13.366Z",
-    "signature": "ipl|mp",
-    "norm": 55.4
-  },
-  "parliament-adjourns-after-one-of-its-shortest-winter-session": {
-    "firstSeen": "2026-12-30T16:26:13.366Z",
-    "signature": "bill|congress|lok sabha|parliament|rajya sabha",
-    "norm": 54.4
-  },
-  "bsnl-pensioners-body-holds-protest-in-thiruvananthapuram": {
-    "firstSeen": "2026-12-30T16:26:13.366Z",
-    "signature": "protest|protest",
-    "norm": 54.2
-  },
-  "uttar-pradesh-assembly-polls-2027-sp-offers-congress-fewer-t": {
-    "firstSeen": "2026-12-30T16:26:13.366Z",
-    "signature": "alliance|congress|poll",
-    "norm": 52.7
-  },
-  "up-polls-2027-congress-unhappy-with-sp-s-43-seat-offer-was-h": {
-    "firstSeen": "2026-12-30T16:26:13.366Z",
-    "signature": "congress|poll",
-    "norm": 48.7
-  },
-  "bird-flu-health-department-issues-alert-in-kozhikode": {
-    "firstSeen": "2026-12-30T16:26:13.366Z",
-    "signature": "alert",
-    "norm": 48.2
-  },
-  "jakanachari-commemoration-day-in-bagalkot-tomorrow": {
-    "firstSeen": "2026-12-30T16:26:13.366Z",
-    "signature": "row",
+  "connecticut-man-inherited-1-225m-property-court-upholds-awar": {
+    "firstSeen": "2026-12-30T21:59:45.700Z",
+    "signature": "war",
     "norm": 46.3
   },
-  "meet-bilkis-naz-mirza-one-of-3-women-chosen-to-drive-india-s": {
-    "firstSeen": "2026-12-30T16:26:13.366Z",
-    "signature": "exam",
+  "meghalaya-cousins-14-and-10-saved-toddler-from-river-receive": {
+    "firstSeen": "2026-12-30T21:59:45.700Z",
+    "signature": "war",
     "norm": 46.3
   },
-  "drama-at-world-blitz-controversial-draw-between-chinese-gms-": {
-    "firstSeen": "2026-12-30T16:26:13.366Z",
-    "signature": "mp",
-    "norm": 45.9
-  },
-  "online-green-pass-for-tourists-visiting-nelliyampathy-from-j": {
-    "firstSeen": "2026-12-30T16:26:13.366Z",
-    "signature": "mp",
-    "norm": 45.9
-  },
-  "ernakulam-gears-up-to-host-65th-state-school-arts-fest": {
-    "firstSeen": "2026-12-30T16:26:13.366Z",
-    "signature": "mp",
+  "delhi-s-dust-pollution-problem-how-a-3d-map-of-its-roads-cou": {
+    "firstSeen": "2026-12-30T21:59:45.700Z",
+    "signature": "poll",
     "norm": 44
   },
-  "maoist-incidents-reported-from-only-16-police-stations-in-20": {
-    "firstSeen": "2026-12-30T16:26:13.366Z",
-    "signature": "mp",
+  "tejashwi-yadav-accuses-samrat-choudhary-govt-of-abolishing-w": {
+    "firstSeen": "2026-12-30T21:59:45.700Z",
+    "signature": "cabinet",
     "norm": 44
   },
-  "west-godavari-collector-submits-4-882-crore-plan-for-irrigat": {
-    "firstSeen": "2026-12-30T16:26:13.366Z",
-    "signature": "crore",
-    "norm": 44
-  },
-  "bhatti-questions-ktr-s-stand-on-illegal-egg-trade-investigat": {
-    "firstSeen": "2026-12-30T16:26:13.366Z",
-    "signature": "",
-    "norm": 36
-  },
-  "preventive-measures-stepped-up-after-bird-flu-hits-kozhikode": {
-    "firstSeen": "2026-12-30T16:26:13.366Z",
-    "signature": "",
-    "norm": 36
-  },
-  "don-t-organise-jeep-safaris-at-night-don-t-chase-wildlife-te": {
-    "firstSeen": "2026-12-30T16:26:13.366Z",
-    "signature": "",
-    "norm": 36
-  },
-  "calicut-varsity-syndicate-approves-mission-ascent-project": {
-    "firstSeen": "2026-12-30T16:26:13.366Z",
-    "signature": "",
-    "norm": 36
-  },
-  "food-safety-teams-crack-down-on-hyderabad-bakeries": {
-    "firstSeen": "2026-12-30T16:26:13.366Z",
-    "signature": "",
-    "norm": 36
-  },
-  "tamil-nadu-moves-sc-against-madras-hc-removal-of-bc-quota-fo": {
-    "firstSeen": "2026-12-30T16:26:13.366Z",
-    "signature": "",
-    "norm": 36
-  },
-  "police-arrest-kakani-ahead-of-nellore-barrage-march": {
-    "firstSeen": "2026-12-30T16:26:13.366Z",
-    "signature": "",
-    "norm": 36
-  },
-  "over-100-women-join-night-walk-in-bengaluru-s-yelahanka-to-a": {
-    "firstSeen": "2026-12-30T16:26:13.366Z",
+  "psychology-why-keeping-family-income-and-debt-secret-can-con": {
+    "firstSeen": "2026-12-30T21:59:45.700Z",
     "signature": "",
     "norm": 33.9
   },
-  "woman-falls-into-gorge-at-nandi-hills-after-crossing-safety-": {
-    "firstSeen": "2026-12-30T16:26:13.366Z",
+  "kirti-azad-asks-speaker-om-birla-to-probe-mahua-moitra-s-fic": {
+    "firstSeen": "2026-12-30T21:59:45.700Z",
     "signature": "",
     "norm": 33.9
   }
