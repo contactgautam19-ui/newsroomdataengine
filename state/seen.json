@@ -1,51 +1,156 @@
 {
-  "new-year-ceasefire-between-russia-and-ukraine-begins": {
-    "firstSeen": "2026-12-30T21:59:45.700Z",
-    "signature": "drone|fire|fire|president|war|warning",
-    "norm": 80.3
+  "death-toll-in-avalanches-in-j-k-ladakh-touches-23-three-othe": {
+    "firstSeen": "2026-12-31T02:31:02.154Z",
+    "signature": "army|border|death|ipl|rescue|rescue|toll",
+    "norm": 89.4
   },
-  "calcutta-hc-calls-post-mortem-report-of-truck-driver-killed-": {
-    "firstSeen": "2026-12-30T21:59:45.700Z",
-    "signature": "exam|high court|killed|killed",
-    "norm": 75.9
+  "new-zealand-players-secret-exchange-after-mcg-test-viral-vid": {
+    "firstSeen": "2026-12-31T02:31:02.154Z",
+    "signature": "cricket|mp|video|viral|viral|viral|viral video",
+    "norm": 85.1
   },
-  "icy-weather-conditions-grip-kashmir-govt-issues-advisories-o": {
-    "firstSeen": "2026-12-30T21:59:45.700Z",
-    "signature": "mp|weather",
+  "after-bombing-cuba-trump-now-planning-military-strikes-on-ir": {
+    "firstSeen": "2026-12-31T02:31:02.154Z",
+    "signature": "bomb|iran|israel|minister|mp|prime minister|trump|trump",
+    "norm": 81.8
+  },
+  "video-huge-ball-of-fire-erupts-as-ecuadorian-military-plane-": {
+    "firstSeen": "2026-12-31T02:31:02.154Z",
+    "signature": "crash|crash|fire|fire|mp|video",
+    "norm": 76.9
+  },
+  "setback-for-aap-in-punjab-as-11-mlas-switch-sides-ahead-of-2": {
+    "firstSeen": "2026-12-31T02:31:02.154Z",
+    "signature": "aap|election|election|mla|poll|ruling|war",
+    "norm": 73.5
+  },
+  "road-accidents-claimed-7-119-lives-in-2026-says-andhra-prade": {
+    "firstSeen": "2026-12-31T02:31:02.154Z",
+    "signature": "accident|death|died|mp",
+    "norm": 71
+  },
+  "watch-military-plane-crashes-into-buildings-in-ecuador-erupt": {
+    "firstSeen": "2026-12-31T02:31:02.154Z",
+    "signature": "crash|crash|fire|fire|watch",
+    "norm": 69
+  },
+  "rewind-2026-youth-protests-and-the-politics-of-tomorrow": {
+    "firstSeen": "2026-12-31T02:31:02.154Z",
+    "signature": "jobs|protest|protest|row",
+    "norm": 67.9
+  },
+  "firing-outside-chandigarh-club-hours-before-punjabi-singer-s": {
+    "firstSeen": "2026-12-31T02:31:02.154Z",
+    "signature": "attack|attack|singer",
+    "norm": 66.3
+  },
+  "houthis-claim-attack-on-2-saudi-ports-airport-and-power-stat": {
+    "firstSeen": "2026-12-31T02:31:02.154Z",
+    "signature": "attack|attack",
+    "norm": 59.3
+  },
+  "justice-sc-sharma-the-ex-supreme-court-judge-who-will-lead-d": {
+    "firstSeen": "2026-12-31T02:31:02.154Z",
+    "signature": "lok sabha|sharma|supreme court",
+    "norm": 57.9
+  },
+  "big-delimitation-move-centre-appoints-satish-chandra-sharma-": {
+    "firstSeen": "2026-12-31T02:31:02.154Z",
+    "signature": "lok sabha|sharma|supreme court",
+    "norm": 57.9
+  },
+  "ecuador-military-aircraft-crashes-into-buildings-near-airpor": {
+    "firstSeen": "2026-12-31T02:31:02.154Z",
+    "signature": "crash|crash",
     "norm": 57.1
   },
-  "sanitary-pad-dispenser-outside-washroom-at-delhi-airport-spa": {
-    "firstSeen": "2026-12-30T21:59:45.700Z",
+  "naveen-patnaik-again-warns-against-compromising-odisha-inter": {
+    "firstSeen": "2026-12-31T02:31:02.154Z",
+    "signature": "mp|war",
+    "norm": 55.4
+  },
+  "from-giant-namaste-themed-pillars-to-aircraft-murals-delhi-s": {
+    "firstSeen": "2026-12-31T02:31:02.154Z",
+    "signature": "border|crore",
+    "norm": 55
+  },
+  "a-farmer-s-rs-10-lakh-subsidy-battle-with-bank-of-india-ends": {
+    "firstSeen": "2026-12-31T02:31:02.154Z",
+    "signature": "lakh|mp",
+    "norm": 53.2
+  },
+  "a-leaked-video-an-apology-and-a-sales-slump-why-gucci-shares": {
+    "firstSeen": "2026-12-31T02:31:02.154Z",
     "signature": "mp|video",
-    "norm": 50.2
+    "norm": 52
   },
-  "connecticut-man-inherited-1-225m-property-court-upholds-awar": {
-    "firstSeen": "2026-12-30T21:59:45.700Z",
-    "signature": "war",
+  "uttar-pradesh-polls-2027-sp-offers-congress-fewer-than-50-se": {
+    "firstSeen": "2026-12-31T02:31:02.154Z",
+    "signature": "alliance|congress|poll",
+    "norm": 50.9
+  },
+  "2-siblings-die-after-consuming-cake-in-maharashtra-cops": {
+    "firstSeen": "2026-12-31T02:31:02.154Z",
+    "signature": "maharashtra",
     "norm": 46.3
   },
-  "meghalaya-cousins-14-and-10-saved-toddler-from-river-receive": {
-    "firstSeen": "2026-12-30T21:59:45.700Z",
-    "signature": "war",
-    "norm": 46.3
+  "37-indian-origin-healthcare-experts-honoured-in-king-charles": {
+    "firstSeen": "2026-12-31T02:31:02.154Z",
+    "signature": "mp",
+    "norm": 45.9
   },
-  "delhi-s-dust-pollution-problem-how-a-3d-map-of-its-roads-cou": {
-    "firstSeen": "2026-12-30T21:59:45.700Z",
-    "signature": "poll",
-    "norm": 44
+  "pappanjis-and-pop-up-carnivals-how-kochi-bids-goodbye-to-202": {
+    "firstSeen": "2026-12-31T02:31:02.154Z",
+    "signature": "star",
+    "norm": 44.3
   },
-  "tejashwi-yadav-accuses-samrat-choudhary-govt-of-abolishing-w": {
-    "firstSeen": "2026-12-30T21:59:45.700Z",
+  "odisha-cabinet-approves-agreement-reached-between-odisha-chh": {
+    "firstSeen": "2026-12-31T02:31:02.154Z",
     "signature": "cabinet",
     "norm": 44
   },
-  "psychology-why-keeping-family-income-and-debt-secret-can-con": {
-    "firstSeen": "2026-12-30T21:59:45.700Z",
+  "temperatures-to-drop-across-north-india-this-week-as-cold-wa": {
+    "firstSeen": "2026-12-31T02:31:02.154Z",
+    "signature": "mp",
+    "norm": 44
+  },
+  "cannot-afford-a-meal-medicines-senior-citizens-widows-go-mon": {
+    "firstSeen": "2026-12-31T02:31:02.154Z",
+    "signature": "lakh",
+    "norm": 44
+  },
+  "108-ambulance-service-attended-to-7-72-lakh-emergencies-in-2": {
+    "firstSeen": "2026-12-31T02:31:02.154Z",
+    "signature": "lakh",
+    "norm": 44
+  },
+  "haryana-law-student-arrested-for-jumping-police-naka-with-th": {
+    "firstSeen": "2026-12-31T02:31:02.154Z",
+    "signature": "mp",
+    "norm": 44
+  },
+  "amid-heavy-snow-j-k-doctor-rides-jcb-to-reach-patients": {
+    "firstSeen": "2026-12-31T02:31:02.154Z",
+    "signature": "film",
+    "norm": 42.4
+  },
+  "opinion-opinion-2026-the-year-india-delivered": {
+    "firstSeen": "2026-12-31T02:31:02.154Z",
+    "signature": "",
+    "norm": 36
+  },
+  "delimitation-commission-cec-gyanesh-kumar-to-be-member-retir": {
+    "firstSeen": "2026-12-31T02:31:02.154Z",
     "signature": "",
     "norm": 33.9
   },
-  "kirti-azad-asks-speaker-om-birla-to-probe-mahua-moitra-s-fic": {
-    "firstSeen": "2026-12-30T21:59:45.700Z",
+  "tamil-nadu-vijay-govt-reveals-appointment-of-two-special-adv": {
+    "firstSeen": "2026-12-31T02:31:02.154Z",
+    "signature": "",
+    "norm": 33.9
+  },
+  "-operation-spider-to-check-smuggling-of-ganja-and-synthetic-": {
+    "firstSeen": "2026-12-31T02:31:02.154Z",
     "signature": "",
     "norm": 33.9
   }
