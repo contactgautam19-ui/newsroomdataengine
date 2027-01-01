@@ -1,302 +1,167 @@
 {
-  "ugc-equity-rules-reservation-debates-gain-momentum-in-u-p-as": {
-    "firstSeen": "2027-01-01T16:38:47.717Z",
-    "signature": "bjp|dead|dead|election|election|mla|opposition|protest|protest|war",
-    "norm": 95.8
+  "venezuela-opposition-leader-machado-calls-for-january-23-pro": {
+    "firstSeen": "2027-01-01T22:40:12.286Z",
+    "signature": "election|election|opposition|president|protest|protest",
+    "norm": 78.8
   },
-  "mumbai-cyber-fraud-elderly-chembur-couple-duped-of-4-25-lakh": {
-    "firstSeen": "2027-01-01T16:38:47.717Z",
-    "signature": "election|election|election commission|fraud|lakh",
-    "norm": 80.4
+  "-any-aggression-will-be-met-with-new-level-of-power-iran-top": {
+    "firstSeen": "2027-01-01T22:40:12.286Z",
+    "signature": "attack|attack|iran|war",
+    "norm": 77.2
   },
-  "5-ayyappa-devotees-from-karimnagar-among-six-feared-killed-i": {
-    "firstSeen": "2027-01-01T16:38:47.717Z",
-    "signature": "accident|fear|killed|killed|vote",
-    "norm": 80
+  "trs-k-kavitha-expresses-grief-over-deaths-of-ayyappa-devotee": {
+    "firstSeen": "2027-01-01T22:40:12.286Z",
+    "signature": "accident|death|grief|vote",
+    "norm": 72.6
   },
-  "sovereign-gold-bonds-early-redemption-in-january-2027-is-you": {
-    "firstSeen": "2027-01-01T16:38:47.717Z",
-    "signature": "dead|dead|gold|mp",
-    "norm": 80
-  },
-  "keralam-govt-sparks-controversy-by-marking-ayodhya-temple-co": {
-    "firstSeen": "2027-01-01T16:38:47.717Z",
-    "signature": "ayodhya|chief minister|congress|controversy|minister|mp|war",
-    "norm": 77.9
-  },
-  "-absolute-lie-iran-denies-supplying-cuba-with-attack-drones-": {
-    "firstSeen": "2027-01-01T16:38:47.717Z",
-    "signature": "attack|attack|drone|iran",
-    "norm": 74.9
-  },
-  "murder-accused-fatally-attacked-with-swords-daggers-on-court": {
-    "firstSeen": "2027-01-01T16:38:47.717Z",
-    "signature": "attack|attack|maharashtra|war",
-    "norm": 73
-  },
-  "karnataka-recruitment-scam-ed-finds-omr-sheet-tampering": {
-    "firstSeen": "2027-01-01T16:38:47.717Z",
-    "signature": "mp|recruitment|scam",
-    "norm": 70.3
-  },
-  "gurez-avalanche-death-toll-rises-to-72-cm-omar-orders-inquir": {
-    "firstSeen": "2027-01-01T16:38:47.717Z",
-    "signature": "death|killed|killed|toll",
+  "amritsar-bjp-leader-accuses-aap-govt-of-stifling-youth-prote": {
+    "firstSeen": "2027-01-01T22:40:12.286Z",
+    "signature": "aap|bjp|protest|protest",
     "norm": 69.6
   },
-  "amid-cyber-threats-rbi-starts-hiring-chiefs-for-ai-tech-info": {
-    "firstSeen": "2027-01-01T16:38:47.717Z",
-    "signature": "rbi|star|threat",
-    "norm": 66.9
+  "trump-says-america-is-stronger-safer-wealthier-in-new-year-m": {
+    "firstSeen": "2027-01-01T22:40:12.286Z",
+    "signature": "deal|mp|trump|trump",
+    "norm": 69.6
   },
-  "kohli-rohit-have-had-massive-impact-on-youngsters-says-india": {
-    "firstSeen": "2027-01-01T16:38:47.717Z",
-    "signature": "gst|kohli|mp|rohit",
-    "norm": 66.7
+  "in-havana-bombed-shipyard-collapsed-roofs-and-crushed-applia": {
+    "firstSeen": "2027-01-01T22:40:12.286Z",
+    "signature": "bomb|collapse|collapse|collapse",
+    "norm": 65.2
   },
-  "pakistan-s-isi-terror-trail-another-arrest-over-punjab-traff": {
-    "firstSeen": "2027-01-01T16:38:47.717Z",
-    "signature": "pakistan|terror|terror",
-    "norm": 66
+  "trump-wishes-americans-happy-new-year-says-us-is-in-its-stro": {
+    "firstSeen": "2027-01-01T22:40:12.286Z",
+    "signature": "mp|trump|trump",
+    "norm": 61.4
   },
-  "portraits-of-delusion-all-of-us-are-dead-2-more-k-dramas-to-": {
-    "firstSeen": "2027-01-01T16:38:47.717Z",
-    "signature": "dead|dead|war",
-    "norm": 65.6
-  },
-  "tamil-nadu-15-year-old-girl-with-speech-impairment-allegedly": {
-    "firstSeen": "2027-01-01T16:38:47.717Z",
-    "signature": "mp|rescue|rescue",
-    "norm": 63.9
-  },
-  "internet-outages-banking-hurdles-why-pakistan-cashless-islam": {
-    "firstSeen": "2027-01-01T16:38:47.717Z",
-    "signature": "pakistan|slam",
+  "dc-inspects-proposed-counting-centres-ahead-of-elections-in-": {
+    "firstSeen": "2027-01-01T22:40:12.286Z",
+    "signature": "election|election",
     "norm": 60
   },
-  "rbi-to-hire-ai-cybersecurity-and-technology-chiefs-amid-risi": {
-    "firstSeen": "2027-01-01T16:38:47.717Z",
-    "signature": "rbi|threat",
-    "norm": 60
+  "us-intelligence-chiefs-warn-lawmakers-about-cuba-drone-progr": {
+    "firstSeen": "2027-01-01T22:40:12.286Z",
+    "signature": "drone|threat|war",
+    "norm": 59.6
   },
-  "yogi-adityanath-takes-suo-motu-cognizance-of-tgt-pgt-exam-is": {
-    "firstSeen": "2027-01-01T16:38:47.717Z",
-    "signature": "exam|yogi",
-    "norm": 60
+  "govt-to-inaugurate-rs-82-crore-healthcare-projects-health-mi": {
+    "firstSeen": "2027-01-01T22:40:12.286Z",
+    "signature": "crore|minister",
+    "norm": 57.9
   },
-  "gurgaon-woman-gets-rs-1-85-lakh-refund-over-failed-holiday-m": {
-    "firstSeen": "2027-01-01T16:38:47.717Z",
-    "signature": "fund|lakh|mp",
-    "norm": 59.3
+  "four-children-among-22-rescued-from-snow-hit-aru-valley-in-k": {
+    "firstSeen": "2027-01-01T22:40:12.286Z",
+    "signature": "rescue|rescue",
+    "norm": 57.1
   },
-  "king-box-office-collection-day-8-live-updates-shah-rukh-khan": {
-    "firstSeen": "2027-01-01T16:38:47.717Z",
-    "signature": "box office|crore|khan|star",
-    "norm": 58.9
+  "clashes-minor-altercations-mar-new-year-celebrations-in-ludh": {
+    "firstSeen": "2027-01-01T22:40:12.286Z",
+    "signature": "clash|clash",
+    "norm": 57.1
   },
-  "sandeep-mistry-nirav-modi-aide-fugitive-economic-offender-pr": {
-    "firstSeen": "2027-01-01T16:38:47.717Z",
-    "signature": "modi|modi",
-    "norm": 58.3
+  "-action-will-be-taken-based-on-findings-of-government-appoin": {
+    "firstSeen": "2027-01-01T22:40:12.286Z",
+    "signature": "protest|protest",
+    "norm": 54.2
   },
-  "sabarimala-pilgrims-including-father-son-duo-from-karimnagar": {
-    "firstSeen": "2027-01-01T16:38:47.717Z",
-    "signature": "accident|fear",
-    "norm": 57.6
-  },
-  "govt-cuts-windfall-tax-on-diesel-exports-to-zero-as-oil-pric": {
-    "firstSeen": "2027-01-01T16:38:47.717Z",
-    "signature": "diesel|price|prices|tax",
-    "norm": 56.8
-  },
-  "new-rs-100-notes-to-have-glossy-finish-as-rbi-adds-protectiv": {
-    "firstSeen": "2027-01-01T16:38:47.717Z",
-    "signature": "rbi|weather",
-    "norm": 55.4
-  },
-  "mumbai-court-acquits-28-year-old-haryana-resident-in-8-500-a": {
-    "firstSeen": "2027-01-01T16:38:47.717Z",
-    "signature": "fraud|record",
-    "norm": 55.4
-  },
-  "india-wind-energy-sector-gets-a-major-boost-as-adani-5-mw-tu": {
-    "firstSeen": "2027-01-01T16:38:47.717Z",
-    "signature": "adani|rbi",
-    "norm": 54.7
-  },
-  "pm-viksit-bharat-rozgar-yojana-supports-creation-of-47-lakh-": {
-    "firstSeen": "2027-01-01T16:38:47.717Z",
-    "signature": "jobs|lakh",
-    "norm": 51.7
-  },
-  "komatireddy-seeks-toll-waiver-on-nh-65-during-sankranti": {
-    "firstSeen": "2027-01-01T16:38:47.717Z",
-    "signature": "toll",
-    "norm": 51.2
-  },
-  "new-indian-railways-rules-2027-beware-3-000-fine-for-stone-p": {
-    "firstSeen": "2027-01-01T16:38:47.717Z",
+  "choga-sets-sadri-jackets-himachali-apparel-finds-place-in-pu": {
+    "firstSeen": "2027-01-01T22:40:12.286Z",
     "signature": "war",
     "norm": 51.2
   },
-  "-respect-them-shami-wants-indian-team-management-to-give-a-f": {
-    "firstSeen": "2027-01-01T16:38:47.717Z",
-    "signature": "kohli|rohit",
-    "norm": 49.4
+  "govt-hospital-in-patti-adds-10-16-cr-diagnostic-maternal-car": {
+    "firstSeen": "2027-01-01T22:40:12.286Z",
+    "signature": "hospital",
+    "norm": 51.2
   },
-  "from-1-27-lakh-good-luck-grape-searches-to-50-000-gift-cards": {
-    "firstSeen": "2027-01-01T16:38:47.717Z",
-    "signature": "lakh",
+  "sewer-workers-call-off-stir-after-mp-chabbewal-assurance": {
+    "firstSeen": "2027-01-01T22:40:12.286Z",
+    "signature": "mp",
     "norm": 49
   },
-  "karnataka-government-will-act-against-private-finance-compan": {
-    "firstSeen": "2027-01-01T16:38:47.717Z",
-    "signature": "minister|mp",
-    "norm": 48.7
+  "rs-7-4-crore-bridge-in-hoshiarpur-to-boost-connectivity-to-k": {
+    "firstSeen": "2027-01-01T22:40:12.286Z",
+    "signature": "crore",
+    "norm": 49
   },
-  "tnpsc-mrb-to-handle-recruitment-for-some-posts-in-urban-loca": {
-    "firstSeen": "2027-01-01T16:38:47.717Z",
-    "signature": "recruitment",
+  "bjp-leader-questions-women-safety-after-snatching": {
+    "firstSeen": "2027-01-01T22:40:12.286Z",
+    "signature": "bjp",
+    "norm": 49
+  },
+  "gaza-officials-say-israeli-strikes-kill-at-least-18-includin": {
+    "firstSeen": "2027-01-01T22:40:12.286Z",
+    "signature": "israel",
     "norm": 48.2
   },
-  "centre-sanskriti-school-approach-supreme-court-against-delhi": {
-    "firstSeen": "2027-01-01T16:38:47.717Z",
-    "signature": "supreme court",
-    "norm": 47.1
+  "karnataka-gets-new-chief-justice": {
+    "firstSeen": "2027-01-01T22:40:12.286Z",
+    "signature": "high court",
+    "norm": 44
   },
-  "praja-seva-in-belagavi-minister-asks-officers-to-resolve-pub": {
-    "firstSeen": "2027-01-01T16:38:47.717Z",
-    "signature": "minister",
-    "norm": 45.9
-  },
-  "rahul-gandhi-would-offer-me-any-post-if-i-sought-one-jagga-r": {
-    "firstSeen": "2027-01-01T16:38:47.717Z",
-    "signature": "rahul gandhi",
-    "norm": 45.9
-  },
-  "salman-khan-makes-relationship-with-iulia-vantur-insta-offic": {
-    "firstSeen": "2027-01-01T16:38:47.717Z",
-    "signature": "khan",
-    "norm": 45.5
-  },
-  "varun-dhawan-rings-in-2027-with-daughter-lara-sara-ali-khan-": {
-    "firstSeen": "2027-01-01T16:38:47.717Z",
-    "signature": "khan",
-    "norm": 45.5
-  },
-  "manickam-tagore-accuses-centre-of-one-sided-delimitation-que": {
-    "firstSeen": "2027-01-01T16:38:47.717Z",
+  "sirsa-minor-accuses-schoolteacher-of-rape-wife-also-named-in": {
+    "firstSeen": "2027-01-01T22:40:12.286Z",
     "signature": "",
     "norm": 39.4
   },
-  "sri-sathya-sai-district-pushes-green-drive-amid-el-ni-o-cond": {
-    "firstSeen": "2027-01-01T16:38:47.717Z",
+  "ludhiana-in-memo-teacher-union-seeks-to-table-issues-before-": {
+    "firstSeen": "2027-01-01T22:40:12.286Z",
     "signature": "",
     "norm": 39.4
   },
-  "karimnagar-man-steals-rs-15k-out-of-grudge-against-police": {
-    "firstSeen": "2027-01-01T16:38:47.717Z",
+  "gndu-vc-nominated-to-panjab-university-senate": {
+    "firstSeen": "2027-01-01T22:40:12.286Z",
     "signature": "",
     "norm": 39.4
   },
-  "tata-steel-has-a-2030-problem-why-its-ceo-is-worried-about-i": {
-    "firstSeen": "2027-01-01T16:38:47.717Z",
+  "punjab-schools-told-to-brace-for-cold-wave-dense-fog-ahead-o": {
+    "firstSeen": "2027-01-01T22:40:12.286Z",
     "signature": "",
     "norm": 39.4
   },
-  "kbr-park-junction-works-gather-pace-five-piers-erected": {
-    "firstSeen": "2027-01-01T16:38:47.717Z",
+  "amritsar-district-secures-third-spot-in-north-zone-for-water": {
+    "firstSeen": "2027-01-01T22:40:12.286Z",
     "signature": "",
     "norm": 39.4
   },
-  "palakkad-pocso-arrest-yuva-morcha-activist-accused-of-assaul": {
-    "firstSeen": "2027-01-01T16:38:47.717Z",
+  "mod-plans-tunnels-under-ladakh-passes-to-boost-lac-connectiv": {
+    "firstSeen": "2027-01-01T22:40:12.286Z",
     "signature": "",
-    "norm": 37.4
+    "norm": 39.4
   },
-  "navi-mumbai-traffic-police-book-239-motorists-for-drunk-driv": {
-    "firstSeen": "2027-01-01T16:38:47.717Z",
+  "explainer-havoc-in-gurez-sonamarg": {
+    "firstSeen": "2027-01-01T22:40:12.286Z",
     "signature": "",
-    "norm": 37.4
+    "norm": 39.4
   },
-  "mysaa-review-a-violent-action-drama-that-fails-to-pack-a-pun": {
-    "firstSeen": "2027-01-01T16:38:47.717Z",
+  "commuting-on-waterlogged-potholed-jassur-link-road-in-nurpur": {
+    "firstSeen": "2027-01-01T22:40:12.286Z",
     "signature": "",
-    "norm": 37.4
+    "norm": 39.4
   },
-  "doctor-and-family-face-fir-over-dowry-and-assault-allegation": {
-    "firstSeen": "2027-01-01T16:38:47.717Z",
-    "signature": "",
-    "norm": 37.4
-  },
-  "-jab-kamal-khilta-hai-tab-lakshmi-aati-hain-cm-adityanath-ne": {
-    "firstSeen": "2027-01-01T16:38:47.717Z",
-    "signature": "",
-    "norm": 37.4
-  },
-  "grave-crimes-property-offences-decline-in-coimbatore-city": {
-    "firstSeen": "2027-01-01T16:38:47.717Z",
-    "signature": "",
-    "norm": 37.4
-  },
-  "ngt-seeks-explanation-from-thane-police-commissioner-over-ma": {
-    "firstSeen": "2027-01-01T16:38:47.717Z",
-    "signature": "",
-    "norm": 37.4
-  },
-  "refusal-to-talk-leads-to-woman-murder-in-shahjahanpur-rediff": {
-    "firstSeen": "2027-01-01T16:38:47.717Z",
-    "signature": "",
-    "norm": 37.4
-  },
-  "jay-bhanushali-attends-ex-wife-mahhi-vij-father-funeral": {
-    "firstSeen": "2027-01-01T16:38:47.717Z",
-    "signature": "",
-    "norm": 37.4
-  },
-  "mumbai-ahmedabad-bullet-train-project-first-stretch-to-be-op": {
-    "firstSeen": "2027-01-01T16:38:47.717Z",
+  "hyderabad-traffic-police-register-1-495-drunken-driving-case": {
+    "firstSeen": "2027-01-01T22:40:12.286Z",
     "signature": "",
     "norm": 36
   },
-  "sikkim-rolls-out-online-permit-system-for-tourists-visiting-": {
-    "firstSeen": "2027-01-01T16:38:47.717Z",
+  "srk-new-year-message-as-calendars-change-our-hearts-shouldnt": {
+    "firstSeen": "2027-01-01T22:40:12.286Z",
     "signature": "",
-    "norm": 33.9
+    "norm": 36
   },
-  "telangana-dgp-urges-police-to-prioritise-law-and-order-publi": {
-    "firstSeen": "2027-01-01T16:38:47.717Z",
+  "bangladesh-awami-league-announces-48-hour-hartal-amid-gopalg": {
+    "firstSeen": "2027-01-01T22:40:12.286Z",
     "signature": "",
-    "norm": 33.9
+    "norm": 36
   },
-  "cm-to-hand-over-2-000-free-metro-travel-passes-for-school-ar": {
-    "firstSeen": "2027-01-01T16:38:47.717Z",
+  "karnataka-man-murdered-in-bengaluru-police-launch-probe-says": {
+    "firstSeen": "2027-01-01T22:40:12.286Z",
     "signature": "",
-    "norm": 33.9
+    "norm": 36
   },
-  "kerala-hc-refuses-to-stay-i-b-ministry-order-cancelling-broa": {
-    "firstSeen": "2027-01-01T16:38:47.717Z",
+  "sheikh-hasina-blames-muhammad-yunus-bangladesh-pm-tarique-ra": {
+    "firstSeen": "2027-01-01T22:40:12.286Z",
     "signature": "",
-    "norm": 33.9
-  },
-  "grmb-asks-a-p-to-submit-dpr-of-chintalapudi-lis": {
-    "firstSeen": "2027-01-01T16:38:47.717Z",
-    "signature": "",
-    "norm": 33.9
-  },
-  "rape-accused-kills-22-year-old-victim-inside-her-home-in-up-": {
-    "firstSeen": "2027-01-01T16:38:47.717Z",
-    "signature": "",
-    "norm": 33.9
-  },
-  "somnath-corridor-gujarat-dy-cm-inspects-demolition-site-as-p": {
-    "firstSeen": "2027-01-01T16:38:47.717Z",
-    "signature": "",
-    "norm": 33.9
-  },
-  "hc-adult-woman-cant-be-forced-to-disclose-location-even-to-p": {
-    "firstSeen": "2027-01-01T16:38:47.717Z",
-    "signature": "",
-    "norm": 33.9
+    "norm": 36
   }
 }
