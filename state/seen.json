@@ -1,51 +1,176 @@
 {
-  "two-indian-seafarers-missing-after-oil-tanker-attacked-in-st": {
-    "firstSeen": "2027-01-01T00:19:27.424Z",
-    "signature": "attack|attack|mp|rescue|rescue",
-    "norm": 76.3
+  "tarique-rahman-sends-new-year-gifts-to-pm-modi-amid-india-ba": {
+    "firstSeen": "2027-01-01T08:05:16.284Z",
+    "signature": "ipl|minister|modi|modi|prime minister|protest|protest",
+    "norm": 82
   },
-  "illinois-woman-ordered-to-pay-20k-credit-card-debt-court-rev": {
-    "firstSeen": "2027-01-01T00:19:27.424Z",
-    "signature": "fund|record|verdict|war",
-    "norm": 69.4
+  "j-k-avalanche-live-updates-eight-army-teams-reach-avalanche-": {
+    "firstSeen": "2027-01-01T08:05:16.284Z",
+    "signature": "army|rescue|rescue|war|warning",
+    "norm": 77.8
   },
-  "missouri-man-falls-through-bedroom-floor-discovers-hidden-23": {
-    "firstSeen": "2027-01-01T00:19:27.424Z",
-    "signature": "collapse|collapse|collapse",
-    "norm": 58.3
+  "virginia-becomes-the-fourth-us-state-to-declare-emergency-af": {
+    "firstSeen": "2027-01-01T08:05:16.284Z",
+    "signature": "attack|attack|governor|threat",
+    "norm": 71
   },
-  "odisha-s-coal-town-on-shaky-ground": {
-    "firstSeen": "2027-01-01T00:19:27.424Z",
-    "signature": "lakh|threat",
+  "3-women-techies-killed-after-suv-overturns-on-bengaluru-tiru": {
+    "firstSeen": "2027-01-01T08:05:16.284Z",
+    "signature": "killed|killed|mp|war",
+    "norm": 71
+  },
+  "from-missile-tech-to-marine-engines-what-india-s-defence-sec": {
+    "firstSeen": "2027-01-01T08:05:16.284Z",
+    "signature": "army|border|china|crore|defence|war",
+    "norm": 71
+  },
+  "biren-singh-meets-pm-modi-days-after-being-appointed-bjp-s-c": {
+    "firstSeen": "2027-01-01T08:05:16.284Z",
+    "signature": "bjp|election|election|modi|modi|mp",
+    "norm": 68
+  },
+  "indian-origin-teen-14-builds-robot-later-raises-68-million-f": {
+    "firstSeen": "2027-01-01T08:05:16.284Z",
+    "signature": "drone|mp|star|war",
+    "norm": 68
+  },
+  "5-juveniles-accused-in-pune-s-2026-katraj-murder-among-10-bo": {
+    "firstSeen": "2027-01-01T08:05:16.284Z",
+    "signature": "attack|attack|maharashtra",
+    "norm": 68
+  },
+  "at-least-60-dead-after-avalanche-buries-kashmir-village": {
+    "firstSeen": "2027-01-01T08:05:16.284Z",
+    "signature": "dead|dead|mp",
+    "norm": 67.6
+  },
+  "sharad-pawar-admitted-to-south-mumbai-hospital-for-follow-up": {
+    "firstSeen": "2027-01-01T08:05:16.284Z",
+    "signature": "hospital|minister|war",
+    "norm": 67.6
+  },
+  "suicide-by-woman-in-belagavi-triggers-demand-for-action-agai": {
+    "firstSeen": "2027-01-01T08:05:16.284Z",
+    "signature": "dead|dead|mp",
+    "norm": 66
+  },
+  "-worried-about-gurez-omar-abdullah-s-old-warning-resurfaces-": {
+    "firstSeen": "2027-01-01T08:05:16.284Z",
+    "signature": "devastat|row|war|warning",
+    "norm": 65.5
+  },
+  "forest-department-staff-injured-in-elephant-attack-in-kodagu": {
+    "firstSeen": "2027-01-01T08:05:16.284Z",
+    "signature": "attack|attack|injured",
+    "norm": 64.5
+  },
+  "-no-network-villages-cut-off-omar-abdullah-says-army-was-una": {
+    "firstSeen": "2027-01-01T08:05:16.284Z",
+    "signature": "army|chief minister|minister|war",
+    "norm": 63.5
+  },
+  "gurez-avalanche-news-live-updates-30-bodies-recovered-25-28-": {
+    "firstSeen": "2027-01-01T08:05:16.284Z",
+    "signature": "army|rescue|rescue",
+    "norm": 62.8
+  },
+  "devotees-throng-vizianagaram-temples-on-new-year-s-day-2027-": {
+    "firstSeen": "2027-01-01T08:05:16.284Z",
+    "signature": "mp|vote|war",
+    "norm": 59.7
+  },
+  "new-year-celebrations-live-india-rings-in-2027-as-pm-modi-wi": {
+    "firstSeen": "2027-01-01T08:05:16.284Z",
+    "signature": "modi|modi",
+    "norm": 57.1
+  },
+  "new-rbi-rules-from-january-1-key-changes-for-bank-customers-": {
+    "firstSeen": "2027-01-01T08:05:16.284Z",
+    "signature": "rbi|row",
     "norm": 55.4
   },
-  "psychology-what-children-s-elaborate-stories-reveal-about-th": {
-    "firstSeen": "2027-01-01T00:19:27.424Z",
-    "signature": "emotional|mp",
+  "london-ex-council-director-s-4-58-million-discrimination-awa": {
+    "firstSeen": "2027-01-01T08:05:16.284Z",
+    "signature": "mp|war",
     "norm": 55.4
   },
-  "retired-ias-officer-rajesh-khullar-resigns-as-haryana-cm-s-c": {
-    "firstSeen": "2027-01-01T00:19:27.424Z",
-    "signature": "chief minister|minister",
+  "cold-weather-prevails-in-punjab-and-haryana-faridkot-reels-a": {
+    "firstSeen": "2027-01-01T08:05:16.284Z",
+    "signature": "record|weather",
+    "norm": 52.4
+  },
+  "gurez-avalanche-are-kashmir-s-mountain-communities-prepared-": {
+    "firstSeen": "2027-01-01T08:05:16.284Z",
+    "signature": "alert|disaster",
+    "norm": 52.1
+  },
+  "will-implement-ucc-in-assam-in-2027-as-president-gives-nod-t": {
+    "firstSeen": "2027-01-01T08:05:16.284Z",
+    "signature": "mp|president",
     "norm": 50.5
   },
-  "qatar-regains-top-lng-supplier-spot-accounts-for-1-3-of-impo": {
-    "firstSeen": "2027-01-01T00:19:27.424Z",
+  "indian-origin-researchers-develop-waterproof-heart-monitor-w": {
+    "firstSeen": "2027-01-01T08:05:16.284Z",
+    "signature": "record|star",
+    "norm": 48.7
+  },
+  "centre-fixes-2026-ias-seniority-year-for-officers-covered-by": {
+    "firstSeen": "2027-01-01T08:05:16.284Z",
+    "signature": "ruling|supreme court",
+    "norm": 48.7
+  },
+  "minister-for-scheduled-tribes-welfare-t-raghumurthy-directs-": {
+    "firstSeen": "2027-01-01T08:05:16.284Z",
+    "signature": "minister|mp",
+    "norm": 48.7
+  },
+  "crimes-in-bapatla-district-fall-29-23-in-2026-while-cybercri": {
+    "firstSeen": "2027-01-01T08:05:16.284Z",
+    "signature": "death",
+    "norm": 46.3
+  },
+  "ministry-of-information-and-broadcasting-revokes-broadcastin": {
+    "firstSeen": "2027-01-01T08:05:16.284Z",
     "signature": "mp",
     "norm": 45.9
   },
-  "afghan-refugee-saw-mother-struggle-for-work-in-uk-builds-lan": {
-    "firstSeen": "2027-01-01T00:19:27.424Z",
-    "signature": "star",
-    "norm": 42.4
+  "man-charged-rs-120-extra-for-beer-consumer-court-orders-liqu": {
+    "firstSeen": "2027-01-01T08:05:16.284Z",
+    "signature": "bill",
+    "norm": 44
   },
-  "in-a-first-nhai-scraps-tender-after-abnormally-low-l1-quote": {
-    "firstSeen": "2027-01-01T00:19:27.424Z",
+  "hyderabad-police-book-1-472-drunk-driving-cases-from-new-yea": {
+    "firstSeen": "2027-01-01T08:05:16.284Z",
     "signature": "",
     "norm": 36
   },
-  "from-chocolates-to-cars-foreign-stuff-could-cost-less-from-t": {
-    "firstSeen": "2027-01-01T00:19:27.424Z",
+  "government-notifies-telecommunications-television-radio-and-": {
+    "firstSeen": "2027-01-01T08:05:16.284Z",
+    "signature": "",
+    "norm": 36
+  },
+  "16-us-states-raise-minimum-wages-from-january-1-affecting-6-": {
+    "firstSeen": "2027-01-01T08:05:16.284Z",
+    "signature": "",
+    "norm": 33.9
+  },
+  "why-is-the-government-seeking-citizens-inputs-on-online-safe": {
+    "firstSeen": "2027-01-01T08:05:16.284Z",
+    "signature": "",
+    "norm": 33.9
+  },
+  "praja-seve-event-in-tikota-in-vijayapura-on-february-2": {
+    "firstSeen": "2027-01-01T08:05:16.284Z",
+    "signature": "",
+    "norm": 33.9
+  },
+  "the-worrying-lifestyle-keralam-s-ncd-challenges-continue-des": {
+    "firstSeen": "2027-01-01T08:05:16.284Z",
+    "signature": "",
+    "norm": 33.9
+  },
+  "cyberabad-traffic-police-review-traffic-management-amid-miya": {
+    "firstSeen": "2027-01-01T08:05:16.284Z",
     "signature": "",
     "norm": 33.9
   }
