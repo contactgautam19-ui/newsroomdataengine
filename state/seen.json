@@ -1,167 +1,112 @@
 {
-  "venezuela-opposition-leader-machado-calls-for-january-23-pro": {
-    "firstSeen": "2027-01-01T22:40:12.286Z",
-    "signature": "election|election|opposition|president|protest|protest",
-    "norm": 78.8
+  "u-s-israel-strikes-on-iran-live-updates-trump-says-u-s-struc": {
+    "firstSeen": "2027-01-02T03:21:02.199Z",
+    "signature": "aerial|attack|attack|drone|iran|israel|mp|trump|trump",
+    "norm": 95.5
   },
-  "-any-aggression-will-be-met-with-new-level-of-power-iran-top": {
-    "firstSeen": "2027-01-01T22:40:12.286Z",
-    "signature": "attack|attack|iran|war",
-    "norm": 77.2
+  "-double-epic-fury-trump-as-us-drops-mother-of-all-bombs-on-i": {
+    "firstSeen": "2027-01-02T03:21:02.199Z",
+    "signature": "bomb|fury|fury|iran|mp|trump|trump",
+    "norm": 90.5
   },
-  "trs-k-kavitha-expresses-grief-over-deaths-of-ayyappa-devotee": {
-    "firstSeen": "2027-01-01T22:40:12.286Z",
-    "signature": "accident|death|grief|vote",
-    "norm": 72.6
+  "-50-50-trump-on-chances-of-mojtaba-khamenei-being-killed-in-": {
+    "firstSeen": "2027-01-02T03:21:02.199Z",
+    "signature": "killed|killed|mp|president|trump|trump",
+    "norm": 83.2
   },
-  "amritsar-bjp-leader-accuses-aap-govt-of-stifling-youth-prote": {
-    "firstSeen": "2027-01-01T22:40:12.286Z",
-    "signature": "aap|bjp|protest|protest",
-    "norm": 69.6
+  "jammu-kashmir-avalanche-updates-death-count-in-gurez-tragedy": {
+    "firstSeen": "2027-01-02T03:21:02.199Z",
+    "signature": "chief minister|death|minister|rescue|rescue|tragedy",
+    "norm": 81.6
   },
-  "trump-says-america-is-stronger-safer-wealthier-in-new-year-m": {
-    "firstSeen": "2027-01-01T22:40:12.286Z",
-    "signature": "deal|mp|trump|trump",
-    "norm": 69.6
+  "us-israel-iran-war-live-updates-israeli-pm-says-iran-strikes": {
+    "firstSeen": "2027-01-02T03:21:02.199Z",
+    "signature": "explosion|explosion|iran|israel|war",
+    "norm": 79.7
   },
-  "in-havana-bombed-shipyard-collapsed-roofs-and-crushed-applia": {
-    "firstSeen": "2027-01-01T22:40:12.286Z",
-    "signature": "bomb|collapse|collapse|collapse",
-    "norm": 65.2
+  "us-israel-iran-war-explosions-heard-in-uae-dubai-jordan-saud": {
+    "firstSeen": "2027-01-02T03:21:02.199Z",
+    "signature": "explosion|explosion|iran|israel|war",
+    "norm": 78.2
   },
-  "trump-wishes-americans-happy-new-year-says-us-is-in-its-stro": {
-    "firstSeen": "2027-01-01T22:40:12.286Z",
-    "signature": "mp|trump|trump",
-    "norm": 61.4
+  "iran-s-former-nuclear-negotiator-saeed-jalili-killed-along-w": {
+    "firstSeen": "2027-01-02T03:21:02.199Z",
+    "signature": "death|iran|israel|killed|killed",
+    "norm": 77.9
   },
-  "dc-inspects-proposed-counting-centres-ahead-of-elections-in-": {
-    "firstSeen": "2027-01-01T22:40:12.286Z",
-    "signature": "election|election",
-    "norm": 60
+  "iran-arrests-dozens-over-alleged-links-to-anti-government-pr": {
+    "firstSeen": "2027-01-02T03:21:02.199Z",
+    "signature": "iran|israel|opposition|protest|protest",
+    "norm": 76.3
   },
-  "us-intelligence-chiefs-warn-lawmakers-about-cuba-drone-progr": {
-    "firstSeen": "2027-01-01T22:40:12.286Z",
-    "signature": "drone|threat|war",
-    "norm": 59.6
+  "local-jammu-and-kashmir-villagers-continue-their-protests": {
+    "firstSeen": "2027-01-02T03:21:02.199Z",
+    "signature": "chief minister|minister|protest|protest|weather",
+    "norm": 75.3
   },
-  "govt-to-inaugurate-rs-82-crore-healthcare-projects-health-mi": {
-    "firstSeen": "2027-01-01T22:40:12.286Z",
-    "signature": "crore|minister",
-    "norm": 57.9
+  "saudi-arabia-plans-to-borrow-67-billion-who-will-lend-the-mo": {
+    "firstSeen": "2027-01-02T03:21:02.199Z",
+    "signature": "bill|billion|budget|fund|minister|row",
+    "norm": 74
   },
-  "four-children-among-22-rescued-from-snow-hit-aru-valley-in-k": {
-    "firstSeen": "2027-01-01T22:40:12.286Z",
-    "signature": "rescue|rescue",
-    "norm": 57.1
+  "madhya-pradesh-recorded-65-tiger-deaths-in-2026": {
+    "firstSeen": "2027-01-02T03:21:02.199Z",
+    "signature": "death|record|row|toll",
+    "norm": 68.4
   },
-  "clashes-minor-altercations-mar-new-year-celebrations-in-ludh": {
-    "firstSeen": "2027-01-01T22:40:12.286Z",
-    "signature": "clash|clash",
-    "norm": 57.1
+  "us-drops-mother-of-all-bombs-on-iran-mojtaba-khamenei-target": {
+    "firstSeen": "2027-01-02T03:21:02.199Z",
+    "signature": "bomb|iran|israel",
+    "norm": 64.5
   },
-  "-action-will-be-taken-based-on-findings-of-government-appoin": {
-    "firstSeen": "2027-01-01T22:40:12.286Z",
-    "signature": "protest|protest",
-    "norm": 54.2
+  "us-drops-mother-of-all-bombs-on-iran-watch": {
+    "firstSeen": "2027-01-02T03:21:02.199Z",
+    "signature": "bomb|iran|watch",
+    "norm": 63.2
   },
-  "choga-sets-sadri-jackets-himachali-apparel-finds-place-in-pu": {
-    "firstSeen": "2027-01-01T22:40:12.286Z",
-    "signature": "war",
-    "norm": 51.2
+  "watch-israel-us-release-footage-of-jets-taking-off-for-fresh": {
+    "firstSeen": "2027-01-02T03:21:02.199Z",
+    "signature": "footage|iran|israel|watch",
+    "norm": 60.8
   },
-  "govt-hospital-in-patti-adds-10-16-cr-diagnostic-maternal-car": {
-    "firstSeen": "2027-01-01T22:40:12.286Z",
-    "signature": "hospital",
-    "norm": 51.2
+  "rbi-launches-4-initiatives-to-simplify-banking-what-changes-": {
+    "firstSeen": "2027-01-02T03:21:02.199Z",
+    "signature": "governor|mp|rbi",
+    "norm": 59.3
   },
-  "sewer-workers-call-off-stir-after-mp-chabbewal-assurance": {
-    "firstSeen": "2027-01-01T22:40:12.286Z",
-    "signature": "mp",
-    "norm": 49
-  },
-  "rs-7-4-crore-bridge-in-hoshiarpur-to-boost-connectivity-to-k": {
-    "firstSeen": "2027-01-01T22:40:12.286Z",
-    "signature": "crore",
-    "norm": 49
-  },
-  "bjp-leader-questions-women-safety-after-snatching": {
-    "firstSeen": "2027-01-01T22:40:12.286Z",
-    "signature": "bjp",
-    "norm": 49
-  },
-  "gaza-officials-say-israeli-strikes-kill-at-least-18-includin": {
-    "firstSeen": "2027-01-01T22:40:12.286Z",
-    "signature": "israel",
+  "jkbose-class-12-result-2026-out-today-live-jk-12-winter-zone": {
+    "firstSeen": "2027-01-02T03:21:02.199Z",
+    "signature": "result",
     "norm": 48.2
   },
-  "karnataka-gets-new-chief-justice": {
-    "firstSeen": "2027-01-01T22:40:12.286Z",
-    "signature": "high court",
+  "michael-schumacher-no-longer-bedridden-can-move-around-in-wh": {
+    "firstSeen": "2027-01-02T03:21:02.199Z",
+    "signature": "accident",
+    "norm": 48.2
+  },
+  "why-some-children-become-unusually-quiet-around-certain-adul": {
+    "firstSeen": "2027-01-02T03:21:02.199Z",
+    "signature": "mp",
     "norm": 44
   },
-  "sirsa-minor-accuses-schoolteacher-of-rape-wife-also-named-in": {
-    "firstSeen": "2027-01-01T22:40:12.286Z",
+  "snowfall-disrupts-himachal-172-roads-shut-vehicles-stranded-": {
+    "firstSeen": "2027-01-02T03:21:02.199Z",
     "signature": "",
-    "norm": 39.4
+    "norm": 33.9
   },
-  "ludhiana-in-memo-teacher-union-seeks-to-table-issues-before-": {
-    "firstSeen": "2027-01-01T22:40:12.286Z",
+  "24-new-amrit-bharat-trains-in-2027-delhi-howrah-fare-may-be-": {
+    "firstSeen": "2027-01-02T03:21:02.199Z",
     "signature": "",
-    "norm": 39.4
+    "norm": 33.9
   },
-  "gndu-vc-nominated-to-panjab-university-senate": {
-    "firstSeen": "2027-01-01T22:40:12.286Z",
+  "for-11-months-no-births-in-149-ratnagiri-villages-govt-denie": {
+    "firstSeen": "2027-01-02T03:21:02.199Z",
     "signature": "",
-    "norm": 39.4
+    "norm": 33.9
   },
-  "punjab-schools-told-to-brace-for-cold-wave-dense-fog-ahead-o": {
-    "firstSeen": "2027-01-01T22:40:12.286Z",
+  "air-india-issues-travel-advisory-amid-fresh-escalations-in-m": {
+    "firstSeen": "2027-01-02T03:21:02.199Z",
     "signature": "",
-    "norm": 39.4
-  },
-  "amritsar-district-secures-third-spot-in-north-zone-for-water": {
-    "firstSeen": "2027-01-01T22:40:12.286Z",
-    "signature": "",
-    "norm": 39.4
-  },
-  "mod-plans-tunnels-under-ladakh-passes-to-boost-lac-connectiv": {
-    "firstSeen": "2027-01-01T22:40:12.286Z",
-    "signature": "",
-    "norm": 39.4
-  },
-  "explainer-havoc-in-gurez-sonamarg": {
-    "firstSeen": "2027-01-01T22:40:12.286Z",
-    "signature": "",
-    "norm": 39.4
-  },
-  "commuting-on-waterlogged-potholed-jassur-link-road-in-nurpur": {
-    "firstSeen": "2027-01-01T22:40:12.286Z",
-    "signature": "",
-    "norm": 39.4
-  },
-  "hyderabad-traffic-police-register-1-495-drunken-driving-case": {
-    "firstSeen": "2027-01-01T22:40:12.286Z",
-    "signature": "",
-    "norm": 36
-  },
-  "srk-new-year-message-as-calendars-change-our-hearts-shouldnt": {
-    "firstSeen": "2027-01-01T22:40:12.286Z",
-    "signature": "",
-    "norm": 36
-  },
-  "bangladesh-awami-league-announces-48-hour-hartal-amid-gopalg": {
-    "firstSeen": "2027-01-01T22:40:12.286Z",
-    "signature": "",
-    "norm": 36
-  },
-  "karnataka-man-murdered-in-bengaluru-police-launch-probe-says": {
-    "firstSeen": "2027-01-01T22:40:12.286Z",
-    "signature": "",
-    "norm": 36
-  },
-  "sheikh-hasina-blames-muhammad-yunus-bangladesh-pm-tarique-ra": {
-    "firstSeen": "2027-01-01T22:40:12.286Z",
-    "signature": "",
-    "norm": 36
+    "norm": 33.9
   }
 }
