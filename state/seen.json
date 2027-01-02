@@ -1,111 +1,136 @@
 {
-  "u-s-israel-strikes-on-iran-live-updates-trump-says-u-s-struc": {
-    "firstSeen": "2027-01-02T03:21:02.199Z",
-    "signature": "aerial|attack|attack|drone|iran|israel|mp|trump|trump",
-    "norm": 95.5
+  "kashmir-avalanche-death-toll-72-10-missing-as-rescue-operati": {
+    "firstSeen": "2027-01-02T11:20:12.514Z",
+    "signature": "chief minister|death|ipo|minister|rescue|rescue|toll",
+    "norm": 87.6
   },
-  "-double-epic-fury-trump-as-us-drops-mother-of-all-bombs-on-i": {
-    "firstSeen": "2027-01-02T03:21:02.199Z",
-    "signature": "bomb|fury|fury|iran|mp|trump|trump",
-    "norm": 90.5
+  "owaisi-urges-restraint-on-all-sides-following-us-israel-atta": {
+    "firstSeen": "2027-01-02T11:20:12.514Z",
+    "signature": "attack|attack|iran|israel|president",
+    "norm": 80.7
   },
-  "-50-50-trump-on-chances-of-mojtaba-khamenei-being-killed-in-": {
-    "firstSeen": "2027-01-02T03:21:02.199Z",
-    "signature": "killed|killed|mp|president|trump|trump",
-    "norm": 83.2
+  "why-delay-oath-taking-of-ladakh-local-body-poll-winners-asks": {
+    "firstSeen": "2027-01-02T11:20:12.514Z",
+    "signature": "congress|election|election|first-ever|poll|war",
+    "norm": 77.2
   },
-  "jammu-kashmir-avalanche-updates-death-count-in-gurez-tragedy": {
-    "firstSeen": "2027-01-02T03:21:02.199Z",
-    "signature": "chief minister|death|minister|rescue|rescue|tragedy",
-    "norm": 81.6
+  "jaishankar-speaks-to-oman-foreign-minister-over-indians-safe": {
+    "firstSeen": "2027-01-02T11:20:12.514Z",
+    "signature": "border|iran|israel|jaishankar|minister|war",
+    "norm": 76.9
   },
-  "us-israel-iran-war-live-updates-israeli-pm-says-iran-strikes": {
-    "firstSeen": "2027-01-02T03:21:02.199Z",
-    "signature": "explosion|explosion|iran|israel|war",
-    "norm": 79.7
+  "200-jets-hundreds-of-bombs-and-a-relentless-israeli-assault-": {
+    "firstSeen": "2027-01-02T11:20:12.514Z",
+    "signature": "bomb|defence|iran|israel",
+    "norm": 72.6
   },
-  "us-israel-iran-war-explosions-heard-in-uae-dubai-jordan-saud": {
-    "firstSeen": "2027-01-02T03:21:02.199Z",
-    "signature": "explosion|explosion|iran|israel|war",
-    "norm": 78.2
+  "iranian-embassy-in-delhi-rejects-u-s-claims-of-attack-plots-": {
+    "firstSeen": "2027-01-02T11:20:12.514Z",
+    "signature": "attack|attack|iran",
+    "norm": 69.6
   },
-  "iran-s-former-nuclear-negotiator-saeed-jalili-killed-along-w": {
-    "firstSeen": "2027-01-02T03:21:02.199Z",
-    "signature": "death|iran|israel|killed|killed",
-    "norm": 77.9
+  "kashmir-avalanches-could-72-lives-have-been-saved-the-hindu-": {
+    "firstSeen": "2027-01-02T11:20:12.514Z",
+    "signature": "devastat|record|rescue|rescue",
+    "norm": 68.7
   },
-  "iran-arrests-dozens-over-alleged-links-to-anti-government-pr": {
-    "firstSeen": "2027-01-02T03:21:02.199Z",
-    "signature": "iran|israel|opposition|protest|protest",
-    "norm": 76.3
+  "u-s-israel-strikes-on-iran-live-updates-pm-modi-chairs-key-m": {
+    "firstSeen": "2027-01-02T11:20:12.514Z",
+    "signature": "iran|israel|modi|modi",
+    "norm": 65.1
   },
-  "local-jammu-and-kashmir-villagers-continue-their-protests": {
-    "firstSeen": "2027-01-02T03:21:02.199Z",
-    "signature": "chief minister|minister|protest|protest|weather",
-    "norm": 75.3
+  "india-reviews-west-asia-situation-after-u-s-israel-strikes-p": {
+    "firstSeen": "2027-01-02T11:20:12.514Z",
+    "signature": "israel|modi|modi",
+    "norm": 62.5
   },
-  "saudi-arabia-plans-to-borrow-67-billion-who-will-lend-the-mo": {
-    "firstSeen": "2027-01-02T03:21:02.199Z",
-    "signature": "bill|billion|budget|fund|minister|row",
-    "norm": 74
+  "odisha-labourer-became-unpaid-traffic-guardian-set-to-become": {
+    "firstSeen": "2027-01-02T11:20:12.514Z",
+    "signature": "accident|ipl",
+    "norm": 57.6
   },
-  "madhya-pradesh-recorded-65-tiger-deaths-in-2026": {
-    "firstSeen": "2027-01-02T03:21:02.199Z",
-    "signature": "death|record|row|toll",
-    "norm": 68.4
+  "-cringe-internet-divided-over-do-you-love-me-like-a-dog-from": {
+    "firstSeen": "2027-01-02T11:20:12.514Z",
+    "signature": "mp|war",
+    "norm": 57.1
   },
-  "us-drops-mother-of-all-bombs-on-iran-mojtaba-khamenei-target": {
-    "firstSeen": "2027-01-02T03:21:02.199Z",
-    "signature": "bomb|iran|israel",
-    "norm": 64.5
+  "indian-origin-adelaide-teen-13-to-vie-for-a-1m-at-australian": {
+    "firstSeen": "2027-01-02T11:20:12.514Z",
+    "signature": "mp|slam",
+    "norm": 55.4
   },
-  "us-drops-mother-of-all-bombs-on-iran-watch": {
-    "firstSeen": "2027-01-02T03:21:02.199Z",
-    "signature": "bomb|iran|watch",
-    "norm": 63.2
+  "keralam-fire-dept-kochi-corporation-to-initiate-corrective-s": {
+    "firstSeen": "2027-01-02T11:20:12.514Z",
+    "signature": "blaze|fire|fire",
+    "norm": 55.4
   },
-  "watch-israel-us-release-footage-of-jets-taking-off-for-fresh": {
-    "firstSeen": "2027-01-02T03:21:02.199Z",
-    "signature": "footage|iran|israel|watch",
-    "norm": 60.8
+  "india-cracks-down-on-secret-drug-factories-142-synthetic-dru": {
+    "firstSeen": "2027-01-02T11:20:12.514Z",
+    "signature": "actor|maharashtra",
+    "norm": 53.9
   },
-  "rbi-launches-4-initiatives-to-simplify-banking-what-changes-": {
-    "firstSeen": "2027-01-02T03:21:02.199Z",
-    "signature": "governor|mp|rbi",
-    "norm": 59.3
+  "-want-to-dedicate-my-time-to-philosophy-spirituality-j-k-s-f": {
+    "firstSeen": "2027-01-02T11:20:12.514Z",
+    "signature": "cabinet|congress|governor",
+    "norm": 52.7
   },
-  "jkbose-class-12-result-2026-out-today-live-jk-12-winter-zone": {
-    "firstSeen": "2027-01-02T03:21:02.199Z",
-    "signature": "result",
-    "norm": 48.2
+  "major-fire-breaks-out-at-garment-market-in-kolkata": {
+    "firstSeen": "2027-01-02T11:20:12.514Z",
+    "signature": "fire|fire",
+    "norm": 52.4
   },
-  "michael-schumacher-no-longer-bedridden-can-move-around-in-wh": {
-    "firstSeen": "2027-01-02T03:21:02.199Z",
-    "signature": "accident",
-    "norm": 48.2
+  "gas-leak-suspected-at-underground-coal-mine-in-telangana-s-m": {
+    "firstSeen": "2027-01-02T11:20:12.514Z",
+    "signature": "evacuat|gas leak",
+    "norm": 52.1
   },
-  "why-some-children-become-unusually-quiet-around-certain-adul": {
-    "firstSeen": "2027-01-02T03:21:02.199Z",
+  "u-p-congress-chief-confident-of-auspicious-alliance-with-sp-": {
+    "firstSeen": "2027-01-02T11:20:12.514Z",
+    "signature": "alliance|congress|lok sabha|poll",
+    "norm": 52.1
+  },
+  "in-visakhapatnam-unchecked-effluents-and-plastic-waste-threa": {
+    "firstSeen": "2027-01-02T11:20:12.514Z",
+    "signature": "threat|war",
+    "norm": 52.1
+  },
+  "good-performance-on-health-indicators-makes-andhra-pradesh-e": {
+    "firstSeen": "2027-01-02T11:20:12.514Z",
+    "signature": "crore|fund",
+    "norm": 48.7
+  },
+  "railways-amendment-act-2026-aimed-at-privatisation-of-railwa": {
+    "firstSeen": "2027-01-02T11:20:12.514Z",
+    "signature": "mp|parliament",
+    "norm": 48.7
+  },
+  "aviation-ministry-holds-meeting-with-airlines-to-review-flig": {
+    "firstSeen": "2027-01-02T11:20:12.514Z",
+    "signature": "israel",
+    "norm": 46.3
+  },
+  "us-suspends-hormuz-transit-support-as-iran-conflict-reignite": {
+    "firstSeen": "2027-01-02T11:20:12.514Z",
+    "signature": "iran",
+    "norm": 46.3
+  },
+  "udhayanidhi-stalin-condemns-reimposition-of-old-restrictions": {
+    "firstSeen": "2027-01-02T11:20:12.514Z",
+    "signature": "mp",
+    "norm": 45.9
+  },
+  "t-n-archaeology-dept-seeks-asi-nod-for-excavations-at-keelad": {
+    "firstSeen": "2027-01-02T11:20:12.514Z",
     "signature": "mp",
     "norm": 44
   },
-  "snowfall-disrupts-himachal-172-roads-shut-vehicles-stranded-": {
-    "firstSeen": "2027-01-02T03:21:02.199Z",
-    "signature": "",
-    "norm": 33.9
+  "microplastics-found-in-86-of-sea-turtle-eggs-tested-on-panam": {
+    "firstSeen": "2027-01-02T11:20:12.514Z",
+    "signature": "mp",
+    "norm": 44
   },
-  "24-new-amrit-bharat-trains-in-2027-delhi-howrah-fare-may-be-": {
-    "firstSeen": "2027-01-02T03:21:02.199Z",
-    "signature": "",
-    "norm": 33.9
-  },
-  "for-11-months-no-births-in-149-ratnagiri-villages-govt-denie": {
-    "firstSeen": "2027-01-02T03:21:02.199Z",
-    "signature": "",
-    "norm": 33.9
-  },
-  "air-india-issues-travel-advisory-amid-fresh-escalations-in-m": {
-    "firstSeen": "2027-01-02T03:21:02.199Z",
+  "west-virginia-man-s-roof-damage-disputed-by-insurer-judge-al": {
+    "firstSeen": "2027-01-02T11:20:12.514Z",
     "signature": "",
     "norm": 33.9
   }
